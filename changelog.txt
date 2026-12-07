@@ -1,0 +1,4 @@
+Fakest Flex v1.0.0
+- Initial public release
+- Obfuscated build
+- Cherax compatibility tested
