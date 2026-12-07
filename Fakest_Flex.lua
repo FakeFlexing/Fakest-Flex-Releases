@@ -1,1 +1,4673 @@
-local Z=2563986711 local r={4182205267,541248010,3628567820,1603975478;1155186447,2563986711,1357789167;4185217004,2262033332}local P={"Canada","European Union";"France";"Germany","Japan";"Mexico";"Scotland","United Kingdom","United States"}local q=r[1]local j=r[1]local U=r[1]local i=2.5 local L=100 local d=1000 local X=100 local b=5000 local m=1000 local a=100 local E=5000 local R=1000 local x=100 local e=5000 local V=Utils.Joaat("a_f_y_topless_01")local u=500 local s={{name="Luxury Chair";hash=Utils.Joaat("apa_mp_h_stn_chairarm_01"),category="Luxury"};{name="Luxury Dining Chair";hash=Utils.Joaat("apa_mp_h_din_chair_04");category="Luxury"};{name="Luxury Phone",hash=Utils.Joaat("apa_mp_h_acc_phone_01"),category="Luxury"},{name="Champagne Flute";hash=Utils.Joaat("apa_p_apa_champ_flute_s");category="Luxury"},{name="Luxury AV Unit",hash=Utils.Joaat("apa_mp_h_str_avunitm_01");category="Luxury"},{name="Luxury AV Unit 2";hash=Utils.Joaat("apa_mp_h_str_avunitm_03");category="Luxury"},{name="Luxury AV Unit 3";hash=Utils.Joaat("apa_mp_h_str_avunits_01"),category="Luxury"},{name="Luxury AV Unit 4";hash=Utils.Joaat("apa_mp_h_str_avunits_04");category="Luxury"},{name="Dildo";hash=Utils.Joaat("prop_cs_dildo_01"),category="Adult Props"},{name="Diaphragm",hash=Utils.Joaat("prop_cs_diaphram");category="Adult Props"},{name="Cat Tail",hash=Utils.Joaat("prop_cat_tail_01"),category="Adult Props"},{name="Arcade Penetrator Cabinet";hash=Utils.Joaat("ch_prop_arcade_penetrator_01a"),category="Adult Props"};{name="Interior Dildo E",hash=Utils.Joaat("v_res_d_dildo_e");category="Adult Props"};{name="Interior Dildo F",hash=Utils.Joaat("v_res_d_dildo_f");category="Adult Props"},{name="Lubricant Bottle";hash=Utils.Joaat("v_res_d_lube"),category="Adult Props"},{name="Whips";hash=Utils.Joaat("v_res_d_whips");category="Adult Props"};{name="Tissues";hash=Utils.Joaat("v_res_tissues"),category="Adult Props"};{name="Tissues Variant",hash=Utils.Joaat("v_res_tt_tissues");category="Adult Props"},{name="Panties";hash=Utils.Joaat("prop_cs_panties");category="Adult Props"};{name="Panties 2",hash=Utils.Joaat("prop_cs_panties_02"),category="Adult Props"};{name="Panties 3",hash=Utils.Joaat("prop_cs_panties_03");category="Adult Props"};{name="Gun Case",hash=Utils.Joaat("ch_prop_ch_guncase_01a"),category="Weapons & Tactical"};{name="Handcuffs",hash=Utils.Joaat("ba_prop_battle_cuffs"),category="Weapons & Tactical"},{name="Grenades";hash=Utils.Joaat("bkr_prop_grenades_02"),category="Weapons & Tactical"};{name="Explosive Prop";hash=Utils.Joaat("ch_prop_ch_explosive_01a");category="Weapons & Tactical"};{name="EMP Device";hash=Utils.Joaat("ch_prop_emp_01a"),category="Weapons & Tactical"};{name="EMP Device 2";hash=Utils.Joaat("ch_prop_emp_01b");category="Weapons & Tactical"};{name="Bomb Prop";hash=Utils.Joaat("ch_prop_ch_ld_bomb_01a"),category="Weapons & Tactical"},{name="Bloody Machete",hash=Utils.Joaat("ch_prop_ch_bloodymachete_01a"),category="Weapons & Tactical"},{name="Rope Tie",hash=Utils.Joaat("ch_p_ch_rope_tie_01a"),category="Weapons & Tactical"};{name="Covered Vehicle 1",hash=Utils.Joaat("imp_prop_covered_vehicle_01a"),category="Vehicles & Parts"};{name="Covered Vehicle 2",hash=Utils.Joaat("imp_prop_covered_vehicle_02a"),category="Vehicles & Parts"};{name="Covered Vehicle 3";hash=Utils.Joaat("imp_prop_covered_vehicle_03a");category="Vehicles & Parts"},{name="Covered Vehicle 4",hash=Utils.Joaat("imp_prop_covered_vehicle_04a"),category="Vehicles & Parts"},{name="Covered Vehicle 5";hash=Utils.Joaat("imp_prop_covered_vehicle_05a");category="Vehicles & Parts"};{name="Covered Vehicle 6";hash=Utils.Joaat("imp_prop_covered_vehicle_06a");category="Vehicles & Parts"},{name="Covered Vehicle 7";hash=Utils.Joaat("imp_prop_covered_vehicle_07a"),category="Vehicles & Parts"};{name="Engine Hoist";hash=Utils.Joaat("imp_prop_engine_hoist_02a"),category="Vehicles & Parts"};{name="Wheel Bolt",hash=Utils.Joaat("gr_prop_gr_wheel_bolt_01a");category="Vehicles & Parts"};{name="Submarine",hash=Utils.Joaat("h4_prop_x17_sub"),category="Vehicles & Parts"};{name="Rowboat";hash=Utils.Joaat("h4_prop_h4_rowboat_01a");category="Vehicles & Parts"};{name="Bar Fridge",hash=Utils.Joaat("ba_prop_battle_bar_fridge_01"),category="Interiors & Lighting"};{name="Kitchen Fridge",hash=Utils.Joaat("ba_prop_battle_bar_beerfridge_01"),category="Interiors & Lighting"},{name="Ceiling Light",hash=Utils.Joaat("apa_mp_h_ceiling_light_01"),category="Interiors & Lighting"};{name="Ceiling Light Day",hash=Utils.Joaat("apa_mp_h_ceiling_light_01_day"),category="Interiors & Lighting"};{name="Ceiling Light 2";hash=Utils.Joaat("apa_mp_h_ceiling_light_02"),category="Interiors & Lighting"},{name="Ceiling Light 2 Day",hash=Utils.Joaat("apa_mp_h_ceiling_light_02_day"),category="Interiors & Lighting"},{name="Candles";hash=Utils.Joaat("apa_mp_h_acc_candles_01");category="Interiors & Lighting"};{name="Candles 2",hash=Utils.Joaat("apa_mp_h_acc_candles_02"),category="Interiors & Lighting"},{name="Candles 4";hash=Utils.Joaat("apa_mp_h_acc_candles_04");category="Interiors & Lighting"};{name="Candles 5",hash=Utils.Joaat("apa_mp_h_acc_candles_05"),category="Interiors & Lighting"};{name="Candles 6",hash=Utils.Joaat("apa_mp_h_acc_candles_06");category="Interiors & Lighting"};{name="Fake ID Embosser";hash=Utils.Joaat("bkr_prop_fakeid_embosser"),category="Gang Props & Money"},{name="Fake ID Laminator",hash=Utils.Joaat("bkr_prop_fakeid_laminator"),category="Gang Props & Money"},{name="Fake ID Foil Tipper",hash=Utils.Joaat("bkr_prop_fakeid_foiltipper");category="Gang Props & Money"},{name="Fake ID Magnifying Glass",hash=Utils.Joaat("bkr_prop_fakeid_magnifyingglass");category="Gang Props & Money"};{name="Fake ID Scalpel 1",hash=Utils.Joaat("bkr_prop_fakeid_scalpel_01a"),category="Gang Props & Money"};{name="Fake ID Scalpel 2",hash=Utils.Joaat("bkr_prop_fakeid_scalpel_02a"),category="Gang Props & Money"};{name="Fake ID Scalpel 3",hash=Utils.Joaat("bkr_prop_fakeid_scalpel_03a"),category="Gang Props & Money"},{name="Money Bag";hash=Utils.Joaat("prop_money_bag_01");category="Gang Props & Money"};{name="Briefcase";hash=Utils.Joaat("prop_ld_case_01");category="Gang Props & Money"};{name="Wooden Chair";hash=Utils.Joaat("prop_chair_01a"),category="Furniture"},{name="Lawn Chair";hash=Utils.Joaat("prop_skid_chair_02");category="Furniture"},{name="Office Chair",hash=Utils.Joaat("prop_off_chair_01");category="Furniture"},{name="Wooden Table",hash=Utils.Joaat("prop_table_02"),category="Furniture"},{name="Round Table",hash=Utils.Joaat("prop_table_03"),category="Furniture"},{name="Cafe Table";hash=Utils.Joaat("prop_table_04"),category="Furniture"},{name="Square Table";hash=Utils.Joaat("prop_table_05"),category="Furniture"};{name="Folding Table";hash=Utils.Joaat("prop_table_06"),category="Furniture"},{name="Long Table";hash=Utils.Joaat("prop_table_07"),category="Furniture"};{name="Plastic Table";hash=Utils.Joaat("prop_table_08"),category="Furniture"};{name="Wooden Crate",hash=Utils.Joaat("prop_box_wood02a_pu"),category="Furniture"},{name="Barrel",hash=Utils.Joaat("prop_barrel_02a"),category="Construction"},{name="Traffic Cone";hash=Utils.Joaat("prop_roadcone02a"),category="Construction"};{name="Construction Tower",hash=Utils.Joaat("ar_prop_ar_cp_tower_01a");category="Construction"},{name="Construction Tower 2",hash=Utils.Joaat("ar_prop_ar_cp_tower4x_01a");category="Construction"};{name="Construction Tower 3",hash=Utils.Joaat("ar_prop_ar_cp_tower8x_01a"),category="Construction"};{name="Tube Obstacle";hash=Utils.Joaat("as_prop_as_tube_gap_02"),category="Construction"};{name="Battle Rig 1";hash=Utils.Joaat("ba_prop_battle_emis_rig_01"),category="Construction"};{name="Battle Rig 2";hash=Utils.Joaat("ba_prop_battle_emis_rig_02");category="Construction"},{name="Battle Rig 3",hash=Utils.Joaat("ba_prop_battle_emis_rig_03"),category="Construction"};{name="Fertilizer Pallet",hash=Utils.Joaat("bkr_prop_fertiliser_pallet_01a"),category="Construction"};{name="Beach Ball";hash=Utils.Joaat("prop_beachball_02"),category="Sports & Leisure"};{name="Beach Umbrella";hash=Utils.Joaat("prop_beach_parasol_01");category="Sports & Leisure"},{name="Bike Chock",hash=Utils.Joaat("ba_prop_battle_bikechock");category="Sports & Leisure"};{name="Biker Broom",hash=Utils.Joaat("bkr_prop_biker_tool_broom"),category="Tools"};{name="Jailer Keys";hash=Utils.Joaat("bkr_prop_jailer_keys_01a"),category="Tools"},{name="Campfire",hash=Utils.Joaat("prop_beach_fire");category="Funny & Entertainment"},{name="Barbecue";hash=Utils.Joaat("prop_bbq_4");category="Funny & Entertainment"},{name="Mexican Flag",hash=Z,category="Miscellaneous"}}local k={"Luxury","Adult Props","Weapons & Tactical";"Vehicles & Parts";"Interiors & Lighting";"Gang Props & Money","Furniture";"Construction";"Sports & Leisure","Tools","Funny & Entertainment";"Miscellaneous"}local Y="Luxury"local D=nil local W=nil local I={{name="Adder",hash=Utils.Joaat("adder")},{name="Sultan";hash=Utils.Joaat("sultan")},{name="Elegy RH8",hash=Utils.Joaat("elegy")},{name="Zentorno";hash=Utils.Joaat("zentorno")},{name="Kuruma",hash=Utils.Joaat("kuruma")}}local function S(Z)local r={}for P,q in ipairs(s)do if q.category==Z then table.insert(r,q)end end return r end local function l(Z)local r={}for Z,P in ipairs(S(Z))do table.insert(r,P.name)end if#r==0 then table.insert(r,"No props in this category")end return r end local function T()local Z=S(Y)D=Z[1]if W then W:SetList(l(Y))W:SetListIndex(0)end end local c=4607031842625162586 local J=-1712124753463768812 local Q=-8204097637153335282 local O=8230805619690780346 local K=-5948256542791926255 local o=-5891624910369535543 local g=-6969408005420055371 local H=-3097496156443098769 local p=4071836030646819540 local y=2012513321047894559 local t=-6493029749200859408 local M=-397302983270703863 local w=469568048723526251 local v=7858190532816302584 local C=-5290859026539076793 local n=125925576390379655 local f=-1213261177086620965 local A=3479844549214047358 local F=-7557822519936548113 local N=-3189321952077349130 local h=-3444786327252301684 local B=-1565002832890405996 local z=-2166446847354211635 local G=-5948256542791926255 local Z4=-5290859026539076793 local r4=125925576390379655 local P4=-2040926833597060692 local q4=1000 local j4={{name="Grenade",hash=0},{name="Rocket",hash=4};{name="Molotov",hash=3},{name="Tank Shell",hash=5};{name="Railgun";hash=36},{name="Firework",hash=38};{name="Orbital Cannon";hash=59}}local U4=1 local i4={}local L4=1249505568339610652 local d4=5292642784517372369 local X4=4217590589943717204 local b4=3143211000917945247 local m4=5806999861877102392 local a4=-7309040237570013421 local E4=7753999234533660383 local R4=3073461435007496809 local x4=-8211654067342661995 local e4=2245783831530643834 local V4=3035231775696334088 local u4=-2013052192277120505 local s4=-7620891402436058964 local k4=-7447569096790455982 local Y4=3871372195910563393 local D4=-4600028794834362734 local W4=1849511532187010366 local I4=-7314680237977635196 local S4=2498470473267324521 local l4=-1931210984146806101 local T4=-5821517341465226832 local c4=-4679285206957010997 local J4=-6950556924876694540 local Q4=8116279360099375049 local O4=-5681229974298341846 local K4=-2334765774636664283 local o4=-4510620466277374747 local g4=-1300406010282456671 local H4=-6634283806480418341 local p4=2316831480196236324 local y4=7789129354908300458 local t4=3375311854262816803 local M4=7477453855356397301 local w4={{r=0;g=255,b=0};{r=255,g=255,b=255};{r=255,g=0,b=0}}local v4={4;0;8}local C4=1 local n4=1 FF_VEHICLE_NEON_FLASH={enabled=false;style=1,speed=250;phase=0;lastVehicle=0;colorIndex=1}FF_VEHICLE_NEON_SIDE_PATTERNS={[11]={{sides={2},color=5},{sides={1},color=5},{sides={3},color=5},{sides={0},color=5}},[12]={{sides={2};color=6};{sides={0},color=6},{sides={3};color=6},{sides={1},color=6}};[13]={{sides={2},color=1};{sides={0,1};color=2},{sides={3};color=1},{sides={0;1},color=2}};[14]={{sides={0},color=7};{sides={1},color=8}};[15]={{sides={2};color=5},{sides={3},color=6}};[16]={{sides={0;1},color=1},{sides={2,3},color=2}};[17]={{sides={2};color=7},{sides={1},color=8};{sides={3};color=7};{sides={0},color=8}},[18]={{sides={2},color=5};{sides={1},color=6};{sides={3};color=7},{sides={0},color=10}};[19]={{sides={2},color=1};{sides={1},color=2};{sides={3};color=1},{sides={0},color=2};{sides={0,1;2,3};color=3}},[20]={{sides={2;3};color=9},{sides={};color=9};{sides={0;1},color=10},{sides={};color=10}}}local f4={}local A4={}local F4={}local N4={}local h4={}local B4={}local z4=750 local G4=3.0 local ZL=1.25 local rL=1 local PL=1 local qL=10 local jL={{label="Nightclub Dance A";dict="anim@amb@nightclub@mini@dance@dance_solo@male@var_a@";name="high_center"},{label="Nightclub Dance B";dict="anim@amb@nightclub@mini@dance@dance_solo@male@var_b@",name="high_center"};{label="Nightclub Dance C";dict="anim@amb@nightclub@mini@dance@dance_solo@female@var_a@";name="high_center"},{label="Nightclub Dance D";dict="anim@amb@nightclub@mini@dance@dance_solo@female@var_b@",name="high_center"},{label="Shuffle Dance";dict="anim@amb@nightclub@mini@dance@dance_solo@shuffle@";name="high_center"};{label="Slow Dance",dict="anim@amb@nightclub@mini@dance@dance_solo@male@var_b@",name="low_center"},{label="Silly Dance",dict="special_ped@mountain_dancer@monologue_3@monologue_3a",name="mnt_dnc_buttwag"};{label="Clown Dance A",dict="move_clown@p_m_zero_idles@",name="fidget_short_dance"},{label="Clown Dance B",dict="move_clown@p_m_two_idles@";name="fidget_short_dance"};{label="Monkey Dance A";dict="anim@amb@nightclub@mini@dance@dance_solo@techno_monkey@",name="high_center"};{label="Monkey Dance B";dict="anim@amb@nightclub@mini@dance@dance_solo@techno_monkey@";name="high_center_down"},{label="Monkey Dance C";dict="anim@amb@nightclub@mini@dance@dance_solo@techno_monkey@",name="med_center_down"},{label="Party / Clubbing",scenario="WORLD_HUMAN_PARTYING"};{label="Drinking",scenario="WORLD_HUMAN_DRINKING"},{label="Smoking";scenario="WORLD_HUMAN_SMOKING"},{label="Sit on Floor",scenario="WORLD_HUMAN_SIT_GROUND"},{label="Sit on Floor (Cross Legs)",scenario="WORLD_HUMAN_SIT_GROUND_CROSS_LEGS"};{label="Coffee Break";scenario="WORLD_HUMAN_AA_COFFEE"},{label="Using Binoculars",scenario="WORLD_HUMAN_BINOCULARS"},{label="Freeway Bum",scenario="WORLD_HUMAN_BUM_FREEWAY"},{label="Slumped Over";scenario="WORLD_HUMAN_BUM_SLUMPED"};{label="Standing Around",scenario="WORLD_HUMAN_BUM_STANDING"};{label="Washing Up",scenario="WORLD_HUMAN_BUM_WASH"},{label="Valet Attendant";scenario="WORLD_HUMAN_CAR_PARK_ATTENDANT"};{label="Cheering",scenario="WORLD_HUMAN_CHEERING"},{label="Clipboard Worker";scenario="WORLD_HUMAN_CLIPBOARD"};{label="Construction Drilling",scenario="WORLD_HUMAN_CONST_DRILL"},{label="Cop Idle";scenario="WORLD_HUMAN_COP_IDLES"},{label="Drug Dealer";scenario="WORLD_HUMAN_DRUG_DEALER"},{label="Leaf Blowing",scenario="WORLD_HUMAN_GARDENER_LEAF_BLOWER"},{label="Gardening",scenario="WORLD_HUMAN_GARDENER_PLANT"},{label="Golf Swing";scenario="WORLD_HUMAN_GOLF_PLAYER"},{label="Guard Patrol";scenario="WORLD_HUMAN_GUARD_PATROL"};{label="Guard Standing",scenario="WORLD_HUMAN_GUARD_STAND"},{label="Hammering",scenario="WORLD_HUMAN_HAMMERING"},{label="Street Hangout";scenario="WORLD_HUMAN_HANG_OUT_STREET"},{label="Hiking";scenario="WORLD_HUMAN_HIKER"},{label="Human Statue";scenario="WORLD_HUMAN_HUMAN_STATUE"},{label="Janitor Cleaning";scenario="WORLD_HUMAN_JANITOR"},{label="Jogging in Place",scenario="WORLD_HUMAN_JOG_STANDING"},{label="Leaning";scenario="WORLD_HUMAN_LEANING"},{label="Maid Cleaning";scenario="WORLD_HUMAN_MAID_CLEAN"},{label="Muscle Flexing";scenario="WORLD_HUMAN_MUSCLE_FLEX"},{label="Lifting Weights",scenario="WORLD_HUMAN_MUSCLE_FREE_WEIGHTS"},{label="Street Musician";scenario="WORLD_HUMAN_MUSICIAN"};{label="Paparazzi",scenario="WORLD_HUMAN_PAPARAZZI"};{label="Picnic";scenario="WORLD_HUMAN_PICNIC"},{label="Push-Ups";scenario="WORLD_HUMAN_PUSH_UPS"};{label="Sitting on Ledge";scenario="WORLD_HUMAN_SEAT_LEDGE"},{label="Sitting on Steps",scenario="WORLD_HUMAN_SEAT_STEPS"};{label="Sitting Against Wall";scenario="WORLD_HUMAN_SEAT_WALL"};{label="Sit-Ups",scenario="WORLD_HUMAN_SIT_UPS"},{label="Fishing";scenario="WORLD_HUMAN_STAND_FISHING"};{label="Totally Wasted";scenario="WORLD_HUMAN_STUPOR"};{label="Sunbathing",scenario="WORLD_HUMAN_SUNBATHE"};{label="Superhero Pose",scenario="WORLD_HUMAN_SUPERHERO"},{label="Tourist with Map",scenario="WORLD_HUMAN_TOURIST_MAP"},{label="Tourist Taking Photos",scenario="WORLD_HUMAN_TOURIST_MOBILE"};{label="Vehicle Mechanic",scenario="WORLD_HUMAN_VEHICLE_MECHANIC"},{label="Welding";scenario="WORLD_HUMAN_WELDING"};{label="Window Shopping";scenario="WORLD_HUMAN_WINDOW_SHOP_BROWSE"},{label="Yoga";scenario="WORLD_HUMAN_YOGA"},{label="Chicken Taunt",dict="anim@mp_player_intcelebrationmale@chicken_taunt";name="chicken_taunt"};{label="Full Freakout";dict="anim@mp_player_intcelebrationmale@freakout";name="freakout"},{label="Mind Blown",dict="anim@mp_player_intcelebrationmale@mind_blown",name="mind_blown"};{label="Picking Nose";dict="anim@mp_player_intcelebrationmale@nose_pick";name="nose_pick"};{label="No Way!",dict="anim@mp_player_intcelebrationmale@no_way";name="no_way"};{label="Oh Snap",dict="anim@mp_player_intcelebrationmale@oh_snap";name="oh_snap"},{label="Slow Clap",dict="anim@mp_player_intcelebrationmale@slow_clap",name="slow_clap"},{label="Stinker";dict="anim@mp_player_intcelebrationmale@stinker";name="stinker"};{label="Suck It Taunt",dict="anim@mp_player_intcelebrationmale@suck_it";name="suck_it"};{label="Jazz Hands";dict="anim@mp_player_intcelebrationmale@jazz_hands";name="jazz_hands"};{label="Air Guitar";dict="anim@mp_player_intcelebrationmale@air_guitar",name="air_guitar"},{label="Air Drums",dict="anim@mp_player_intcelebrationmale@air_drums",name="air_drums"};{label="Cry Baby";dict="anim@mp_player_intcelebrationmale@cry_baby";name="cry_baby"},{label="Finger Wag",dict="anim@mp_player_intcelebrationmale@finger",name="finger"},{label="Raining Cash";dict="anim@mp_player_intcelebrationmale@raining_cash";name="raining_cash"};{label="Shush",dict="anim@mp_player_intcelebrationmale@shush",name="shush"},{label="Shadow Boxing";dict="anim@mp_player_intcelebrationmale@shadow_boxing",name="shadow_boxing"},{label="Fake Salute",dict="anim@mp_player_intcelebrationmale@salute";name="salute"};{label="Finger Kiss",dict="anim@mp_player_intcelebrationmale@finger_kiss";name="finger_kiss"};{label="Rock On",dict="anim@mp_player_intcelebrationmale@rock";name="rock"}}local UL=1 local iL={}iL.taskStandStillHash=-7954516656429786791 iL.taskStartScenarioHash=1452976313881078745 iL.hasBeenDamagedByEntityHash=-4004430328424792840 iL.clearLastDamageEntityHash=-6400501506836665158 iL.taskCombatPedHash=-1051902207227935612 iL.setPedAsEnemyHash=189372676006300666 iL.setPedCombatAbilityHash=-4079649877180351064 iL.setPedCombatRangeHash=4350590797670664571 iL.isPedInCombatHash=5213464110014277518 iL.isPlayerFreeAimingAtEntityHash=4325344363702095739 iL.isPlayerTargettingEntityHash=8724308091205739702 iL.isPedShootingHash=3774412487161016737 iL.isPedInMeleeCombatHash=5629670148008661337 iL.isPedPerformingMeleeActionHash=-2537187823537614889 iL.vehiclePlate={setPlateTextHash=-7662717487479465401,textFeatureHash=Utils.Joaat("FFVehiclePlateText");applyFeatureHash=Utils.Joaat("FFApplyVehiclePlateText"),animationFeatureHash=Utils.Joaat("FFAnimatedVehiclePlate"),speedFeatureHash=Utils.Joaat("FFVehiclePlateScrollSpeed");styleFeatureHash=Utils.Joaat("FFVehiclePlateAnimationStyle"),plateStyleCycleToggleHash=Utils.Joaat("FFBennysPlateStyleCycle");plateStyleCycleSpeedHash=Utils.Joaat("FFBennysPlateCycleSpeed");setPlateStyleHash=-8031911162494865247,getPlateStyleCountHash=5498168532199037131;plateStyleCycleIndex=0;plateStyleCycleDelay=1500;plateStyleCycleLastVehicle=0;desiredText="JIGGY GANG";scrollIndex=1;scrollDirection=1;revealCount=0,blinkVisible=true,flickerStep=0;animationStyle=1,scrollDelay=350;lastVehicle=0}local LL=false local dL=false local XL={}local function bL(Z)if Z and Z~=0 then table.insert(f4,Z)return true end return false end local function mL()local Z=GTA.GetLocalPed()if not Z then return nil end local r=GTA.PointerToHandle(Z)local P,q,j=Natives.InvokeV3(c,r,false)return r,P,q,j end local function aL()local Z=GTA.GetLocalPed()if not Z then return nil end return Natives.InvokeFloat(J,GTA.PointerToHandle(Z))end local function EL(Z)if Z==nil then Logger.LogError("No target player selected")return nil end local r=Players.GetCPed(Z)if not r then return nil end local P,q=pcall(function()return r.Position end)if not P or not q then return nil end local j=q.x local U=q.y local i=q.z if j==nil or U==nil or i==nil then return nil end local L=.0 local d,X=pcall(function()local Z=GTA.PointerToHandle(r)if Z and Z~=0 then return Natives.InvokeFloat(J,Z)end return.0 end)if d and X~=nil then L=X end return r,j,U,i,L end local function RL(Z)if not Z or Z==0 then return false end if not Natives.InvokeBool(O,Z)then return true end Natives.InvokeVoid(G,Z,true,true)local r=Memory.AllocInt()if not r or r==0 then return false end local P=pcall(function()Memory.WriteInt(r,Z)Natives.InvokeVoid(o,r)end)Memory.Free(r)return P and not Natives.InvokeBool(O,Z)end local function xL(Z)for r=#h4,1,-1 do if h4[r]==Z then table.remove(h4,r)XL[Z]=nil return true end end return false end local function eL(Z,r)if not Z or Z==0 then return false end if not Natives.InvokeBool(O,Z)then return false end local P,q=pcall(function()Natives.InvokeVoid(J4,Z,r)Natives.InvokeVoid(Q4,Z,0,r and 0 or 1)Natives.InvokeVoid(O4,Z,not r)Natives.InvokeVoid(K4,Z,not r)Natives.InvokeVoid(o4,Z,not r)Natives.InvokeVoid(g4,Z,r)end)if not P then Logger.LogError("[FAKEST FLEX] Passenger behavior error: "..tostring(q))return false end return true end local function VL(Z)dL=Z local r=0 local P={}for q,j in ipairs(h4)do local U,i=pcall(function()return Natives.InvokeBool(O,j)end)if U and i then if eL(j,Z)then r=r+1 end table.insert(P,j)else XL[j]=nil end end h4=P Logger.LogInfo("[FAKEST FLEX] Passenger NPC behavior "..(((Z and"enabled"or"disabled"))..(" | NPCs updated: "..tostring(r))))end local function uL(Z)LL=Z local r=0 local P={}for q,j in ipairs(h4)do local U,i=pcall(function()return Natives.InvokeBool(O,j)end)if U and i then local q=pcall(function()Natives.InvokeVoid(p,j,Z)end)if q then r=r+1 end table.insert(P,j)else XL[j]=nil end end h4=P Logger.LogInfo("[FAKEST FLEX] Passenger NPC God Mode "..(((Z and"enabled"or"disabled"))..(" | NPCs updated: "..tostring(r))))end local function sL()local Z=0 local r=0 local P={}for q,j in ipairs(h4)do if RL(j)then Z=Z+1 XL[j]=nil else r=r+1 table.insert(P,j)end end h4=P Logger.LogInfo("[FAKEST FLEX] Passenger NPCs deleted: "..tostring(Z))if r>0 then Logger.LogError("[FAKEST FLEX] Passenger NPCs that could not be deleted: "..tostring(r))end end local function kL(Z)if Z==nil then Logger.LogError("No target player selected")return end local r,P=pcall(function()local r=Players.GetCPed(Z)if not r then Logger.LogError("Unable to find selected player\'s ped")return end local P=GTA.PointerToHandle(r)if not P or P==0 then Logger.LogError("Unable to get selected player\'s ped handle")return end local q=Natives.InvokeInt(a4,P,false)if not q or q==0 then Logger.LogError("Selected player is not inside a vehicle")return end if not Natives.InvokeBool(O,q)then Logger.LogError("Selected player\'s vehicle does not exist")return end local j=nil for Z=0,7,1 do if Natives.InvokeBool(S4,q,Z,false)then j=Z break end end if j==nil then Logger.LogError("No available passenger seats in that vehicle")return end local U,i,L=Natives.InvokeV3(c,q,false)local d=Natives.InvokeFloat(J,q)or.0 if U==nil or i==nil or L==nil then Logger.LogError("Unable to get vehicle coordinates")return end Natives.InvokeVoid(s4,V)local X=false for Z=1,100,1 do if Natives.InvokeBool(k4,V)then X=true break end Script.Yield(50)end if not X then Logger.LogError("Passenger NPC model failed to load")return end local b=GTA.CreatePed(V,4,U,i,L,d,true,false)if not b or b==0 then Natives.InvokeVoid(l4,V)Logger.LogError("Failed to create passenger NPC")return end Natives.InvokeVoid(I4,b,q,j)Natives.InvokeVoid(l4,V)table.insert(h4,b)XL[b]={vehicle=q,seat=j}if LL then Natives.InvokeVoid(p,b,true)end if dL then eL(b,true)end local m=Players.GetName(Z)Logger.LogInfo("[FAKEST FLEX] Passenger NPC spawned for "..(tostring(m)..(" in seat "..tostring(j))))end)if not r then Logger.LogError("[FAKEST FLEX] Passenger NPC error: "..tostring(P))end end Script.RegisterLooped(function()if dL then local Z={}for r,P in ipairs(h4)do local q,j=pcall(function()return Natives.InvokeBool(O,P)end)if q and j then table.insert(Z,P)local r=XL[P]if r then local Z=r.vehicle local q=r.seat local j,U=pcall(function()return Natives.InvokeBool(O,Z)end)if j and U then local r,j=pcall(function()return Natives.InvokeBool(H4,P,Z,false)end)if r and not j then local r=false local j,U=pcall(function()return Natives.InvokeBool(S4,Z,q,false)end)r=j and U==true if r then pcall(function()Natives.InvokeVoid(I4,P,Z,q)eL(P,true)end)end end else XL[P]=nil end end else XL[P]=nil end end h4=Z end Script.Yield(u)end)local function YL()local Z=0 local r=0 local P={}for Z,r in pairs(F4)do r.active=false end F4={}N4={}for q,j in ipairs(f4)do if j and j~=0 then if RL(j)then Z=Z+1 else r=r+1 table.insert(P,j)end end end f4=P A4={}Logger.LogInfo("Objects deleted: "..Z)Logger.LogInfo("Objects remaining: "..r)end local function DL(Z,r,P,q,j)local U=GTA.CreateObject(Z,r,P,q,false,true)if U and U~=0 then if j then Natives.InvokeVoid(Q,U,j)end bL(U)return U end return nil end local function WL(Z,r,P,q,j)local U=DL(Z,r,P,q,j)if U then table.insert(A4,U)end return U end local function IL(Z)for r=#f4,1,-1 do if f4[r]==Z then table.remove(f4,r)end end for r=#A4,1,-1 do if A4[r]==Z then table.remove(A4,r)end end end local function SL()local Z=0 local r=0 local P={}for Z,r in pairs(F4)do r.active=false end F4={}N4={}for q=#A4,1,-1 do local j=A4[q]if j and j~=0 then if RL(j)then Z=Z+1 IL(j)else r=r+1 table.insert(P,j)end end end A4=P Logger.LogInfo("Flags cleared: "..(tostring(Z)..(" | failed: "..tostring(r))))end local function lL(Z)local r=N4[Z]if not r then return end for Z,r in ipairs(r)do local P=RL(r)if P then IL(r)end end N4[Z]=nil end local function TL(Z,r)if Z==nil then Logger.LogError("No target player selected")return false end local P=Players.GetCPed(Z)if not P then Logger.LogError("Unable to find selected player\'s ped")return false end local q=GTA.PointerToHandle(P)if not q or q==0 then Logger.LogError("Unable to get selected player\'s ped handle")return false end local j=Natives.InvokeInt(a4,q,false)if not j or j==0 then Logger.LogError("Selected player is not inside a vehicle")return false end if not Natives.InvokeBool(O,j)then Logger.LogError("Selected player\'s vehicle does not exist")return false end lL(Z)local U,i,L=Natives.InvokeV3(c,j,false)if U==nil or i==nil or L==nil then Logger.LogError("Unable to get vehicle coordinates")return false end local d={{x=-0.75,y=-2.0;z=.65};{x=.75;y=-2.0,z=.65}}local X={}for Z,P in ipairs(d)do local q=WL(r,U,i,L,.0)if not q then Logger.LogError("Unable to create vehicle flag")for Z,r in ipairs(X)do RL(r)IL(r)end return false end local d,b=pcall(function()Natives.InvokeVoid(E4,q,j,0,P.x,P.y,P.z,.0,.0,180.0,false,false,true,false,2,true)end)if not d then Logger.LogError("Unable to attach vehicle flag: "..tostring(b))RL(q)IL(q)for Z,r in ipairs(X)do RL(r)IL(r)end return false end table.insert(X,q)end N4[Z]=X Logger.LogInfo("Attached 2 selected flags to "..(tostring(Players.GetName(Z)).."\'s vehicle tail lights"))return true end local function cL(Z,r,P,q)local j=math.rad(q)local U=-math.sin(j)local L=math.cos(j)local d=math.cos(j)local X=math.sin(j)return{{x=Z+U*i,y=r+L*i,z=P+.5;h=q};{x=Z-U*i,y=r-L*i,z=P+.5,h=q+180.0};{x=Z-d*i;y=r-X*i;z=P+.5;h=q-90.0};{x=Z+d*i;y=r+X*i;z=P+.5,h=q+90.0}}end local function JL(Z)local r=F4[Z]if not r then return end r.active=false for Z,r in ipairs(r.handles)do RL(r)IL(r)end F4[Z]=nil end local function QL(Z)if not F4[Z]then Logger.LogInfo("No active flag follow session for this player")return end JL(Z)Logger.LogInfo("Stopped flag following for "..tostring(Players.GetName(Z)))end local function OL(Z,r)local P,q,j,U,i=EL(Z)if not P then Logger.LogError("Unable to get target player\'s position")return false end JL(Z)local L=cL(q,j,U,i)local d={}for Z,P in ipairs(L)do local q=WL(r,P.x,P.y,P.z,P.h)if q then table.insert(d,q)else for Z,r in ipairs(d)do RL(r)IL(r)end Logger.LogError("Flag formation failed. Partial flags cleaned up.")return false end end F4[Z]={handles=d,hash=r,active=true}Logger.LogInfo("Selected-flag following enabled for "..(tostring(Players.GetName(Z))..(" (4/4 flags; hash: "..(tostring(r)..")"))))return true end local function KL(Z,r)local P,q,j,U,i=EL(Z)if not P then return false end local L=cL(q,j,U,i)if#r.handles~=4 then return false end for Z,r in ipairs(r.handles)do local P=L[Z]if not P then return false end if not Natives.InvokeBool(O,r)then return false end Natives.InvokeVoid(w,r,P.x,P.y,P.z,false,false,false,false)Natives.InvokeVoid(Q,r,P.h)end return true end local function oL(Z,r,P,q,j)local U=cL(r,P,q,j)local i=0 for r,P in ipairs(U)do if WL(Z,P.x,P.y,P.z,P.h)then i=i+1 end end return i end local function gL()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end local U=aL()or.0 local i=oL(j,r,P,q,U)Logger.LogInfo("Selected flags spawned around you: "..(i.."/4"))end local function HL(Z)local r,P,q,U,i=EL(Z)if not r then Logger.LogError("Unable to get selected player\'s position")return end local L=oL(j,P,q,U,i)local d=Players.GetName(Z)Logger.LogInfo("Selected flags spawned at "..(tostring(d)..("\'s position: "..(L.."/4"))))end local function pL()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end local U=aL()or.0 local i=4.0 local L=8 local d=0 for Z=1,L,1 do local X=math.rad(((360/L))*((Z-1)))local b=r+math.cos(X)*i local m=P+math.sin(X)*i if WL(j,b,m,q+.5,U)then d=d+1 end end Logger.LogInfo("Selected-flag circle created: "..(d.."/8"))end local function yL()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end local U=aL()or.0 local i=math.rad(U)local L=-math.sin(i)local d=math.cos(i)local X=math.cos(i)local b=math.sin(i)local m=7 local a=2.0 local E=4.0 local R=0 for Z=1,m,1 do local i=((Z-1))-(((m-1))/2)local x=(r+L*E)+(X*i)*a local e=(P+d*E)+(b*i)*a if WL(j,x,e,q+.5,U)then R=R+1 end end Logger.LogInfo("Selected-flag wall created: "..(R.."/7"))end local function tL()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end if not D then Logger.LogError("No prop selected")return end local j=aL()or.0 local U=math.rad(j)local i=-math.sin(U)local L=math.cos(U)local d=DL(D.hash,r+i*2.5,P+L*2.5,q,j)if d then Logger.LogInfo("Spawned object: "..D.name)else Logger.LogError("Unable to spawn: "..D.name)end end local function ML()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end if not D then Logger.LogError("No prop selected")return end local j=aL()or.0 if DL(D.hash,r,P,q-1.0,j)then Logger.LogInfo("Placed object: "..D.name)else Logger.LogError("Object placement failed")end end local function wL(Z)local r=B4[Z]if not r then return end r.active=false if r.clones then for Z,r in ipairs(r.clones)do if r and r~=0 then RL(r)end end end B4[Z]=nil Logger.LogInfo("[FAKEST FLEX] Stalker clones removed for "..tostring(r.playerName))end local function vL(Z)if not iL[Z]then iL[Z]={animations=false,godMode=false,stopFollowing=false;hostileWhenAttacked=false}end return iL[Z]end local function CL(Z,r)local P=jL[r]if not P or not Z or Z==0 or not Natives.InvokeBool(O,Z)then return false end if P.scenario then Natives.InvokeVoid(iL.taskStartScenarioHash,Z,P.scenario,0,true)return true end Natives.InvokeVoid(N,P.dict)if not Natives.InvokeBool(h,P.dict)then return false end Natives.InvokeVoid(B,Z,P.dict,P.name,8.0,-8.0,-1,49,.0,false,false,false)return true end local function nL(Z,r)if not Z or Z==0 or not Natives.InvokeBool(O,Z)then return false end Natives.InvokeVoid(p,Z,r)return true end local function fL(Z,r,P)if not Z or Z==0 or not r or r==0 then return false end if not Natives.InvokeBool(O,Z)or not Natives.InvokeBool(O,r)then return false end Natives.InvokeBool(Z4,Z)if not Natives.InvokeBool(r4,Z)then return false end Natives.InvokeVoid(J4,Z,true)Natives.InvokeVoid(A,Z,r,.0,-((ZL+(((P-1))*1.5))),.0,G4,-1,1.0,true)Natives.InvokeVoid(F,Z,true)return true end local function AL(Z,r)local P=B4[Z]if not P or not P.active then return false end local q=Players.GetCPed(Z)if not q then Logger.LogError("[FAKEST FLEX] Unable to find target player\'s ped for stalker clone")return false end local j=GTA.PointerToHandle(q)if not j or j==0 or not Natives.InvokeBool(O,j)then Logger.LogError("[FAKEST FLEX] Invalid target ped handle for stalker clone")return false end local U=Natives.InvokeInt(f,j,true,true,true)if not U or U==0 or not Natives.InvokeBool(O,U)then Logger.LogError("[FAKEST FLEX] Failed to create stalker clone #"..(tostring(r)..(" for "..tostring(P.playerName))))return false end table.insert(P.clones,U)table.insert(P.targetHandles,j)P.animationApplied=P.animationApplied or{}P.hostileToTarget=P.hostileToTarget or{}bL(U)local i=vL(Z)nL(U,i.godMode)Natives.InvokeVoid(G,U,true,true)Natives.InvokeVoid(Q4,U,0,false)if i.stopFollowing then if i.animations then CL(U,UL)P.animationApplied=P.animationApplied or{}P.animationApplied[r]=UL else Natives.InvokeVoid(iL.taskStandStillHash,U,-1)P.idleApplied=P.idleApplied or{}P.idleApplied[r]=true end else fL(U,j,r)end Logger.LogInfo("[FAKEST FLEX] Stalker clone "..(tostring(r)..("/"..(tostring(P.requestedCount)..(" spawned for "..tostring(P.playerName))))))return true end local function FL(Z,r)if not r or not r.active or not r.clones or#r.clones==0 then return false end local P=Players.GetCPed(Z)if not P then return false end local q=GTA.PointerToHandle(P)if not q or q==0 or not Natives.InvokeBool(O,q)then return false end for P,j in ipairs(r.clones)do if not j or j==0 or not Natives.InvokeBool(O,j)then return false end r.targetHandles[P]=q local U=vL(Z)local i=jL[UL]local L=U.animations and(i and i.scenario~=nil)r.hostileToTarget=r.hostileToTarget or{}if U.hostileWhenAttacked and not r.hostileToTarget[P]then local U=Natives.InvokeBool(iL.hasBeenDamagedByEntityHash,j,q,true)local i=Natives.InvokeBool(iL.isPlayerFreeAimingAtEntityHash,Z,j)and Natives.InvokeBool(iL.isPedShootingHash,q)local L=Natives.InvokeBool(iL.isPlayerTargettingEntityHash,Z,j)and((Natives.InvokeBool(iL.isPedInMeleeCombatHash,q)or Natives.InvokeBool(iL.isPedPerformingMeleeActionHash,q)))if U or i or L then r.hostileToTarget[P]=true Natives.InvokeVoid(iL.clearLastDamageEntityHash,j)Logger.LogInfo("[FAKEST FLEX] Stalker clone "..(tostring(P)..(" detected an attack and is retaliating against "..tostring(r.playerName))))else Natives.InvokeVoid(iL.clearLastDamageEntityHash,j)end end if r.hostileToTarget[P]then Natives.InvokeBool(Z4,j)if Natives.InvokeBool(r4,j)then Natives.InvokeVoid(J4,j,false)Natives.InvokeVoid(iL.setPedAsEnemyHash,j,true)Natives.InvokeVoid(iL.setPedCombatAbilityHash,j,2)Natives.InvokeVoid(iL.setPedCombatRangeHash,j,2)if not Natives.InvokeBool(iL.isPedInCombatHash,j,q)then Natives.InvokeVoid(z,j)Natives.InvokeVoid(iL.taskCombatPedHash,j,q,0,16)Natives.InvokeVoid(F,j,true)end end elseif not U.stopFollowing and not L then fL(j,q,P)elseif U.stopFollowing and(not U.animations and((not r.idleApplied or not r.idleApplied[P])))then Natives.InvokeVoid(z,j)Natives.InvokeVoid(iL.taskStandStillHash,j,-1)r.idleApplied=r.idleApplied or{}r.idleApplied[P]=true end nL(j,U.godMode)r.animationApplied=r.animationApplied or{}if not r.hostileToTarget[P]then if U.animations then if r.animationApplied[P]~=UL then if CL(j,UL)then r.animationApplied[P]=UL end end elseif r.animationApplied[P]then Natives.InvokeVoid(z,j)if U.stopFollowing then Natives.InvokeVoid(iL.taskStandStillHash,j,-1)r.idleApplied=r.idleApplied or{}r.idleApplied[P]=true else fL(j,q,P)end r.animationApplied[P]=nil end end end return true end local function NL()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end Logger.LogInfo("========== PLAYER COORDINATES ==========")Logger.LogInfo("X: "..tostring(r))Logger.LogInfo("Y: "..tostring(P))Logger.LogInfo("Z: "..tostring(q))Logger.LogInfo("=========================================")end local function hL()local Z=aL()if not Z then Logger.LogError("Unable to get player heading")return end Logger.LogInfo("Player heading: "..tostring(Z))end local function BL()local Z=GTA.GetLocalPed()if not Z then Logger.LogError("Unable to find local player")return end local r=GTA.GetLocalPlayerId()local P=GTA.PointerToHandle(Z)local q=Natives.InvokeString(v,r)local j=Natives.InvokeInt(g,P)local U,i,L=Natives.InvokeV3(c,P,false)Logger.LogInfo("========== PLAYER INFORMATION ==========")Logger.LogInfo("Name: "..tostring(q))Logger.LogInfo("Ped model hash: "..tostring(j))Logger.LogInfo("Model name: "..tostring(GTA.GetModelNameFromHash(j)))Logger.LogInfo("X: "..tostring(U))Logger.LogInfo("Y: "..tostring(i))Logger.LogInfo("Z: "..tostring(L))Logger.LogInfo("=========================================")end local function zL()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end local j=string.format("%.3f, %.3f, %.3f",r,P,q)Logger.LogInfo("Copy-ready coordinates: "..j)end local function GL()local Z=Natives.InvokeInt(y,8)if not Z or Z==0 then Logger.LogError("No waypoint found")return end if not Natives.InvokeBool(t,Z)then Logger.LogError("Waypoint does not exist")return end local r,P,q=Natives.InvokeV3(M,Z)local j=mL()if not j then Logger.LogError("Unable to find local player")return end Natives.InvokeVoid(w,j,r,P,q+1.0,false,false,false,true)Logger.LogInfo("Waypoint teleport requested")end local function Zc()local Z=GTA.GetLocalPed()if not Z then return end local r=GTA.PointerToHandle(Z)if not r or r==0 then return end local P=Memory.AllocInt()if not P or P==0 then Logger.LogError("Weapon tint: memory allocation failed")return end local q,j=pcall(function()Memory.WriteInt(P,0)return Natives.InvokeBool(X4,r,P,true)end)if not q or not j then Memory.Free(P)return end local U=0 local i=pcall(function()U=Memory.ReadInt(P)end)Memory.Free(P)if not i or not U or U==0 then return end local L=Natives.InvokeInt(b4,r,U)if L==nil then L=0 end local d=((L+1))%8 Natives.InvokeVoid(m4,r,U,d)end local function rc()local Z=GTA.GetLocalVehicle()if not Z then Logger.LogError("You are not in a vehicle")return nil end return Z,GTA.PointerToHandle(Z)end local function Pc()local Z,r=rc()if not Z then return end Natives.InvokeVoid(L4,r)Logger.LogInfo("Vehicle repair requested")end local function qc()local Z=rc()if not Z then return end Z.DirtLevel=.0 Logger.LogInfo("Vehicle cleaned")end local function jc()local Z,r=rc()if not Z then return end Natives.InvokeBool(d4,r,5.0)Logger.LogInfo("Vehicle upright requested")end local function Uc()local Z,r=rc()if not Z then return end local P=Natives.InvokeFloat(H,r)local q=P*3.6 local j=P*2.236936 Logger.LogInfo("Vehicle speed: "..string.format("%.1f km/h | %.1f mph",q,j))end local function ic()local Z,r=rc()if not Z then return end Natives.InvokeVoid(G,r,true,true)local P=Memory.AllocInt()if not P or P==0 then Logger.LogError("Memory allocation failed")return end local q,j=pcall(function()Memory.WriteInt(P,r)Natives.InvokeVoid(o,P)end)Memory.Free(P)if q then Logger.LogInfo("Vehicle deletion requested")else Logger.LogError("Vehicle deletion failed: "..tostring(j))end end local Lc=1 local function dc()local Z=I[Lc]if not Z then return end Logger.LogError("Vehicle spawning needs a verified model streaming implementation: "..Z.name)end local function Xc()local Z=GTA.GetLocalVehicle()if not Z then return end local r=GTA.PointerToHandle(Z)if not r or r==0 then return end local P=w4[C4]if not P then C4=1 P=w4[C4]end Natives.InvokeVoid(x4,r,P.r,P.g,P.b)for Z=0,3,1 do Natives.InvokeVoid(R4,r,Z,true)end C4=C4+1 if C4>#w4 then C4=1 end end local function bc()local Z=GTA.GetLocalVehicle()if not Z then return end local r=GTA.PointerToHandle(Z)if not r or r==0 then return end local P=v4[n4]if P==nil then n4=1 P=v4[n4]end Natives.InvokeVoid(e4,r,0)Natives.InvokeVoid(V4,r,22,true)Natives.InvokeVoid(u4,r,P)n4=n4+1 if n4>#v4 then n4=1 end end local function mc()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end local j={{x=r+3,y=P+3;z=q+8};{x=r-3;y=P+3;z=q+10},{x=r+3;y=P-3;z=q+9};{x=r-3,y=P-3,z=q+12},{x=r;y=P+5;z=q+11}}for Z,r in ipairs(j)do Natives.InvokeVoid(P4,r.x,r.y,r.z,38,.0,true,false,.0,true)end end local function ac(Z)if Z==nil then return end local r=Players.GetCPed(Z)if not r then return end local P,q=pcall(function()local Z=r.Position if not Z then error("Target player position is unavailable")end local P=j4[U4]if not P then error("Selected visual effect is invalid")end Natives.InvokeVoid(P4,Z.x,Z.y,Z.z,P.hash,10000.0,true,false,.0,false)end)if not P then Logger.LogError("[FAKEST FLEX] Visual effect failed: "..tostring(q))return false end return true end local function Ec()local Z,r,P,q=mL()if not Z then Logger.LogError("Unable to find local player")return end Logger.LogInfo("Confetti effect requested at "..string.format("%.2f, %.2f, %.2f",r,P,q))Logger.LogError("Confetti particle playback is not implemented yet")end local function Rc()Logger.LogError("Random outfit variation needs verified drawable/texture lookup functions")end local function xc()Logger.LogError("Spotlight effect needs verified native support")end local function ec()local Z,r=pcall(function()Natives.InvokeVoid(p4,"STRING")Natives.InvokeVoid(y4,"~b~FAKEST FLEX~s~ has loaded successfully!")Natives.InvokeInt(t4,false,true)end)if not Z then Logger.LogError("[FAKEST FLEX] Welcome notification failed: "..tostring(r))return false end Logger.LogInfo("[FAKEST FLEX] Welcome notification displayed")return true end local function Vc()ec()end FF_welcomeSoundName="Mission_Pass_Notify"FF_welcomeSoundSet="DLC_HEISTS_GENERAL_FRONTEND_SOUNDS"local function uc()local Z,r=pcall(function()Natives.InvokeVoid(M4,-1,FF_welcomeSoundName,FF_welcomeSoundSet,false)end)if not Z then Logger.LogError("[FAKEST FLEX] Phone sound failed: "..tostring(r))return false end return true end local function sc(Z,r,P,q)FeatureMgr.AddFeature(Utils.Joaat(Z),r,eFeatureType.Button,P,function(Z)q()end,true)end local function kc(Z,r,P,q)return FeatureMgr.AddFeature(Utils.Joaat(Z),r,eFeatureType.Toggle,P,q,true)end local function Yc(Z,r,P,q,j)local U=FeatureMgr.AddFeature(Utils.Joaat(Z),r,eFeatureType.Combo,P,function(Z)j(Z:GetListIndex()+1)end,true)U:SetList(q)return U end local Dc="World & Objects"local function Wc(Z)Dc=Z Logger.LogInfo("[FAKEST FLEX] Opened submenu: "..Z)end sc("FFMenuWorldObjects","World & Objects","Open the World and Objects submenu",function()Wc("World & Objects")end)sc("FFMenuPlayer","Player","Open the Player submenu",function()Wc("Player")end)sc("FFMenuVehicle","Vehicle","Open the Vehicle submenu",function()Wc("Vehicle")end)sc("FFMenuVisualFun","Visual & Fun","Open the Visual and Fun submenu",function()Wc("Visual & Fun")end)sc("SpawnMexicanFlagFormation","Spawn Flags","Spawn four copies of the selected flag around your character",gL)sc("ClearMexicanFlags","Clear Flags","Delete flags spawned or attached by the flag features",SL)sc("FFContentFlagCircle","Spawn Flag Circle","Spawn eight copies of the selected flag in a circle",pL)sc("FFContentFlagWall","Spawn Flag Wall","Spawn seven copies of the selected flag in a row",yL)Yc("FFPropCategory","Prop Category","Choose which prop category to browse",k,function(Z)Y=k[Z]T()Logger.LogInfo("[FAKEST FLEX] Selected category: "..Y)end)W=Yc("FFObjectSelection","Select Object","Choose a prop from the selected category",l(Y),function(Z)local r=S(Y)D=r[Z]if D then Logger.LogInfo("[FAKEST FLEX] Selected prop: "..D.name)end end)T()sc("FFSpawnSelectedObject","Spawn Selected Object","Spawn your selected prop in front of you",tL)sc("FFPlaceSelectedObject","Place Object At Position","Place your selected prop at your current position",ML)sc("FFContentClearObjects","Clear All Spawned Objects","Delete every object tracked by this script",YL)sc("FFContentCoordinates","Player Coordinates","Print your current X, Y, Z coordinates",NL)sc("FFPlayerHeading","Heading Display","Print the direction your character is facing",hL)sc("FFPlayerInformation","Player Information","Display your player name, model and position",BL)sc("FFCopyCoordinates","Copy Coordinates","Print a copy-ready coordinate string",zL)sc("FFContentWaypoint","Teleport to Waypoint","Teleport to your map waypoint",GL)Yc("FFSpawnFlagSelection","Spawn Flag","Choose which flag the Spawn Flags button uses",P,function(Z)j=r[Z]Logger.LogInfo("Spawn flag selected: "..(P[Z]..(" | hash: "..tostring(j))))end)Yc("FFFollowFlagSelection","Follow Flag","Choose which flag the Follow with Selected Flags toggle uses",P,function(Z)U=r[Z]Logger.LogInfo("Follow flag selected: "..(P[Z]..(" | hash: "..tostring(U))))end)Yc("FFVehicleTailLightFlagSelection","Tail Light Flag","Choose which flag is attached to the selected player\'s vehicle tail lights",P,function(Z)q=r[Z]Logger.LogInfo("Tail light flag selected: "..(P[Z]..(" | hash: "..tostring(q))))end)local Ic=Utils.Joaat("FFSpawnMexicanFlagsAtSelectedPlayer")FeatureMgr.AddPlayerFeature(Ic,"Spawn Flags",eFeatureType.Button,"Spawn four copies of the selected flag at this player\'s position",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("Unable to identify selected player")return end HL(r)end,true)local Sc=Utils.Joaat("FFFollowMexicanFlags")FeatureMgr.AddPlayerFeature(Sc,"Follow with Selected Flags",eFeatureType.Toggle,"Spawn four copies of the selected flag and make them follow this player",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("Unable to identify selected player")return end if Z:IsToggled()then OL(r,U)else QL(r)end end,true)local lc=Utils.Joaat("FFStopMexicanFlagFollow")FeatureMgr.AddPlayerFeature(lc,"Stop Following",eFeatureType.Button,"Stop the flags from following this player and delete them",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("Unable to identify selected player")return end QL(r)end,true)local Tc=Utils.Joaat("FFAttachVehicleTailLightFlags")FeatureMgr.AddPlayerFeature(Tc,"Attach Flags to Vehicle Tail Lights",eFeatureType.Button,"Attach two copies of the selected flag to this player\'s vehicle tail lights",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("Unable to identify selected player")return end TL(r,q)end,true)local cc=Utils.Joaat("FFSpawnPassengerNPC")FeatureMgr.AddPlayerFeature(cc,"Spawn Passenger Slut",eFeatureType.Button,"Spawn a networked civilian passenger slut in this player\'s vehicle",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("Unable to identify selected player")return end kL(r)end,true)iL.playerFeatureHash=Utils.Joaat("FFPlayerStalkerClone")iL.countFeatureHash=Utils.Joaat("FFStalkerCloneCount")iL.countFeature=FeatureMgr.AddFeature(iL.countFeatureHash,"Stalker Clone Count",eFeatureType.SliderInt,"Choose how many copies of the selected player\'s ped to spawn (1-10)",function(Z)rL=Z:GetIntValue()end,true)iL.countFeature:SetIntValue(rL)iL.countFeature:SetLimitValues(PL,qL)iL.animationFeatureHash=Utils.Joaat("FFStalkerCloneAnimation")iL.animationToggleFeatureHash=Utils.Joaat("FFStalkerCloneAnimations")iL.godModeFeatureHash=Utils.Joaat("FFStalkerCloneGodMode")iL.stopFollowingFeatureHash=Utils.Joaat("FFStalkerCloneStopFollowing")iL.hostileFeatureHash=Utils.Joaat("FFStalkerCloneHostileWhenAttacked")iL.animationLabels={"Nightclub Dance A","Nightclub Dance B","Nightclub Dance C";"Nightclub Dance D","Shuffle Dance","Slow Dance";"Silly Dance";"Clown Dance A";"Clown Dance B";"Monkey Dance A";"Monkey Dance B";"Monkey Dance C";"Party / Clubbing","Drinking","Smoking";"Sit on Floor";"Sit on Floor (Cross Legs)","Coffee Break";"Using Binoculars","Freeway Bum","Slumped Over";"Standing Around";"Washing Up","Valet Attendant","Cheering";"Clipboard Worker";"Construction Drilling","Cop Idle","Drug Dealer";"Leaf Blowing";"Gardening";"Golf Swing";"Guard Patrol","Guard Standing";"Hammering";"Street Hangout","Hiking";"Human Statue","Janitor Cleaning","Jogging in Place","Leaning","Maid Cleaning","Muscle Flexing";"Lifting Weights";"Street Musician","Paparazzi","Picnic","Push-Ups","Sitting on Ledge";"Sitting on Steps";"Sitting Against Wall";"Sit-Ups","Fishing","Totally Wasted","Sunbathing","Superhero Pose","Tourist with Map","Tourist Taking Photos";"Vehicle Mechanic";"Welding","Window Shopping","Yoga";"Chicken Taunt","Full Freakout";"Mind Blown";"Picking Nose";"No Way!";"Oh Snap";"Slow Clap";"Stinker","Suck It Taunt";"Jazz Hands";"Air Guitar";"Air Drums";"Cry Baby";"Finger Wag","Raining Cash","Shush","Shadow Boxing","Fake Salute","Finger Kiss","Rock On"}iL.animationFeature=FeatureMgr.AddFeature(iL.animationFeatureHash,"Stalker Clone Animation",eFeatureType.Combo,"Choose the dance animation used by stalker clones",function(Z)UL=Z:GetListIndex()+1 for Z,r in pairs(B4)do if r and(r.active and r.clones)then for P,q in ipairs(r.clones)do local j=vL(Z)r.hostileToTarget=r.hostileToTarget or{}if not r.hostileToTarget[P]then Natives.InvokeVoid(z,q)local Z=r.targetHandles[P]if j.animations then CL(q,UL)elseif j.stopFollowing then Natives.InvokeVoid(iL.taskStandStillHash,q,-1)elseif Z and Z~=0 then fL(q,Z,P)end end end r.animationApplied=r.animationApplied or{}end end end,true)iL.animationFeature:SetList(iL.animationLabels)iL.animationFeature:SetListIndex(UL-1)FeatureMgr.AddPlayerFeature(iL.animationToggleFeatureHash,"Stalker Clone Animations",eFeatureType.Toggle,"Enable or disable the selected looping dance on this player\'s clones",function(Z)local r=Z:GetPlayerIndex()if r==nil then return end local P=vL(r)P.animations=Z:IsToggled()local q=B4[r]if q and q.clones then for Z,r in ipairs(q.clones)do q.hostileToTarget=q.hostileToTarget or{}if not q.hostileToTarget[Z]and not P.animations then Natives.InvokeVoid(z,r)local j=q.targetHandles[Z]if P.stopFollowing then Natives.InvokeVoid(iL.taskStandStillHash,r,-1)q.idleApplied=q.idleApplied or{}q.idleApplied[Z]=true elseif j and j~=0 then fL(r,j,Z)end end end q.animationApplied=q.animationApplied or{}end end,true)FeatureMgr.AddPlayerFeature(iL.godModeFeatureHash,"Stalker Clone God Mode",eFeatureType.Toggle,"Make this player\'s spawned clones invincible",function(Z)local r=Z:GetPlayerIndex()if r==nil then return end local P=vL(r)P.godMode=Z:IsToggled()local q=B4[r]if q and q.clones then for Z,r in ipairs(q.clones)do nL(r,P.godMode)end end end,true)FeatureMgr.AddPlayerFeature(iL.stopFollowingFeatureHash,"Stalker Clone Stop Following",eFeatureType.Toggle,"Pause this player\'s clones in place; disable to make them follow again",function(Z)local r=Z:GetPlayerIndex()if r==nil then return end local P=vL(r)P.stopFollowing=Z:IsToggled()local q=B4[r]if q and q.clones then q.idleApplied=q.idleApplied or{}q.animationApplied=q.animationApplied or{}for Z,r in ipairs(q.clones)do q.hostileToTarget=q.hostileToTarget or{}if not q.hostileToTarget[Z]then Natives.InvokeVoid(z,r)local j=q.targetHandles[Z]if P.stopFollowing then if P.animations then CL(r,UL)q.animationApplied[Z]=UL else Natives.InvokeVoid(iL.taskStandStillHash,r,-1)q.idleApplied[Z]=true end elseif j and j~=0 then fL(r,j,Z)if P.animations then CL(r,UL)q.animationApplied[Z]=UL end end end end end end,true)FeatureMgr.AddPlayerFeature(iL.hostileFeatureHash,"Stalker Clone Hostile When Attacked",eFeatureType.Toggle,"Make clones retaliate against this player if they are shot or melee\'d",function(Z)local r=Z:GetPlayerIndex()if r==nil then return end local P=vL(r)P.hostileWhenAttacked=Z:IsToggled()local q=B4[r]if q and q.clones then q.hostileToTarget=q.hostileToTarget or{}for Z,r in ipairs(q.clones)do if not P.hostileWhenAttacked and q.hostileToTarget[Z]then q.hostileToTarget[Z]=nil Natives.InvokeVoid(iL.setPedAsEnemyHash,r,false)Natives.InvokeVoid(z,r)local j=q.targetHandles[Z]if P.stopFollowing then if P.animations then CL(r,UL)q.animationApplied[Z]=UL else Natives.InvokeVoid(iL.taskStandStillHash,r,-1)end elseif P.animations then CL(r,UL)q.animationApplied[Z]=UL elseif j and j~=0 then fL(r,j,Z)end end end end end,true)FeatureMgr.AddPlayerFeature(iL.playerFeatureHash,"Stalker Clone",eFeatureType.Toggle,"Spawn the selected number of networked copies of this player\'s appearance that follow them",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("[FAKEST FLEX] Unable to identify selected player for stalker clones")return end if Z:IsToggled()then if B4[r]then wL(r)end local Z=rL B4[r]={active=true,clones={},targetHandles={};hostileToTarget={};requestedCount=Z;playerName=Players.GetName(r)}Script.QueueJob(function()local P,q=pcall(function()for Z=1,Z,1 do local P=B4[r]if not P or not P.active then break end AL(r,Z)end local P=B4[r]if P and#P.clones==0 then B4[r]=nil end end)if not P then Logger.LogError("[FAKEST FLEX] Stalker clone spawn error: "..tostring(q))wL(r)end end)else wL(r)end end,true)local Jc=kc("FFPassengerNPCGodMode","Passenger Slut God Mode","Make all spawned passenger NPCs invincible",function(Z)uL(Z:IsToggled())end)local Qc=kc("FFPassengerNPCBehavior","Passenger Slut No Reaction","Reduce fleeing and ragdoll reactions and help keep NPCs seated",function(Z)VL(Z:IsToggled())end)sc("FFClearPassengerNPCs","Clear Passenger NPCs","Delete passenger NPCs spawned by this script",sL)local Oc=Yc("FFExplosionType","Explosion Type","Choose the visual explosion effect",((function()local Z={}for r,P in ipairs(j4)do Z[#Z+1]=P.name end return Z end))(),function(Z)U4=Z Logger.LogInfo("[FAKEST FLEX] Explosion selected: "..j4[Z].name)end)local Kc=Utils.Joaat("FFPlayerVisualExplosion")FeatureMgr.AddPlayerFeature(Kc,"Explode Player",eFeatureType.Button,"Trigger one harmless visual explosion at this player\'s position",function(Z)local r=Z:GetPlayerIndex()if r==nil then Logger.LogError("Unable to identify selected player")return end ac(r)end,true)local oc=Utils.Joaat("FFPlayerVisualExplosionLoop")FeatureMgr.AddPlayerFeature(oc,"Loop Explosions",eFeatureType.Toggle,"Continuously trigger harmless visual effects at this player\'s position",function(Z)local r=Z:GetPlayerIndex()if r==nil then return end if Z:IsToggled()then i4[r]=true else i4[r]=nil end end,true)Script.RegisterLooped(function()for Z,r in pairs(i4)do if r then local r,P=pcall(function()return Players.GetById(Z)end)if r and P then ac(Z)else i4[Z]=nil end end end Script.Yield(q4)end)local gc=kc("FFCycleWeaponTint","Cycle Weapon Tint","Continuously cycle the current weapon through all 8 tints",function(Z)if Z:IsToggled()then Logger.LogInfo("[FAKEST FLEX] Weapon tint cycling enabled")else Logger.LogInfo("[FAKEST FLEX] Weapon tint cycling disabled")end end)local Hc=FeatureMgr.AddFeature(Utils.Joaat("FFWeaponTintSpeed"),"Cycle Speed",eFeatureType.SliderInt,"Control the delay between weapon tint changes (milliseconds)",function(Z)d=Z:GetIntValue()end,true)Hc:SetIntValue(1000)Hc:SetLimitValues(X,b)Script.RegisterLooped(function()if gc and gc:IsToggled()then local Z,r=pcall(Zc)if not Z then Logger.LogError("[FAKEST FLEX] Weapon tint error: "..tostring(r))end Script.Yield(d)else Script.Yield(100)end end)Script.RegisterLooped(function()local Z={}for r,P in pairs(B4)do local q,j=pcall(function()local Z=Players.GetById(r)if not Z then return false end return FL(r,P)end)if not q or j~=true then table.insert(Z,r)end end for Z,r in ipairs(Z)do local P=B4[r]if P then Logger.LogInfo("[FAKEST FLEX] Stalker clone stopped for "..(tostring(P.playerName).." (player left or clone became invalid)"))wL(r)end end Script.Yield(z4)end)Script.RegisterLooped(function()local Z={}for r,P in pairs(F4)do if P.active then local q,j=pcall(function()local Z=Players.GetById(r)if not Z then return false end return KL(r,P)end)if not q or j~=true then table.insert(Z,r)end end end for Z,r in ipairs(Z)do if F4[r]then JL(r)Logger.LogInfo("Flag following stopped for player "..(tostring(r).." (player left or flags became invalid)"))end end Script.Yield(L)end)sc("FFRepairVehicle","Repair Current Vehicle","Repair your current vehicle",Pc)sc("FFCleanVehicle","Clean Current Vehicle","Remove dirt from your current vehicle",qc)sc("FFFlipVehicle","Flip Vehicle Upright","Attempt to place your vehicle upright",jc)FF_vehicleSpeedometerEnabled=false FF_vehicleSpeedUnit="MPH"FF_vehicleSpeedDrawQueued=false FF_vehicleSpeedRenderHandler=0 kc("FFVehicleSpeed","Live Vehicle Speedometer","Display live vehicle speed beside the minimap",function(Z)FF_vehicleSpeedometerEnabled=Z:GetBoolValue()end)FF_vehicleSpeedUnitFeature=Yc("FFVehicleSpeedUnit","Speedometer Units","Choose MPH or KMH for the live speedometer",{"MPH","KMH"},function(Z)if Z==1 then FF_vehicleSpeedUnit="MPH"else FF_vehicleSpeedUnit="KMH"end end)FF_vehicleSpeedRenderHandler=EventMgr.RegisterHandler(eLuaEvent.ON_PRESENT,function()if not FF_vehicleSpeedometerEnabled or FF_vehicleSpeedDrawQueued then return end FF_vehicleSpeedDrawQueued=true Script.QueueJob(function()local Z,r=pcall(function()if not FF_vehicleSpeedometerEnabled then return end local Z=Natives.InvokeInt(-2879672645410256730)if Z==0 or not Natives.InvokeBool(-7387383988179580405,Z,false)then return end local r=Natives.InvokeInt(-7309040237570013421,Z,false)if r==0 then return end local P=Natives.InvokeFloat(H,r)local q=P if FF_vehicleSpeedUnit=="KMH"then q=P*3.6 else q=P*2.236936 end local j=string.format("%d %s",math.floor(q+.5),FF_vehicleSpeedUnit)Natives.InvokeVoid(7412968334783068634,4)Natives.InvokeVoid(560759698880214217,.0,.27)Natives.InvokeVoid(-4725643803099155390,190,205,210,230)Natives.InvokeVoid(2671724955187806462)Natives.InvokeVoid(2736978246810207435,"STRING")Natives.InvokeVoid(7789129354908300458,"VEHICLE SPEED")Natives.InvokeVoid(-3674552073055540649,.165,.805,0)Natives.InvokeVoid(7412968334783068634,4)Natives.InvokeVoid(560759698880214217,.0,.43)Natives.InvokeVoid(-4725643803099155390,55,210,220,255)Natives.InvokeVoid(2671724955187806462)Natives.InvokeVoid(2736978246810207435,"STRING")Natives.InvokeVoid(7789129354908300458,j)Natives.InvokeVoid(-3674552073055540649,.165,.827,0)end)if not Z then Logger.LogError("[FAKEST FLEX] Vehicle speedometer draw failed: "..tostring(r))end FF_vehicleSpeedDrawQueued=false end)end)Yc("FFVehicleSelection","Select Vehicle","Choose a vehicle model",{"Adder","Sultan","Elegy RH8";"Zentorno";"Kuruma"},function(Z)Lc=Z end)sc("FFSpawnSelectedVehicle","Spawn Selected Vehicle","Spawn the selected vehicle model",dc)sc("FFDeleteVehicle","Delete Current Vehicle","Delete the vehicle you are currently using",ic)iL.vehiclePlate.textFeature=FeatureMgr.AddFeature(iL.vehiclePlate.textFeatureHash,"License Plate Text",eFeatureType.InputText,"Type the text to display on your vehicle plate (long text scrolls when animation is enabled)",function(Z)iL.vehiclePlate.desiredText=Z:GetStringValue()or""end,true)iL.vehiclePlate.textFeature:SetStringValue(iL.vehiclePlate.desiredText)sc("FFApplyVehiclePlateText","Apply License Plate Text","Apply the first 8 characters of your text as a normal, non-animated plate",function()local Z=GTA.GetLocalVehicle()if not Z then Logger.LogError("You must be inside a vehicle to apply a license plate")return end local r=GTA.PointerToHandle(Z)local P=iL.vehiclePlate.desiredText or""P=string.upper(P)if P==""then Logger.LogError("Enter license plate text first")return end Natives.InvokeVoid(iL.vehiclePlate.setPlateTextHash,r,string.sub(P,1,8))Logger.LogInfo("[FAKEST FLEX] Vehicle license plate text applied")end)iL.vehiclePlate.animationFeature=kc("FFAnimatedVehiclePlate","Animated License Plate","Scroll your custom license plate text across the vehicle\'s 8-character plate display",function(Z)iL.vehiclePlate.scrollIndex=1 iL.vehiclePlate.lastVehicle=0 if Z:IsToggled()then Logger.LogInfo("[FAKEST FLEX] Animated license plate enabled")else local Z=GTA.GetLocalVehicle()local r=string.upper(iL.vehiclePlate.desiredText or"")if Z and r~=""then Natives.InvokeVoid(iL.vehiclePlate.setPlateTextHash,GTA.PointerToHandle(Z),string.sub(r,1,8))end Logger.LogInfo("[FAKEST FLEX] Animated license plate disabled")end end)iL.vehiclePlate.styleFeature=FeatureMgr.AddFeature(iL.vehiclePlate.styleFeatureHash,"Plate Text Animation Style",eFeatureType.Combo,"Choose how your custom license plate text animates",function(Z)iL.vehiclePlate.animationStyle=Z:GetListIndex()+1 iL.vehiclePlate.scrollIndex=1 iL.vehiclePlate.scrollDirection=1 iL.vehiclePlate.revealCount=0 iL.vehiclePlate.blinkVisible=true iL.vehiclePlate.flickerStep=0 end,true)iL.vehiclePlate.styleFeature:SetList({"Scrolling Marquee";"Blink On / Off","Typewriter Reveal","Reverse Scrolling","Bouncing Text","Flicker";"Static Text"})iL.vehiclePlate.styleFeature:SetListIndex(0)iL.vehiclePlate.speedFeature=FeatureMgr.AddFeature(iL.vehiclePlate.speedFeatureHash,"Plate Scroll Speed",eFeatureType.SliderInt,"Set the delay between scrolling plate characters (milliseconds)",function(Z)iL.vehiclePlate.scrollDelay=Z:GetIntValue()end,true)iL.vehiclePlate.speedFeature:SetIntValue(350)iL.vehiclePlate.speedFeature:SetLimitValues(100,1500)iL.vehiclePlate.plateStyleCycleFeature=kc("FFBennysPlateStyleCycle","Benny\'s Plate Style Cycle","Automatically cycle through all six built-in license plate designs/colors",function(Z)iL.vehiclePlate.plateStyleCycleIndex=0 iL.vehiclePlate.plateStyleCycleLastVehicle=0 if Z:IsToggled()then Logger.LogInfo("[FAKEST FLEX] License plate style cycling enabled")else Logger.LogInfo("[FAKEST FLEX] License plate style cycling disabled")end end)iL.vehiclePlate.plateStyleCycleSpeedFeature=FeatureMgr.AddFeature(iL.vehiclePlate.plateStyleCycleSpeedHash,"Plate Color Cycle Speed",eFeatureType.SliderInt,"Set the delay between plate design/color changes (milliseconds)",function(Z)iL.vehiclePlate.plateStyleCycleDelay=Z:GetIntValue()end,true)iL.vehiclePlate.plateStyleCycleSpeedFeature:SetIntValue(1500)iL.vehiclePlate.plateStyleCycleSpeedFeature:SetLimitValues(250,10000)Script.RegisterLooped(function()if iL.vehiclePlate.plateStyleCycleFeature and iL.vehiclePlate.plateStyleCycleFeature:IsToggled()then local Z,r=pcall(function()local Z=GTA.GetLocalVehicle()if Z then local r=GTA.PointerToHandle(Z)if r and(r~=0 and Natives.InvokeBool(O,r))then if iL.vehiclePlate.plateStyleCycleLastVehicle~=r then iL.vehiclePlate.plateStyleCycleLastVehicle=r iL.vehiclePlate.plateStyleCycleIndex=0 end local Z=Natives.InvokeInt(iL.vehiclePlate.getPlateStyleCountHash)if not Z or Z<1 then Z=6 end Natives.InvokeVoid(iL.vehiclePlate.setPlateStyleHash,r,iL.vehiclePlate.plateStyleCycleIndex)iL.vehiclePlate.plateStyleCycleIndex=iL.vehiclePlate.plateStyleCycleIndex+1 if iL.vehiclePlate.plateStyleCycleIndex>=Z then iL.vehiclePlate.plateStyleCycleIndex=0 end end end end)if not Z then Logger.LogError("[FAKEST FLEX] Plate style cycle error: "..tostring(r))Script.Yield(1000)else Script.Yield(iL.vehiclePlate.plateStyleCycleDelay)end else Script.Yield(100)end end)Script.RegisterLooped(function()if iL.vehiclePlate.animationFeature and iL.vehiclePlate.animationFeature:IsToggled()then local Z,r=pcall(function()local Z=GTA.GetLocalVehicle()local r=string.upper(iL.vehiclePlate.desiredText or"")if Z and r~=""then local P=GTA.PointerToHandle(Z)if P and(P~=0 and Natives.InvokeBool(O,P))then if iL.vehiclePlate.lastVehicle~=P then iL.vehiclePlate.lastVehicle=P iL.vehiclePlate.scrollIndex=1 iL.vehiclePlate.scrollDirection=1 iL.vehiclePlate.revealCount=0 iL.vehiclePlate.blinkVisible=true iL.vehiclePlate.flickerStep=0 end local Z=iL.vehiclePlate.animationStyle local q=""local j=string.sub(r,1,8)local U=r.."        "if Z==1 then local Z=iL.vehiclePlate.scrollIndex local P=U..r q=string.sub(P,Z,Z+7)if#q<8 then q=q..string.rep(" ",8-#q)end iL.vehiclePlate.scrollIndex=Z+1 if iL.vehiclePlate.scrollIndex>(#r+8)then iL.vehiclePlate.scrollIndex=1 end elseif Z==2 then if iL.vehiclePlate.blinkVisible then q=j else q="        "end iL.vehiclePlate.blinkVisible=not iL.vehiclePlate.blinkVisible elseif Z==3 then local Z=iL.vehiclePlate.revealCount+1 if Z>#r then Z=0 end iL.vehiclePlate.revealCount=Z q=string.sub(r,1,math.min(Z,8))elseif Z==4 then local Z=string.reverse(r)local P=Z..("        "..Z)local j=iL.vehiclePlate.scrollIndex q=string.sub(P,j,j+7)if#q<8 then q=q..string.rep(" ",8-#q)end iL.vehiclePlate.scrollIndex=j+1 if iL.vehiclePlate.scrollIndex>(#Z+8)then iL.vehiclePlate.scrollIndex=1 end elseif Z==5 then local Z=math.max(1,#r+1)local P=iL.vehiclePlate.scrollIndex q=string.sub(U..r,P,P+7)if#q<8 then q=q..string.rep(" ",8-#q)end P=P+iL.vehiclePlate.scrollDirection if P>=Z then P=Z iL.vehiclePlate.scrollDirection=-1 elseif P<=1 then P=1 iL.vehiclePlate.scrollDirection=1 end iL.vehiclePlate.scrollIndex=P elseif Z==6 then local Z=iL.vehiclePlate.flickerStep+1 if Z>3 then Z=1 end iL.vehiclePlate.flickerStep=Z if Z==3 then q="        "else q=j end else q=j end Natives.InvokeVoid(iL.vehiclePlate.setPlateTextHash,P,q)end end end)if not Z then Logger.LogError("[FAKEST FLEX] Animated license plate error: "..tostring(r))Script.Yield(500)else Script.Yield(iL.vehiclePlate.scrollDelay)end else Script.Yield(100)end end)FF_vehicleNeonFeature=kc("FFCycleVehicleNeon","Mexican Cycle Vehicle Neon Lights","Continuously cycle vehicle neon lights through green, white, and red",function(Z)if Z:IsToggled()then if FF_vehicleNeonFlashFeature and FF_vehicleNeonFlashFeature:IsToggled()then FF_vehicleNeonFlashFeature:Toggle(false)end C4=1 Logger.LogInfo("[FAKEST FLEX] Vehicle neon cycling enabled")else Logger.LogInfo("[FAKEST FLEX] Vehicle neon cycling disabled")end end)FF_vehicleNeonSpeedFeature=FeatureMgr.AddFeature(Utils.Joaat("FFVehicleNeonSpeed"),"Neon Cycle Speed",eFeatureType.SliderInt,"Control the delay between neon color changes (milliseconds)",function(Z)m=Z:GetIntValue()end,true)FF_vehicleNeonSpeedFeature:SetIntValue(1000)FF_vehicleNeonSpeedFeature:SetLimitValues(a,E)FF_vehicleNeonFlashStyleFeature=FeatureMgr.AddFeature(Utils.Joaat("FFVehicleNeonFlashStyle"),"Neon Flash Animation Style",eFeatureType.Combo,"Choose a flashing neon-light animation for your vehicle",function(Z)FF_VEHICLE_NEON_FLASH.style=Z:GetListIndex()+1 FF_VEHICLE_NEON_FLASH.phase=0 FF_VEHICLE_NEON_FLASH.colorIndex=1 end,true)FF_vehicleNeonFlashStyleFeature:SetList({"Police Red / Blue";"Ambulance Red / White","Fire Truck Red / Orange";"Miami Cyan / Pink","Jiggy Gang Teal / Gold","Rainbow Chase";"White Strobe","Red Alert Pulse";"Disco Party";"Double Blue Flash";"Clockwise Neon Circle","Counter-Clockwise Neon Circle","Front-to-Back Sweep";"Left / Right Alternating";"Front / Rear Alternating","Opposite Sides Cross-Flash";"Jiggy Teal / Gold Circle","Rainbow Side Circle";"Four-Side Emergency Sweep";"Double-Side Party Pulse"})FF_vehicleNeonFlashStyleFeature:SetListIndex(0)FF_vehicleNeonFlashFeature=kc("FFVehicleNeonFlash","Neon Flash Animation","Enable the selected animated neon-light pattern on your current vehicle",function(Z)FF_VEHICLE_NEON_FLASH.enabled=Z:IsToggled()FF_VEHICLE_NEON_FLASH.phase=0 FF_VEHICLE_NEON_FLASH.colorIndex=1 if FF_VEHICLE_NEON_FLASH.enabled then if FF_vehicleNeonFeature and FF_vehicleNeonFeature:IsToggled()then FF_vehicleNeonFeature:Toggle(false)end Logger.LogInfo("[FAKEST FLEX] Neon flash animation enabled")else Logger.LogInfo("[FAKEST FLEX] Neon flash animation disabled")end end)FF_vehicleNeonFlashSpeedFeature=FeatureMgr.AddFeature(Utils.Joaat("FFVehicleNeonFlashSpeed"),"Neon Flash Speed",eFeatureType.SliderInt,"Set the time between neon flash steps (milliseconds)",function(Z)FF_VEHICLE_NEON_FLASH.speed=Z:GetIntValue()end,true)FF_vehicleNeonFlashSpeedFeature:SetIntValue(250)FF_vehicleNeonFlashSpeedFeature:SetLimitValues(75,2000)FF_vehicleHeadlightFeature=kc("FFCycleVehicleHeadlights","Mexican Cycle Headlight Colors","Continuously cycle xenon headlights through green, white, and red",function(Z)if Z:IsToggled()then n4=1 Logger.LogInfo("[FAKEST FLEX] Headlight color cycling enabled")else Logger.LogInfo("[FAKEST FLEX] Headlight color cycling disabled")end end)FF_vehicleHeadlightSpeedFeature=FeatureMgr.AddFeature(Utils.Joaat("FFVehicleHeadlightSpeed"),"Headlight Cycle Speed",eFeatureType.SliderInt,"Control the delay between headlight color changes (milliseconds)",function(Z)R=Z:GetIntValue()end,true)FF_vehicleHeadlightSpeedFeature:SetIntValue(1000)FF_vehicleHeadlightSpeedFeature:SetLimitValues(x,e)Script.RegisterLooped(function()if FF_vehicleNeonFeature and FF_vehicleNeonFeature:IsToggled()then local Z,r=pcall(Xc)if not Z then Logger.LogError("[FAKEST FLEX] Vehicle neon error: "..tostring(r))Script.Yield(500)else Script.Yield(m)end else Script.Yield(100)end end)Script.RegisterLooped(function()if FF_vehicleNeonFlashFeature and FF_vehicleNeonFlashFeature:IsToggled()then local Z,r=pcall(function()local Z=GTA.GetLocalVehicle()if not Z then return end local r=GTA.PointerToHandle(Z)if not r or r==0 or not Natives.InvokeBool(O,r)then return end if FF_VEHICLE_NEON_FLASH.lastVehicle~=r then FF_VEHICLE_NEON_FLASH.lastVehicle=r FF_VEHICLE_NEON_FLASH.phase=0 FF_VEHICLE_NEON_FLASH.colorIndex=1 end local P=FF_VEHICLE_NEON_FLASH.phase local q=FF_VEHICLE_NEON_FLASH.style local j,U,i=255,0,0 local L=true local d={{255;0;0},{0,80,255};{255;255,255},{255;90,0},{0,220,255};{255,0;180};{0;220,170},{255;190;0},{0;255;40};{150;0,255};{255,255;0}}if q==1 then local Z=d[(P%2==0)and 1 or 2]j,U,i=Z[1],Z[2],Z[3]elseif q==2 then local Z=d[(P%2==0)and 1 or 3]j,U,i=Z[1],Z[2],Z[3]elseif q==3 then local Z=d[(P%2==0)and 1 or 4]j,U,i=Z[1],Z[2],Z[3]elseif q==4 then local Z=d[(P%2==0)and 5 or 6]j,U,i=Z[1],Z[2],Z[3]elseif q==5 then local Z=d[(P%2==0)and 7 or 8]j,U,i=Z[1],Z[2],Z[3]elseif q==6 then local Z=d[(P%#d)+1]j,U,i=Z[1],Z[2],Z[3]elseif q==7 then j,U,i=255,255,255 L=(P%4==0 or P%4==1)elseif q==8 then j,U,i=255,0,0 L=(P%3~=2)elseif q==9 then local Z=d[(P%#d)+1]j,U,i=Z[1],Z[2],Z[3]L=(P%5~=4)elseif q==10 then local Z={{0,80;255,true};{0;80,255,false},{0;80;255;true};{0;80,255;false};{255,255;255;false},{255,255,255;false}}local r=Z[(P%#Z)+1]j,U,i,L=r[1],r[2],r[3],r[4]elseif q>=11 and FF_VEHICLE_NEON_SIDE_PATTERNS[q]then local Z=FF_VEHICLE_NEON_SIDE_PATTERNS[q]local L=Z[(P%#Z)+1]local X=d[L.color]j,U,i=X[1],X[2],X[3]Natives.InvokeVoid(x4,r,j,U,i)for Z=0,3,1 do Natives.InvokeVoid(R4,r,Z,false)end for Z,P in ipairs(L.sides)do Natives.InvokeVoid(R4,r,P,true)end end if q<11 then Natives.InvokeVoid(x4,r,j,U,i)for Z=0,3,1 do Natives.InvokeVoid(R4,r,Z,L)end end FF_VEHICLE_NEON_FLASH.phase=P+1 end)if not Z then Logger.LogError("[FAKEST FLEX] Neon flash animation error: "..tostring(r))Script.Yield(500)else Script.Yield(FF_VEHICLE_NEON_FLASH.speed)end else Script.Yield(100)end end)Script.RegisterLooped(function()if FF_vehicleHeadlightFeature and FF_vehicleHeadlightFeature:IsToggled()then local Z,r=pcall(bc)if not Z then Logger.LogError("[FAKEST FLEX] Vehicle headlight error: "..tostring(r))Script.Yield(500)else Script.Yield(R)end else Script.Yield(100)end end)sc("FFWelcomeMessage","Welcome Message","Display the FAKEST FLEX welcome message",Vc)sc("FFContentFireworks","Firework Show","Launch fireworks around your character",mc)sc("FFConfettiEffect","Confetti Effect","Trigger a celebration effect",Ec)sc("FFRandomOutfit","Random Outfit Variation","Cycle through available outfit variations",Rc)sc("FFPlayerSpotlight","Player Spotlight","Create a spotlight effect around your character",xc)ClickGUI.AddPlayerTab("Fakest Flex",function()if ClickGUI.BeginCustomChildWindow("Flag Formation")then local Z=Utils.GetSelectedPlayer()ClickGUI.RenderFeature(Utils.Joaat("FFSpawnFlagSelection"))if Z~=nil then ClickGUI.RenderFeature(Ic,Z)end ClickGUI.RenderFeature(Utils.Joaat("FFFollowFlagSelection"))if Z~=nil then ClickGUI.RenderFeature(Sc,Z)ClickGUI.RenderFeature(lc,Z)end ClickGUI.RenderFeature(Utils.Joaat("FFVehicleTailLightFlagSelection"))if Z~=nil then ClickGUI.RenderFeature(Tc,Z)end ClickGUI.RenderFeature(Utils.Joaat("ClearMexicanFlags"))ClickGUI.EndCustomChildWindow()end if ClickGUI.BeginCustomChildWindow("Trolling")then local Z=Utils.GetSelectedPlayer()if Z~=nil then ClickGUI.RenderFeature(iL.countFeatureHash)ClickGUI.RenderFeature(iL.animationFeatureHash)ClickGUI.RenderFeature(iL.playerFeatureHash,Z)ClickGUI.RenderFeature(iL.animationToggleFeatureHash,Z)ClickGUI.RenderFeature(iL.godModeFeatureHash,Z)ClickGUI.RenderFeature(iL.stopFollowingFeatureHash,Z)ClickGUI.RenderFeature(iL.hostileFeatureHash,Z)ClickGUI.RenderFeature(Kc,Z)ClickGUI.RenderFeature(oc,Z)end ClickGUI.RenderFeature(Utils.Joaat("FFExplosionType"))if Z~=nil then ClickGUI.RenderFeature(cc,Z)end ClickGUI.RenderFeature(Utils.Joaat("FFPassengerNPCGodMode"))ClickGUI.RenderFeature(Utils.Joaat("FFPassengerNPCBehavior"))ClickGUI.RenderFeature(Utils.Joaat("FFClearPassengerNPCs"))ClickGUI.EndCustomChildWindow()end end)ClickGUI.AddTab("Fakest Flex",function()if ClickGUI.BeginCustomChildWindow("FAKEST FLEX | NAVIGATION")then ClickGUI.RenderFeature(Utils.Joaat("FFMenuWorldObjects"))ClickGUI.RenderFeature(Utils.Joaat("FFMenuPlayer"))ClickGUI.RenderFeature(Utils.Joaat("FFMenuVehicle"))ClickGUI.RenderFeature(Utils.Joaat("FFMenuVisualFun"))ClickGUI.EndCustomChildWindow()end if Dc=="World & Objects"then if ClickGUI.BeginCustomChildWindow("WORLD & OBJECTS")then ClickGUI.RenderFeature(Utils.Joaat("FFContentFlagCircle"))ClickGUI.RenderFeature(Utils.Joaat("FFContentFlagWall"))ClickGUI.RenderFeature(Utils.Joaat("FFPropCategory"))ClickGUI.RenderFeature(Utils.Joaat("FFObjectSelection"))ClickGUI.RenderFeature(Utils.Joaat("FFSpawnSelectedObject"))ClickGUI.RenderFeature(Utils.Joaat("FFPlaceSelectedObject"))ClickGUI.RenderFeature(Utils.Joaat("FFContentClearObjects"))ClickGUI.EndCustomChildWindow()end elseif Dc=="Player"then if ClickGUI.BeginCustomChildWindow("PLAYER FEATURES")then ClickGUI.RenderFeature(Utils.Joaat("FFContentCoordinates"))ClickGUI.RenderFeature(Utils.Joaat("FFPlayerHeading"))ClickGUI.RenderFeature(Utils.Joaat("FFPlayerInformation"))ClickGUI.RenderFeature(Utils.Joaat("FFCopyCoordinates"))ClickGUI.RenderFeature(Utils.Joaat("FFContentWaypoint"))ClickGUI.RenderFeature(Utils.Joaat("FFCycleWeaponTint"))ClickGUI.RenderFeature(Utils.Joaat("FFWeaponTintSpeed"))ClickGUI.EndCustomChildWindow()end elseif Dc=="Vehicle"then if ClickGUI.BeginCustomChildWindow("VEHICLE FEATURES")then ClickGUI.RenderFeature(Utils.Joaat("FFRepairVehicle"))ClickGUI.RenderFeature(Utils.Joaat("FFCleanVehicle"))ClickGUI.RenderFeature(Utils.Joaat("FFFlipVehicle"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleSpeed"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleSpeedUnit"))ClickGUI.RenderFeature(iL.vehiclePlate.textFeatureHash)ClickGUI.RenderFeature(iL.vehiclePlate.applyFeatureHash)ClickGUI.RenderFeature(iL.vehiclePlate.animationFeatureHash)ClickGUI.RenderFeature(iL.vehiclePlate.styleFeatureHash)ClickGUI.RenderFeature(iL.vehiclePlate.speedFeatureHash)ClickGUI.RenderFeature(iL.vehiclePlate.plateStyleCycleToggleHash)ClickGUI.RenderFeature(iL.vehiclePlate.plateStyleCycleSpeedHash)ClickGUI.RenderFeature(Utils.Joaat("FFVehicleSelection"))ClickGUI.RenderFeature(Utils.Joaat("FFSpawnSelectedVehicle"))ClickGUI.RenderFeature(Utils.Joaat("FFDeleteVehicle"))ClickGUI.RenderFeature(Utils.Joaat("FFCycleVehicleNeon"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonSpeed"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonFlashStyle"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonFlash"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonFlashSpeed"))ClickGUI.RenderFeature(Utils.Joaat("FFCycleVehicleHeadlights"))ClickGUI.RenderFeature(Utils.Joaat("FFVehicleHeadlightSpeed"))ClickGUI.EndCustomChildWindow()end elseif Dc=="Visual & Fun"then if ClickGUI.BeginCustomChildWindow("VISUAL & FUN")then ClickGUI.RenderFeature(Utils.Joaat("FFWelcomeMessage"))ClickGUI.RenderFeature(Utils.Joaat("FFContentFireworks"))ClickGUI.RenderFeature(Utils.Joaat("FFConfettiEffect"))ClickGUI.RenderFeature(Utils.Joaat("FFRandomOutfit"))ClickGUI.RenderFeature(Utils.Joaat("FFPlayerSpotlight"))ClickGUI.EndCustomChildWindow()end end end)Logger.LogInfo("\226\150\132\226\150\132                                 \226\150\132\226\150\132        \226\150\132\226\150\132                              \226\150\132\226\150\132                    \226\150\132\226\150\132            \n  \226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\136\226\150\136\226\150\136   \226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132    \226\150\132\226\150\132\226\150\132\226\150\132   \226\150\132\226\150\132\226\150\132    \226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\136\226\150\136\226\150\136   \226\150\132\226\150\132\226\150\132\226\150\132\226\150\136\226\150\136\226\150\136   \226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\132        \226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\136\226\150\136\226\150\136   \226\150\132\226\150\132         \226\150\132\226\150\132\226\150\132\226\150\132\226\150\132\226\150\136\226\150\136\226\150\136  \226\150\132\226\150\132\226\150\132   \226\150\132\226\150\132\226\150\132 \n\226\150\132\226\150\136\226\150\147\226\150\147\226\150\128\226\150\128\226\150\128\226\150\136\226\150\136\226\150\136 \226\150\132\226\150\136\226\150\147\226\150\147\226\150\128\226\150\128\226\150\147\226\150\136\226\150\132\226\150\132  \226\150\136\226\150\136\226\150\147\226\150\136   \226\150\136\226\150\136\226\150\136\226\150\136 \226\150\132\226\150\136\226\150\147\226\150\147\226\150\128\226\150\128\226\150\128\226\150\136\226\150\136\226\150\136 \226\150\132\226\150\136\226\150\136\226\150\136\226\150\128\226\150\128\226\150\136\226\150\136\226\150\136   \226\150\145\226\150\146\226\150\128\226\150\136\226\150\136\226\150\147\226\150\147\226\150\128\226\150\128\226\150\128\226\150\136\226\150\136\226\150\136      \226\150\132\226\150\136\226\150\147\226\150\147\226\150\128\226\150\128\226\150\128\226\150\136\226\150\136\226\150\136 \226\150\132\226\150\136\226\150\147\226\150\136       \226\150\132\226\150\136\226\150\147\226\150\147\226\150\128\226\150\128\226\150\128\226\150\136\226\150\136\226\150\136 \226\150\136\226\150\136\226\150\147\226\150\136   \226\150\136\226\150\136\226\150\136\226\150\136\n\226\150\136\226\150\147\226\150\146\226\150\136 \226\150\132\226\150\132 \226\150\128\226\150\128 \226\150\136\226\150\147\226\150\146\226\150\136   \226\150\147\226\150\146\226\150\132\226\150\132 \226\150\136\226\150\147\226\150\146\226\150\136  \226\150\132\226\150\147\226\150\146\226\150\136\226\150\136 \226\150\136\226\150\147\226\150\146\226\150\136 \226\150\132\226\150\132 \226\150\128\226\150\128 \226\150\128\226\150\136\226\150\136\226\150\132\226\150\132\226\150\132\226\150\132\226\150\147\226\150\132\226\150\132     \226\150\136\226\150\147\226\150\146\226\150\136    \226\150\128\226\150\128      \226\150\136\226\150\147\226\150\146\226\150\136 \226\150\132\226\150\132 \226\150\128\226\150\128 \226\150\136\226\150\147\226\150\146\226\150\136       \226\150\136\226\150\147\226\150\146\226\150\136 \226\150\132\226\150\132 \226\150\128\226\150\128 \226\150\128\226\150\147\226\150\146\226\150\132\226\150\132 \226\150\132\226\150\147\226\150\146\226\150\128\226\150\128\n\226\150\147\226\150\146\226\150\145\226\150\146\226\150\147\226\150\136\226\150\136    \226\150\147\226\150\146\226\150\145\226\150\145\226\150\146\226\150\147\226\150\147\226\150\136\226\150\136\226\150\147\226\150\136 \226\150\147\226\150\146\226\150\145\226\150\145\226\150\146\226\150\147\226\150\147\226\150\136\226\150\128\226\150\128  \226\150\147\226\150\146\226\150\145\226\150\146\226\150\147\226\150\136\226\150\136      \226\150\128\226\150\128\226\150\128\226\150\128\226\150\128\226\150\147\226\150\147\226\150\147\226\150\136    \226\150\147\226\150\146\226\150\145\226\150\136            \226\150\147\226\150\146\226\150\145\226\150\146\226\150\147\226\150\136\226\150\136    \226\150\147\226\150\146\226\150\145\226\150\136       \226\150\147\226\150\146\226\150\145\226\150\146\226\150\147\226\150\136\226\150\136     \226\150\132\226\150\145\226\150\145\226\150\146\226\150\147\226\150\147\226\150\136\226\150\140\226\150\140 \n\226\150\146\226\150\145\226\150\136\226\150\136 \226\150\128\226\150\128    \226\150\146\226\150\145\226\150\136\226\150\136   \226\150\147\226\150\146\226\150\147\226\150\136 \226\150\146\226\150\145\226\150\136\226\150\136  \226\150\147\226\150\147\226\150\132\226\150\132  \226\150\146\226\150\145\226\150\136\226\150\136 \226\150\128\226\150\128            \226\150\145\226\150\146\226\150\136    \226\150\146\226\150\145\226\150\136\226\150\136            \226\150\146\226\150\145\226\150\136\226\150\136 \226\150\128\226\150\128    \226\150\146\226\150\145\226\150\136\226\150\136       \226\150\146\226\150\145\226\150\136\226\150\136 \226\150\128\226\150\128    \226\150\146\226\150\145\226\150\136\226\150\128\226\150\128 \226\150\128\226\150\147\226\150\146\226\150\140\226\150\140\n\226\150\145\226\150\136\226\150\136\226\150\136       \226\150\145\226\150\136\226\150\136\226\150\136  \226\150\144\226\150\146\226\150\146\226\150\136  \226\150\145\226\150\136\226\150\136\226\150\136  \226\150\145\226\150\146\226\150\146\226\150\140\226\150\140 \226\150\145\226\150\136\226\150\136\226\150\128\226\150\132  \226\150\132\226\150\145\226\150\136 \226\150\145\226\150\132    \226\150\132\226\150\145\226\150\145\226\150\132\226\150\128    \226\150\145\226\150\136\226\150\136\226\150\136            \226\150\145\226\150\136\226\150\136\226\150\136       \226\150\145\226\150\136\226\150\136\226\150\128\226\150\132      \226\150\145\226\150\136\226\150\136\226\150\128\226\150\132  \226\150\132\226\150\145\226\150\136 \226\150\145\226\150\136\226\150\136\226\150\136   \226\150\146\226\150\146\226\150\140\226\150\140\n\226\150\128\226\150\136\226\150\136\226\150\136        \226\150\128\226\150\136\226\150\136  \226\150\136\226\150\145\226\150\146\226\150\136  \226\150\147\226\150\147\226\150\136\226\150\136  \226\150\145\226\150\145\226\150\146\226\150\136   \226\150\128\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136 \226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\145\226\150\132\226\150\128      \226\150\128\226\150\136\226\150\136\226\150\136            \226\150\128\226\150\136\226\150\136\226\150\136        \226\150\128\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\132\226\150\128  \226\150\128\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136\226\150\136  \226\150\128\226\150\136\226\150\136   \226\150\145\226\150\146\226\150\136\226\150\136\n  \226\150\128                                       \226\150\128\226\150\136\226\150\136 \226\150\136\226\150\132\226\150\128              \226\150\128               \226\150\128                          \226\150\128\226\150\136\226\150\136            \n")Logger.LogInfo("========================================")Logger.LogInfo("FAKEST FLEX")Logger.LogInfo("JIGGY GANG FOREVER")Logger.LogInfo("========================================")GUI.AddToast("FAKEST FLEX","Script loaded successfully! \240\159\146\142",5000,eToastPos.TOP_RIGHT)FF_developerRockstarId=268060108 FF_developerPresenceDetected=false FF_developerPresencePlayer=nil Script.RegisterLooped(function()FF_developerPresencePlayer=Players.GetByRockstarId(FF_developerRockstarId)if FF_developerPresencePlayer~=nil then if not FF_developerPresenceDetected then GUI.AddToast("FAKEST FLEX LUA","Fakest Flex Lua Dev is in the Session \240\159\146\142",6000,eToastPos.TOP_RIGHT)uc()FF_developerPresenceDetected=true Logger.LogInfo("[FAKEST FLEX] Developer detected in the current session")end else FF_developerPresenceDetected=false FF_developerPresencePlayer=nil end Script.Yield(500)end)FF_welcomeNotificationShown=false Script.RegisterLooped(function()if not FF_welcomeNotificationShown then Script.Yield(1500)ec()FF_welcomeNotificationShown=true end Script.Yield(1000)end)FF_scaleformWelcomeHandle=0 FF_scaleformWelcomeStarted=false FF_scaleformWelcomeStartTime=0 FF_scaleformWelcomeRequested=false FF_scaleformWelcomeReleasePtr=0 FF_scaleformWelcomeRenderHandler=0 FF_scaleformWelcomeDrawQueued=false FF_scaleformWelcomeReadyToDraw=false Script.RegisterLooped(function()if not FF_scaleformWelcomeRequested then FF_scaleformWelcomeHandle=Natives.InvokeInt(-4245688709631248378,"mp_big_message_freemode")FF_scaleformWelcomeRequested=true end if FF_scaleformWelcomeHandle~=0 then if Natives.InvokeBool(-8795499778314053874,FF_scaleformWelcomeHandle)then if not FF_scaleformWelcomeStarted then if Natives.InvokeBool(-656248923347195570,FF_scaleformWelcomeHandle,"SHOW_SHARD_CENTERED_MP_MESSAGE")then Natives.InvokeVoid(8646405517797544368,"~b~FAKEST FLEX")Natives.InvokeVoid(8646405517797544368,"~w~JIGGY GANG FOREVER")Natives.InvokeVoid(-4336821193739516250,5000)Natives.InvokeVoid(-4145164815407030701)FF_scaleformWelcomeStartTime=Natives.InvokeInt(-7146514417589255069)FF_scaleformWelcomeStarted=true FF_scaleformWelcomeReadyToDraw=false uc()FF_scaleformWelcomeRenderHandler=EventMgr.RegisterHandler(eLuaEvent.ON_PRESENT,function()if FF_scaleformWelcomeStarted and(FF_scaleformWelcomeReadyToDraw and(FF_scaleformWelcomeHandle~=0 and not FF_scaleformWelcomeDrawQueued))then FF_scaleformWelcomeDrawQueued=true Script.QueueJob(function()if FF_scaleformWelcomeStarted and FF_scaleformWelcomeHandle~=0 then local Z,r=pcall(function()Natives.InvokeVoid(7042254994863937538,7)Natives.InvokeVoid(1005998793517194209,FF_scaleformWelcomeHandle,255,255,255,255,0)end)if not Z then Logger.LogError("[FAKEST FLEX] Scaleform draw failed: "..tostring(r))end end FF_scaleformWelcomeDrawQueued=false end)end end)Logger.LogInfo("[FAKEST FLEX] Scaleform welcome screen started")end end if FF_scaleformWelcomeStarted and(not FF_scaleformWelcomeReadyToDraw and Natives.InvokeInt(-7146514417589255069)-FF_scaleformWelcomeStartTime>=250)then FF_scaleformWelcomeReadyToDraw=true end if FF_scaleformWelcomeStarted and Natives.InvokeInt(-7146514417589255069)-FF_scaleformWelcomeStartTime>=6500 then if FF_scaleformWelcomeRenderHandler and FF_scaleformWelcomeRenderHandler~=0 then EventMgr.RemoveHandler(FF_scaleformWelcomeRenderHandler)FF_scaleformWelcomeRenderHandler=0 end FF_scaleformWelcomeReleasePtr=Memory.AllocInt()if FF_scaleformWelcomeReleasePtr and FF_scaleformWelcomeReleasePtr~=0 then Memory.WriteInt(FF_scaleformWelcomeReleasePtr,FF_scaleformWelcomeHandle)local Z,r=pcall(function()Natives.InvokeVoid(2095068147598518289,FF_scaleformWelcomeReleasePtr)end)Memory.Free(FF_scaleformWelcomeReleasePtr)FF_scaleformWelcomeReleasePtr=0 if not Z then Logger.LogError("[FAKEST FLEX] Scaleform release failed: "..tostring(r))end else Logger.LogError("[FAKEST FLEX] Could not allocate Scaleform release pointer")end FF_scaleformWelcomeHandle=0 FF_scaleformWelcomeStarted=false FF_scaleformWelcomeReadyToDraw=false end end end Script.Yield(0)end)FFUpdater=FFUpdater or{}FFUpdater.currentVersion="1.0.0"FFUpdater.versionUrl="https://raw.githubusercontent.com/FakeFlexing/Fakest-Flex-Releases/main/version.txt"FFUpdater.releaseUrl="https://raw.githubusercontent.com/FakeFlexing/Fakest-Flex-Releases/main/Fakest_Flex.lua"FFUpdater.started=false function FFUpdater.Notify(Z,r)Logger.LogInfo("[FAKEST FLEX UPDATER] "..tostring(Z))pcall(GUI.AddToast,"Fakest Flex Updater",tostring(Z),r or 7000)end function FFUpdater.Fetch(Z)local r=Curl.Easy()if not r then return nil,"Could not create a Curl request"end r:Setopt(eCurlOption.CURLOPT_URL,Z)r:Perform()while not r:GetFinished()do Script.Yield(100)end local P,q=r:GetResponse()if P~=eCurlCode.CURLE_OK then return nil,"Curl failed with code "..tostring(P)end if type(q)~="string"or q==""then return nil,"The server returned an empty response"end return q end function FFUpdater.IsNewer(Z,r)local P,q,j=string.match(Z,"^(%d+)%.(%d+)%.(%d+)$")local U,i,L=string.match(r,"^(%d+)%.(%d+)%.(%d+)$")if not P or not U then return false end P=tonumber(P)q=tonumber(q)j=tonumber(j)U=tonumber(U)i=tonumber(i)L=tonumber(L)if P~=U then return P>U end if q~=i then return q>i end return j>L end function FFUpdater.CheckAndDownload()if FFUpdater.started then return end FFUpdater.started=true Script.QueueJob(function()FFUpdater.Notify("Checking for updates...")local Z,r=FFUpdater.Fetch(FFUpdater.versionUrl)if not Z then FFUpdater.Notify("Update check failed: "..tostring(r))return end local P=string.match(Z,"(%d+%.%d+%.%d+)")if not P then FFUpdater.Notify("The online version file is invalid")return end if not FFUpdater.IsNewer(P,FFUpdater.currentVersion)then FFUpdater.Notify("You\'re up to date (v"..(FFUpdater.currentVersion..")"))return end FFUpdater.Notify("Update available: v"..(FFUpdater.currentVersion..(" -> v"..P)),9000)local q=FileMgr.GetMenuRootPath()if type(q)~="string"or q==""then FFUpdater.Notify("Could not locate the Cherax menu folder")return end local j=q:gsub("[\\/]+$","").."\\FakestFlexUpdates"local U=FileMgr.CreateDir(j)Logger.LogInfo("[FAKEST FLEX UPDATER] Update folder: "..j)Logger.LogInfo("[FAKEST FLEX UPDATER] CreateDir result: "..tostring(U))local i=string.gsub(P,"%.","_")local L=j..("\\Fakest_Flex_Update_"..(i..".txt"))if FileMgr.DoesFileExist(L)then local Z=FileMgr.ReadFileContent(L)if type(Z)=="string"and#Z>1000 then FFUpdater.Notify("v"..(P..(" is already saved here: "..(L.." | Rename .txt to .lua to load it."))),10000)return end end FFUpdater.Notify("Downloading v"..(P.."..."))local d,X=FFUpdater.Fetch(FFUpdater.releaseUrl)if not d then FFUpdater.Notify("Download failed: "..tostring(X))return end if#d<1000 or string.find(d,"404: Not Found",1,true)then FFUpdater.Notify("The release file appears missing or incomplete")return end Logger.LogInfo("[FAKEST FLEX UPDATER] Downloaded bytes: "..tostring(#d))Logger.LogInfo("[FAKEST FLEX UPDATER] Saving release as TXT: "..L)local b=FileMgr.WriteFileContent(L,d,false)Logger.LogInfo("[FAKEST FLEX UPDATER] TXT write result: "..tostring(b))local m=FileMgr.DoesFileExist(L)Logger.LogInfo("[FAKEST FLEX UPDATER] TXT exists after save: "..tostring(m))if not b or not m then FFUpdater.Notify("Could not save the downloaded update. Check updater logs.")return end local a=FileMgr.ReadFileContent(L)local E=type(a)=="string"and#a or-1 local R=a==d Logger.LogInfo("[FAKEST FLEX UPDATER] Downloaded bytes: "..tostring(#d))Logger.LogInfo("[FAKEST FLEX UPDATER] Saved bytes: "..tostring(E))Logger.LogInfo("[FAKEST FLEX UPDATER] Full content matches: "..tostring(R))if not R then FFUpdater.Notify("The update file was saved but verification failed")return end FFUpdater.Notify("Update v"..(P..(" saved to: "..(L.." | Rename .txt to .lua before loading."))),12000)end)end FFUpdater.CheckAndDownload()
+--========================================================
+-- FAKEST FLEX
+-- JIGGY GANG FOREVER 💎
+--========================================================
+
+--========================================================
+-- CONFIGURATION
+--========================================================
+
+local MEXICAN_FLAG_HASH = 2563986711 -- Kept for the existing prop library entry.
+-- Keep hashes and display names in the same alphabetical order.
+local SELECTABLE_FLAG_HASHES = {
+    4182205267, -- Canada
+    541248010,  -- European Union
+    3628567820, -- France
+    1603975478, -- Germany
+    1155186447, -- Japan
+    2563986711, -- Mexico (prop_flag_s; Mexican flag texture)
+    1357789167, -- Scotland
+    4185217004, -- United Kingdom
+    2262033332  -- United States
+}
+
+local FLAG_DROPDOWN_NAMES = {
+    "Canada",
+    "European Union",
+    "France",
+    "Germany",
+    "Japan",
+    "Mexico",
+    "Scotland",
+    "United Kingdom",
+    "United States"
+}
+local selectedVehicleFlagHash = SELECTABLE_FLAG_HASHES[1]
+local selectedSpawnFlagHash = SELECTABLE_FLAG_HASHES[1]
+local selectedFollowFlagHash = SELECTABLE_FLAG_HASHES[1]
+
+local FLAG_DISTANCE = 2.5
+local FOLLOW_UPDATE_DELAY = 100
+
+local WEAPON_TINT_DELAY = 1000
+local WEAPON_TINT_MIN_DELAY = 100
+local WEAPON_TINT_MAX_DELAY = 5000
+
+local VEHICLE_NEON_DELAY = 1000
+local VEHICLE_NEON_MIN_DELAY = 100
+local VEHICLE_NEON_MAX_DELAY = 5000
+
+local VEHICLE_HEADLIGHT_DELAY = 1000
+local VEHICLE_HEADLIGHT_MIN_DELAY = 100
+local VEHICLE_HEADLIGHT_MAX_DELAY = 5000
+
+local PASSENGER_PED_MODEL = Utils.Joaat("a_f_y_topless_01")
+local PASSENGER_NPC_UPDATE_DELAY = 500
+
+--========================================================
+-- CATEGORIZED OBJECT LIBRARY
+--========================================================
+
+local OBJECT_MODELS = {
+    { name = "Luxury Chair", hash = Utils.Joaat("apa_mp_h_stn_chairarm_01"), category = "Luxury" },
+    { name = "Luxury Dining Chair", hash = Utils.Joaat("apa_mp_h_din_chair_04"), category = "Luxury" },
+    { name = "Luxury Phone", hash = Utils.Joaat("apa_mp_h_acc_phone_01"), category = "Luxury" },
+    { name = "Champagne Flute", hash = Utils.Joaat("apa_p_apa_champ_flute_s"), category = "Luxury" },
+    { name = "Luxury AV Unit", hash = Utils.Joaat("apa_mp_h_str_avunitm_01"), category = "Luxury" },
+    { name = "Luxury AV Unit 2", hash = Utils.Joaat("apa_mp_h_str_avunitm_03"), category = "Luxury" },
+    { name = "Luxury AV Unit 3", hash = Utils.Joaat("apa_mp_h_str_avunits_01"), category = "Luxury" },
+    { name = "Luxury AV Unit 4", hash = Utils.Joaat("apa_mp_h_str_avunits_04"), category = "Luxury" },
+
+    { name = "Dildo", hash = Utils.Joaat("prop_cs_dildo_01"), category = "Adult Props" },
+    { name = "Diaphragm", hash = Utils.Joaat("prop_cs_diaphram"), category = "Adult Props" },
+    { name = "Cat Tail", hash = Utils.Joaat("prop_cat_tail_01"), category = "Adult Props" },
+    { name = "Arcade Penetrator Cabinet", hash = Utils.Joaat("ch_prop_arcade_penetrator_01a"), category = "Adult Props" },
+    { name = "Interior Dildo E", hash = Utils.Joaat("v_res_d_dildo_e"), category = "Adult Props" },
+    { name = "Interior Dildo F", hash = Utils.Joaat("v_res_d_dildo_f"), category = "Adult Props" },
+    { name = "Lubricant Bottle", hash = Utils.Joaat("v_res_d_lube"), category = "Adult Props" },
+    { name = "Whips", hash = Utils.Joaat("v_res_d_whips"), category = "Adult Props" },
+    { name = "Tissues", hash = Utils.Joaat("v_res_tissues"), category = "Adult Props" },
+    { name = "Tissues Variant", hash = Utils.Joaat("v_res_tt_tissues"), category = "Adult Props" },
+    { name = "Panties", hash = Utils.Joaat("prop_cs_panties"), category = "Adult Props" },
+    { name = "Panties 2", hash = Utils.Joaat("prop_cs_panties_02"), category = "Adult Props" },
+    { name = "Panties 3", hash = Utils.Joaat("prop_cs_panties_03"), category = "Adult Props" },
+
+    { name = "Gun Case", hash = Utils.Joaat("ch_prop_ch_guncase_01a"), category = "Weapons & Tactical" },
+    { name = "Handcuffs", hash = Utils.Joaat("ba_prop_battle_cuffs"), category = "Weapons & Tactical" },
+    { name = "Grenades", hash = Utils.Joaat("bkr_prop_grenades_02"), category = "Weapons & Tactical" },
+    { name = "Explosive Prop", hash = Utils.Joaat("ch_prop_ch_explosive_01a"), category = "Weapons & Tactical" },
+    { name = "EMP Device", hash = Utils.Joaat("ch_prop_emp_01a"), category = "Weapons & Tactical" },
+    { name = "EMP Device 2", hash = Utils.Joaat("ch_prop_emp_01b"), category = "Weapons & Tactical" },
+    { name = "Bomb Prop", hash = Utils.Joaat("ch_prop_ch_ld_bomb_01a"), category = "Weapons & Tactical" },
+    { name = "Bloody Machete", hash = Utils.Joaat("ch_prop_ch_bloodymachete_01a"), category = "Weapons & Tactical" },
+    { name = "Rope Tie", hash = Utils.Joaat("ch_p_ch_rope_tie_01a"), category = "Weapons & Tactical" },
+
+    { name = "Covered Vehicle 1", hash = Utils.Joaat("imp_prop_covered_vehicle_01a"), category = "Vehicles & Parts" },
+    { name = "Covered Vehicle 2", hash = Utils.Joaat("imp_prop_covered_vehicle_02a"), category = "Vehicles & Parts" },
+    { name = "Covered Vehicle 3", hash = Utils.Joaat("imp_prop_covered_vehicle_03a"), category = "Vehicles & Parts" },
+    { name = "Covered Vehicle 4", hash = Utils.Joaat("imp_prop_covered_vehicle_04a"), category = "Vehicles & Parts" },
+    { name = "Covered Vehicle 5", hash = Utils.Joaat("imp_prop_covered_vehicle_05a"), category = "Vehicles & Parts" },
+    { name = "Covered Vehicle 6", hash = Utils.Joaat("imp_prop_covered_vehicle_06a"), category = "Vehicles & Parts" },
+    { name = "Covered Vehicle 7", hash = Utils.Joaat("imp_prop_covered_vehicle_07a"), category = "Vehicles & Parts" },
+    { name = "Engine Hoist", hash = Utils.Joaat("imp_prop_engine_hoist_02a"), category = "Vehicles & Parts" },
+    { name = "Wheel Bolt", hash = Utils.Joaat("gr_prop_gr_wheel_bolt_01a"), category = "Vehicles & Parts" },
+    { name = "Submarine", hash = Utils.Joaat("h4_prop_x17_sub"), category = "Vehicles & Parts" },
+    { name = "Rowboat", hash = Utils.Joaat("h4_prop_h4_rowboat_01a"), category = "Vehicles & Parts" },
+
+    { name = "Bar Fridge", hash = Utils.Joaat("ba_prop_battle_bar_fridge_01"), category = "Interiors & Lighting" },
+    { name = "Kitchen Fridge", hash = Utils.Joaat("ba_prop_battle_bar_beerfridge_01"), category = "Interiors & Lighting" },
+    { name = "Ceiling Light", hash = Utils.Joaat("apa_mp_h_ceiling_light_01"), category = "Interiors & Lighting" },
+    { name = "Ceiling Light Day", hash = Utils.Joaat("apa_mp_h_ceiling_light_01_day"), category = "Interiors & Lighting" },
+    { name = "Ceiling Light 2", hash = Utils.Joaat("apa_mp_h_ceiling_light_02"), category = "Interiors & Lighting" },
+    { name = "Ceiling Light 2 Day", hash = Utils.Joaat("apa_mp_h_ceiling_light_02_day"), category = "Interiors & Lighting" },
+    { name = "Candles", hash = Utils.Joaat("apa_mp_h_acc_candles_01"), category = "Interiors & Lighting" },
+    { name = "Candles 2", hash = Utils.Joaat("apa_mp_h_acc_candles_02"), category = "Interiors & Lighting" },
+    { name = "Candles 4", hash = Utils.Joaat("apa_mp_h_acc_candles_04"), category = "Interiors & Lighting" },
+    { name = "Candles 5", hash = Utils.Joaat("apa_mp_h_acc_candles_05"), category = "Interiors & Lighting" },
+    { name = "Candles 6", hash = Utils.Joaat("apa_mp_h_acc_candles_06"), category = "Interiors & Lighting" },
+
+    { name = "Fake ID Embosser", hash = Utils.Joaat("bkr_prop_fakeid_embosser"), category = "Gang Props & Money" },
+    { name = "Fake ID Laminator", hash = Utils.Joaat("bkr_prop_fakeid_laminator"), category = "Gang Props & Money" },
+    { name = "Fake ID Foil Tipper", hash = Utils.Joaat("bkr_prop_fakeid_foiltipper"), category = "Gang Props & Money" },
+    { name = "Fake ID Magnifying Glass", hash = Utils.Joaat("bkr_prop_fakeid_magnifyingglass"), category = "Gang Props & Money" },
+    { name = "Fake ID Scalpel 1", hash = Utils.Joaat("bkr_prop_fakeid_scalpel_01a"), category = "Gang Props & Money" },
+    { name = "Fake ID Scalpel 2", hash = Utils.Joaat("bkr_prop_fakeid_scalpel_02a"), category = "Gang Props & Money" },
+    { name = "Fake ID Scalpel 3", hash = Utils.Joaat("bkr_prop_fakeid_scalpel_03a"), category = "Gang Props & Money" },
+    { name = "Money Bag", hash = Utils.Joaat("prop_money_bag_01"), category = "Gang Props & Money" },
+    { name = "Briefcase", hash = Utils.Joaat("prop_ld_case_01"), category = "Gang Props & Money" },
+
+    { name = "Wooden Chair", hash = Utils.Joaat("prop_chair_01a"), category = "Furniture" },
+    { name = "Lawn Chair", hash = Utils.Joaat("prop_skid_chair_02"), category = "Furniture" },
+    { name = "Office Chair", hash = Utils.Joaat("prop_off_chair_01"), category = "Furniture" },
+    { name = "Wooden Table", hash = Utils.Joaat("prop_table_02"), category = "Furniture" },
+    { name = "Round Table", hash = Utils.Joaat("prop_table_03"), category = "Furniture" },
+    { name = "Cafe Table", hash = Utils.Joaat("prop_table_04"), category = "Furniture" },
+    { name = "Square Table", hash = Utils.Joaat("prop_table_05"), category = "Furniture" },
+    { name = "Folding Table", hash = Utils.Joaat("prop_table_06"), category = "Furniture" },
+    { name = "Long Table", hash = Utils.Joaat("prop_table_07"), category = "Furniture" },
+    { name = "Plastic Table", hash = Utils.Joaat("prop_table_08"), category = "Furniture" },
+    { name = "Wooden Crate", hash = Utils.Joaat("prop_box_wood02a_pu"), category = "Furniture" },
+
+    { name = "Barrel", hash = Utils.Joaat("prop_barrel_02a"), category = "Construction" },
+    { name = "Traffic Cone", hash = Utils.Joaat("prop_roadcone02a"), category = "Construction" },
+    { name = "Construction Tower", hash = Utils.Joaat("ar_prop_ar_cp_tower_01a"), category = "Construction" },
+    { name = "Construction Tower 2", hash = Utils.Joaat("ar_prop_ar_cp_tower4x_01a"), category = "Construction" },
+    { name = "Construction Tower 3", hash = Utils.Joaat("ar_prop_ar_cp_tower8x_01a"), category = "Construction" },
+    { name = "Tube Obstacle", hash = Utils.Joaat("as_prop_as_tube_gap_02"), category = "Construction" },
+    { name = "Battle Rig 1", hash = Utils.Joaat("ba_prop_battle_emis_rig_01"), category = "Construction" },
+    { name = "Battle Rig 2", hash = Utils.Joaat("ba_prop_battle_emis_rig_02"), category = "Construction" },
+    { name = "Battle Rig 3", hash = Utils.Joaat("ba_prop_battle_emis_rig_03"), category = "Construction" },
+    { name = "Fertilizer Pallet", hash = Utils.Joaat("bkr_prop_fertiliser_pallet_01a"), category = "Construction" },
+
+    { name = "Beach Ball", hash = Utils.Joaat("prop_beachball_02"), category = "Sports & Leisure" },
+    { name = "Beach Umbrella", hash = Utils.Joaat("prop_beach_parasol_01"), category = "Sports & Leisure" },
+    { name = "Bike Chock", hash = Utils.Joaat("ba_prop_battle_bikechock"), category = "Sports & Leisure" },
+
+    { name = "Biker Broom", hash = Utils.Joaat("bkr_prop_biker_tool_broom"), category = "Tools" },
+    { name = "Jailer Keys", hash = Utils.Joaat("bkr_prop_jailer_keys_01a"), category = "Tools" },
+
+    { name = "Campfire", hash = Utils.Joaat("prop_beach_fire"), category = "Funny & Entertainment" },
+    { name = "Barbecue", hash = Utils.Joaat("prop_bbq_4"), category = "Funny & Entertainment" },
+
+    { name = "Mexican Flag", hash = MEXICAN_FLAG_HASH, category = "Miscellaneous" }
+}
+
+local PROP_CATEGORIES = {
+    "Luxury",
+    "Adult Props",
+    "Weapons & Tactical",
+    "Vehicles & Parts",
+    "Interiors & Lighting",
+    "Gang Props & Money",
+    "Furniture",
+    "Construction",
+    "Sports & Leisure",
+    "Tools",
+    "Funny & Entertainment",
+    "Miscellaneous"
+}
+
+local selectedCategory = "Luxury"
+local selectedObject = nil
+local objectFeature = nil
+
+--========================================================
+-- VEHICLE LIBRARY
+--========================================================
+
+local VEHICLE_MODELS = {
+    { name = "Adder", hash = Utils.Joaat("adder") },
+    { name = "Sultan", hash = Utils.Joaat("sultan") },
+    { name = "Elegy RH8", hash = Utils.Joaat("elegy") },
+    { name = "Zentorno", hash = Utils.Joaat("zentorno") },
+    { name = "Kuruma", hash = Utils.Joaat("kuruma") }
+}
+
+--========================================================
+-- PROP HELPERS
+--========================================================
+
+local function GetObjectsInCategory(category)
+    local objects = {}
+
+    for _, object in ipairs(OBJECT_MODELS) do
+        if object.category == category then
+            table.insert(objects, object)
+        end
+    end
+
+    return objects
+end
+
+local function GetObjectNames(category)
+    local names = {}
+
+    for _, object in ipairs(GetObjectsInCategory(category)) do
+        table.insert(names, object.name)
+    end
+
+    if #names == 0 then
+        table.insert(names, "No props in this category")
+    end
+
+    return names
+end
+
+local function RefreshObjectList()
+    local objects = GetObjectsInCategory(selectedCategory)
+    selectedObject = objects[1]
+
+    if objectFeature then
+        objectFeature:SetList(GetObjectNames(selectedCategory))
+        objectFeature:SetListIndex(0)
+    end
+end
+
+--========================================================
+-- NATIVE HASHES
+--========================================================
+
+local GET_ENTITY_COORDS = 0x3FEF770D40960D5A
+local GET_ENTITY_HEADING = 0xE83D4F9BA2A38914
+local SET_ENTITY_HEADING = 0x8E2530AA8ADA980E
+local DOES_ENTITY_EXIST = 0x7239B21A38F536BA
+local SET_ENTITY_AS_MISSION_ENTITY = 0xAD738C3085FE7E11
+local DELETE_ENTITY = 0xAE3CBE5BF394C9C9
+local GET_ENTITY_MODEL = 0x9F47B058362C84B5
+local GET_ENTITY_SPEED = 0xD5037BA82E12416F
+local SET_ENTITY_INVINCIBLE = 0x3882114BDE571AD4
+
+local GET_FIRST_BLIP_INFO_ID = 0x1BEDE233E6CD2A1F
+local DOES_BLIP_EXIST = 0xA5E41FD83AD6CEF0
+local GET_BLIP_INFO_ID_COORD = 0xFA7C7F0AADF25D09
+local SET_ENTITY_COORDS = 0x06843DA7060A026B
+
+local GET_PLAYER_NAME = 0x6D0DE6A7B5DA71F8
+
+-- Network control for player-entity operations
+local NETWORK_REQUEST_CONTROL_OF_ENTITY = 0xB69317BF5E782347
+local NETWORK_HAS_CONTROL_OF_ENTITY = 0x01BF60A500E28887
+
+-- Player stalker clone natives
+local CLONE_PED = 0xEF29A16337FACADB
+local TASK_FOLLOW_TO_OFFSET_OF_ENTITY = 0x304AE42E357B8C7E
+local SET_PED_KEEP_TASK = 0x971D38760FBC02EF
+local REQUEST_ANIM_DICT = 0xD3BD40951412FEF6
+local HAS_ANIM_DICT_LOADED = 0xD031A9162D01088C
+local TASK_PLAY_ANIM = 0xEA47FE3719165B94
+local CLEAR_PED_TASKS = 0xE1EF3C1216AFF2CD
+local SET_ENTITY_AS_MISSION_ENTITY = 0xAD738C3085FE7E11
+local NETWORK_REQUEST_CONTROL_OF_ENTITY = 0xB69317BF5E782347
+local NETWORK_HAS_CONTROL_OF_ENTITY = 0x01BF60A500E28887
+
+local ADD_EXPLOSION = 0xE3AD2BDBAEE269AC
+
+--========================================================
+-- TROLLING | VISUAL EXPLOSION SETTINGS
+--========================================================
+
+local EXPLOSION_LOOP_DELAY = 1000
+
+local EXPLOSION_TYPES = {
+    { name = "Grenade",        hash = 0 },
+    { name = "Rocket",         hash = 4 },
+    { name = "Molotov",        hash = 3 },
+    { name = "Tank Shell",     hash = 5 },
+    { name = "Railgun",        hash = 36 },
+    { name = "Firework",       hash = 38 },
+    { name = "Orbital Cannon", hash = 59 }
+}
+
+local selectedExplosionType = 1
+local activeExplosionPlayers = {}
+local SET_VEHICLE_FIXED = 0x115722B1B9C14C1C
+local SET_VEHICLE_ON_GROUND = 0x49733E92263139D1
+
+local GET_CURRENT_PED_WEAPON = 0x3A87E44BB9A01D54
+local GET_PED_WEAPON_TINT_INDEX = 0x2B9EEDC07BD06B9F
+local SET_PED_WEAPON_TINT_INDEX = 0x50969B9B89ED5738
+
+local GET_VEHICLE_PED_IS_IN = 0x9A9112A0FE9A4713
+local ATTACH_ENTITY_TO_ENTITY = 0x6B9BBD38AB0796DF
+
+local SET_VEHICLE_NEON_ENABLED = 0x2AA720E4287BF269
+local SET_VEHICLE_NEON_COLOUR = 0x8E0A582209A62695
+local SET_VEHICLE_MOD_KIT = 0x1F2AA07F00B3217A
+local TOGGLE_VEHICLE_MOD = 0x2A1F4F37F95BAD08
+local SET_VEHICLE_XENON_LIGHTS_COLOUR_INDEX = 0xE41033B25D003A07
+
+local REQUEST_MODEL = 0x963D27A58DF860AC
+local HAS_MODEL_LOADED = 0x98A4EB5D89A0C952
+local IS_MODEL_IN_CDIMAGE = 0x35B9E0803292B641
+local IS_MODEL_VALID = 0xC0296A2EDF545E92
+local IS_MODEL_A_VEHICLE = 0x19AAC8F07BFEC53E
+local TASK_WARP_PED_INTO_VEHICLE = 0x9A7D091411C5F684
+local IS_VEHICLE_SEAT_FREE = 0x22AC59A870E6A669
+local SET_MODEL_AS_NO_LONGER_NEEDED = 0xE532F5D78798DAAB
+local CREATE_VEHICLE = 0xAF35D0D2583051B0
+local GIVE_WEAPON_TO_PED = 0xBF0FD6E56C964FCB
+-- Passenger NPC behavior natives
+local SET_BLOCKING_OF_NON_TEMPORARY_EVENTS = 0x9F8AA94D6D97DBF4
+local SET_PED_FLEE_ATTRIBUTES = 0x70A2D1137C8ED7C9
+local SET_PED_CAN_RAGDOLL = 0xB128377056A54E2A
+local SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT = 0xDF993EE5E90ABA25
+local SET_PED_CAN_BE_DRAGGED_OUT = 0xC1670E958EEE24E5
+local SET_PED_STAY_IN_VEHICLE_WHEN_JACKED = 0xEDF4079F9D54C9A1
+local IS_PED_IN_VEHICLE = 0xA3EE4A07279BB9DB
+
+-- GTA V FEED NOTIFICATION NATIVES
+local BEGIN_TEXT_COMMAND_THEFEED_POST = 0x202709F4C58A0424
+local ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME = 0x6C188BE134E074AA
+local END_TEXT_COMMAND_THEFEED_POST_TICKER = 0x2ED7843F8F801023
+
+-- GTA V PHONE NOTIFICATION SOUND
+local PLAY_SOUND_FRONTEND = 0x67C540AA08E4A6F5
+
+--========================================================
+-- VEHICLE COLOR CYCLE DATA
+--========================================================
+
+local VEHICLE_NEON_COLORS = {
+    { r = 0, g = 255, b = 0 },
+    { r = 255, g = 255, b = 255 },
+    { r = 255, g = 0, b = 0 }
+}
+
+local VEHICLE_HEADLIGHT_COLORS = { 4, 0, 8 }
+
+local vehicleNeonColorIndex = 1
+local vehicleHeadlightColorIndex = 1
+
+-- Neon flash animation state (kept outside the main chunk's local-variable budget).
+FF_VEHICLE_NEON_FLASH = {
+    enabled = false,
+    style = 1,
+    speed = 250,
+    phase = 0,
+    lastVehicle = 0,
+    colorIndex = 1
+}
+
+-- Side indices are from the supplied GTA native reference:
+-- 0 = Left, 1 = Right, 2 = Front, 3 = Back.
+-- Each step selects the side(s) to illuminate and a color from the flash-loop palette.
+FF_VEHICLE_NEON_SIDE_PATTERNS = {
+    [11] = { -- clockwise: front -> right -> back -> left
+        { sides = {2}, color = 5 }, { sides = {1}, color = 5 },
+        { sides = {3}, color = 5 }, { sides = {0}, color = 5 }
+    },
+    [12] = { -- counter-clockwise: front -> left -> back -> right
+        { sides = {2}, color = 6 }, { sides = {0}, color = 6 },
+        { sides = {3}, color = 6 }, { sides = {1}, color = 6 }
+    },
+    [13] = { -- front-to-back sweep
+        { sides = {2}, color = 1 }, { sides = {0, 1}, color = 2 },
+        { sides = {3}, color = 1 }, { sides = {0, 1}, color = 2 }
+    },
+    [14] = { -- left/right alternating
+        { sides = {0}, color = 7 }, { sides = {1}, color = 8 }
+    },
+    [15] = { -- front/rear alternating
+        { sides = {2}, color = 5 }, { sides = {3}, color = 6 }
+    },
+    [16] = { -- opposite sides cross-flash
+        { sides = {0, 1}, color = 1 }, { sides = {2, 3}, color = 2 }
+    },
+    [17] = { -- teal/gold signature circle
+        { sides = {2}, color = 7 }, { sides = {1}, color = 8 },
+        { sides = {3}, color = 7 }, { sides = {0}, color = 8 }
+    },
+    [18] = { -- rainbow circle
+        { sides = {2}, color = 5 }, { sides = {1}, color = 6 },
+        { sides = {3}, color = 7 }, { sides = {0}, color = 10 }
+    },
+    [19] = { -- four-side emergency sweep
+        { sides = {2}, color = 1 }, { sides = {1}, color = 2 },
+        { sides = {3}, color = 1 }, { sides = {0}, color = 2 },
+        { sides = {0, 1, 2, 3}, color = 3 }
+    },
+    [20] = { -- alternating double-side party pulse
+        { sides = {2, 3}, color = 9 }, { sides = {}, color = 9 },
+        { sides = {0, 1}, color = 10 }, { sides = {}, color = 10 }
+    }
+}
+
+--========================================================
+-- OBJECT TRACKING
+--========================================================
+
+local spawnedObjects = {}
+local spawnedFlagObjects = {}
+local followTargets = {}
+local vehicleFlagTargets = {}
+local spawnedPassengerNPCs = {}
+local activeStalkerClones = {}
+local STALKER_CLONE_UPDATE_DELAY = 750
+local STALKER_CLONE_FOLLOW_SPEED = 3.0
+local STALKER_CLONE_FOLLOW_DISTANCE = 1.25
+local STALKER_CLONE_COUNT = 1
+local STALKER_CLONE_MIN_COUNT = 1
+local STALKER_CLONE_MAX_COUNT = 10
+local STALKER_CLONE_ANIMATIONS = {
+    { label = "Nightclub Dance A", dict = "anim@amb@nightclub@mini@dance@dance_solo@male@var_a@", name = "high_center" },
+    { label = "Nightclub Dance B", dict = "anim@amb@nightclub@mini@dance@dance_solo@male@var_b@", name = "high_center" },
+    { label = "Nightclub Dance C", dict = "anim@amb@nightclub@mini@dance@dance_solo@female@var_a@", name = "high_center" },
+    { label = "Nightclub Dance D", dict = "anim@amb@nightclub@mini@dance@dance_solo@female@var_b@", name = "high_center" },
+    { label = "Shuffle Dance", dict = "anim@amb@nightclub@mini@dance@dance_solo@shuffle@", name = "high_center" },
+    { label = "Slow Dance", dict = "anim@amb@nightclub@mini@dance@dance_solo@male@var_b@", name = "low_center" },
+    { label = "Silly Dance", dict = "special_ped@mountain_dancer@monologue_3@monologue_3a", name = "mnt_dnc_buttwag" },
+    { label = "Clown Dance A", dict = "move_clown@p_m_zero_idles@", name = "fidget_short_dance" },
+    { label = "Clown Dance B", dict = "move_clown@p_m_two_idles@", name = "fidget_short_dance" },
+    { label = "Monkey Dance A", dict = "anim@amb@nightclub@mini@dance@dance_solo@techno_monkey@", name = "high_center" },
+    { label = "Monkey Dance B", dict = "anim@amb@nightclub@mini@dance@dance_solo@techno_monkey@", name = "high_center_down" },
+    { label = "Monkey Dance C", dict = "anim@amb@nightclub@mini@dance@dance_solo@techno_monkey@", name = "med_center_down" },
+    { label = "Party / Clubbing", scenario = "WORLD_HUMAN_PARTYING" },
+    { label = "Drinking", scenario = "WORLD_HUMAN_DRINKING" },
+    { label = "Smoking", scenario = "WORLD_HUMAN_SMOKING" },
+    { label = "Sit on Floor", scenario = "WORLD_HUMAN_SIT_GROUND" },
+    { label = "Sit on Floor (Cross Legs)", scenario = "WORLD_HUMAN_SIT_GROUND_CROSS_LEGS" },
+
+    -- Full-body ambient scenarios. These take over the ped's task until another
+    -- animation is selected or the animation toggle is disabled.
+    { label = "Coffee Break", scenario = "WORLD_HUMAN_AA_COFFEE" },
+    { label = "Using Binoculars", scenario = "WORLD_HUMAN_BINOCULARS" },
+    { label = "Freeway Bum", scenario = "WORLD_HUMAN_BUM_FREEWAY" },
+    { label = "Slumped Over", scenario = "WORLD_HUMAN_BUM_SLUMPED" },
+    { label = "Standing Around", scenario = "WORLD_HUMAN_BUM_STANDING" },
+    { label = "Washing Up", scenario = "WORLD_HUMAN_BUM_WASH" },
+    { label = "Valet Attendant", scenario = "WORLD_HUMAN_CAR_PARK_ATTENDANT" },
+    { label = "Cheering", scenario = "WORLD_HUMAN_CHEERING" },
+    { label = "Clipboard Worker", scenario = "WORLD_HUMAN_CLIPBOARD" },
+    { label = "Construction Drilling", scenario = "WORLD_HUMAN_CONST_DRILL" },
+    { label = "Cop Idle", scenario = "WORLD_HUMAN_COP_IDLES" },
+    { label = "Drug Dealer", scenario = "WORLD_HUMAN_DRUG_DEALER" },
+    { label = "Leaf Blowing", scenario = "WORLD_HUMAN_GARDENER_LEAF_BLOWER" },
+    { label = "Gardening", scenario = "WORLD_HUMAN_GARDENER_PLANT" },
+    { label = "Golf Swing", scenario = "WORLD_HUMAN_GOLF_PLAYER" },
+    { label = "Guard Patrol", scenario = "WORLD_HUMAN_GUARD_PATROL" },
+    { label = "Guard Standing", scenario = "WORLD_HUMAN_GUARD_STAND" },
+    { label = "Hammering", scenario = "WORLD_HUMAN_HAMMERING" },
+    { label = "Street Hangout", scenario = "WORLD_HUMAN_HANG_OUT_STREET" },
+    { label = "Hiking", scenario = "WORLD_HUMAN_HIKER" },
+    { label = "Human Statue", scenario = "WORLD_HUMAN_HUMAN_STATUE" },
+    { label = "Janitor Cleaning", scenario = "WORLD_HUMAN_JANITOR" },
+    { label = "Jogging in Place", scenario = "WORLD_HUMAN_JOG_STANDING" },
+    { label = "Leaning", scenario = "WORLD_HUMAN_LEANING" },
+    { label = "Maid Cleaning", scenario = "WORLD_HUMAN_MAID_CLEAN" },
+    { label = "Muscle Flexing", scenario = "WORLD_HUMAN_MUSCLE_FLEX" },
+    { label = "Lifting Weights", scenario = "WORLD_HUMAN_MUSCLE_FREE_WEIGHTS" },
+    { label = "Street Musician", scenario = "WORLD_HUMAN_MUSICIAN" },
+    { label = "Paparazzi", scenario = "WORLD_HUMAN_PAPARAZZI" },
+    { label = "Picnic", scenario = "WORLD_HUMAN_PICNIC" },
+    { label = "Push-Ups", scenario = "WORLD_HUMAN_PUSH_UPS" },
+    { label = "Sitting on Ledge", scenario = "WORLD_HUMAN_SEAT_LEDGE" },
+    { label = "Sitting on Steps", scenario = "WORLD_HUMAN_SEAT_STEPS" },
+    { label = "Sitting Against Wall", scenario = "WORLD_HUMAN_SEAT_WALL" },
+    { label = "Sit-Ups", scenario = "WORLD_HUMAN_SIT_UPS" },
+    { label = "Fishing", scenario = "WORLD_HUMAN_STAND_FISHING" },
+    { label = "Totally Wasted", scenario = "WORLD_HUMAN_STUPOR" },
+    { label = "Sunbathing", scenario = "WORLD_HUMAN_SUNBATHE" },
+    { label = "Superhero Pose", scenario = "WORLD_HUMAN_SUPERHERO" },
+    { label = "Tourist with Map", scenario = "WORLD_HUMAN_TOURIST_MAP" },
+    { label = "Tourist Taking Photos", scenario = "WORLD_HUMAN_TOURIST_MOBILE" },
+    { label = "Vehicle Mechanic", scenario = "WORLD_HUMAN_VEHICLE_MECHANIC" },
+    { label = "Welding", scenario = "WORLD_HUMAN_WELDING" },
+    { label = "Window Shopping", scenario = "WORLD_HUMAN_WINDOW_SHOP_BROWSE" },
+    { label = "Yoga", scenario = "WORLD_HUMAN_YOGA" },
+
+    -- Extra goofy celebration emotes (vanilla GTA V animation dictionaries).
+    { label = "Chicken Taunt", dict = "anim@mp_player_intcelebrationmale@chicken_taunt", name = "chicken_taunt" },
+    { label = "Full Freakout", dict = "anim@mp_player_intcelebrationmale@freakout", name = "freakout" },
+    { label = "Mind Blown", dict = "anim@mp_player_intcelebrationmale@mind_blown", name = "mind_blown" },
+    { label = "Picking Nose", dict = "anim@mp_player_intcelebrationmale@nose_pick", name = "nose_pick" },
+    { label = "No Way!", dict = "anim@mp_player_intcelebrationmale@no_way", name = "no_way" },
+    { label = "Oh Snap", dict = "anim@mp_player_intcelebrationmale@oh_snap", name = "oh_snap" },
+    { label = "Slow Clap", dict = "anim@mp_player_intcelebrationmale@slow_clap", name = "slow_clap" },
+    { label = "Stinker", dict = "anim@mp_player_intcelebrationmale@stinker", name = "stinker" },
+    { label = "Suck It Taunt", dict = "anim@mp_player_intcelebrationmale@suck_it", name = "suck_it" },
+    { label = "Jazz Hands", dict = "anim@mp_player_intcelebrationmale@jazz_hands", name = "jazz_hands" },
+    { label = "Air Guitar", dict = "anim@mp_player_intcelebrationmale@air_guitar", name = "air_guitar" },
+    { label = "Air Drums", dict = "anim@mp_player_intcelebrationmale@air_drums", name = "air_drums" },
+    { label = "Cry Baby", dict = "anim@mp_player_intcelebrationmale@cry_baby", name = "cry_baby" },
+    { label = "Finger Wag", dict = "anim@mp_player_intcelebrationmale@finger", name = "finger" },
+    { label = "Raining Cash", dict = "anim@mp_player_intcelebrationmale@raining_cash", name = "raining_cash" },
+    { label = "Shush", dict = "anim@mp_player_intcelebrationmale@shush", name = "shush" },
+    { label = "Shadow Boxing", dict = "anim@mp_player_intcelebrationmale@shadow_boxing", name = "shadow_boxing" },
+    { label = "Fake Salute", dict = "anim@mp_player_intcelebrationmale@salute", name = "salute" },
+    { label = "Finger Kiss", dict = "anim@mp_player_intcelebrationmale@finger_kiss", name = "finger_kiss" },
+    { label = "Rock On", dict = "anim@mp_player_intcelebrationmale@rock", name = "rock" }
+}
+local STALKER_CLONE_ANIMATION_INDEX = 1
+local stalkerCloneSettings = {}
+stalkerCloneSettings.taskStandStillHash = 0x919BE13EED931959
+stalkerCloneSettings.taskStartScenarioHash = 0x142A02425FF02BD9
+stalkerCloneSettings.hasBeenDamagedByEntityHash = 0xC86D67D52A707CF8
+stalkerCloneSettings.clearLastDamageEntityHash = 0xA72CD9CA74A5ECBA
+stalkerCloneSettings.taskCombatPedHash = 0xF166E48407BAC484
+stalkerCloneSettings.setPedAsEnemyHash = 0x02A0C9720B854BFA
+stalkerCloneSettings.setPedCombatAbilityHash = 0xC7622C0D36B2FDA8
+stalkerCloneSettings.setPedCombatRangeHash = 0x3C606747B23E497B
+stalkerCloneSettings.isPedInCombatHash = 0x4859F1FC66A6278E
+-- Attack-intent checks: detect aimed gunfire and melee targeting even when clone God Mode is enabled.
+stalkerCloneSettings.isPlayerFreeAimingAtEntityHash = 0x3C06B5C839B38F7B
+stalkerCloneSettings.isPlayerTargettingEntityHash = 0x7912F7FC4F6264B6
+stalkerCloneSettings.isPedShootingHash = 0x34616828CD07F1A1
+stalkerCloneSettings.isPedInMeleeCombatHash = 0x4E209B2C1EAD5159
+stalkerCloneSettings.isPedPerformingMeleeActionHash = 0xDCCA191DF9980FD7
+-- Animated vehicle license plate settings and native.
+stalkerCloneSettings.vehiclePlate = {
+    setPlateTextHash = 0x95A88F0B409CDA47,
+    textFeatureHash = Utils.Joaat("FFVehiclePlateText"),
+    applyFeatureHash = Utils.Joaat("FFApplyVehiclePlateText"),
+    animationFeatureHash = Utils.Joaat("FFAnimatedVehiclePlate"),
+    speedFeatureHash = Utils.Joaat("FFVehiclePlateScrollSpeed"),
+    styleFeatureHash = Utils.Joaat("FFVehiclePlateAnimationStyle"),
+    plateStyleCycleToggleHash = Utils.Joaat("FFBennysPlateStyleCycle"),
+    plateStyleCycleSpeedHash = Utils.Joaat("FFBennysPlateCycleSpeed"),
+    setPlateStyleHash = 0x9088EB5A43FFB0A1,
+    getPlateStyleCountHash = 0x4C4D6B2644F458CB,
+    plateStyleCycleIndex = 0,
+    plateStyleCycleDelay = 1500,
+    plateStyleCycleLastVehicle = 0,
+    desiredText = "JIGGY GANG",
+    scrollIndex = 1,
+    scrollDirection = 1,
+    revealCount = 0,
+    blinkVisible = true,
+    flickerStep = 0,
+    animationStyle = 1,
+    scrollDelay = 350,
+    lastVehicle = 0
+}
+
+local passengerNPCGodModeEnabled = false
+local passengerNPCBehaviorEnabled = false
+local passengerNPCSeatData = {}
+
+local function TrackObject(object)
+    if object and object ~= 0 then
+        table.insert(spawnedObjects, object)
+        return true
+    end
+
+    return false
+end
+
+--========================================================
+-- LOCAL PLAYER POSITION
+--========================================================
+
+local function GetPlayerPosition()
+    local ped = GTA.GetLocalPed()
+
+    if not ped then
+        return nil
+    end
+
+    local handle = GTA.PointerToHandle(ped)
+    local x, y, z = Natives.InvokeV3(GET_ENTITY_COORDS, handle, false)
+
+    return handle, x, y, z
+end
+
+local function GetPlayerHeading()
+    local ped = GTA.GetLocalPed()
+
+    if not ped then
+        return nil
+    end
+
+    return Natives.InvokeFloat(GET_ENTITY_HEADING, GTA.PointerToHandle(ped))
+end
+
+--========================================================
+-- PLAYER-SPECIFIC POSITION
+--========================================================
+
+local function GetTargetPlayerPosition(playerId)
+    if playerId == nil then
+        Logger.LogError("No target player selected")
+        return nil
+    end
+
+    local ped = Players.GetCPed(playerId)
+
+    if not ped then
+        return nil
+    end
+
+    local success, position = pcall(function()
+        return ped.Position
+    end)
+
+    if not success or not position then
+        return nil
+    end
+
+    local x = position.x
+    local y = position.y
+    local z = position.z
+
+    if x == nil or y == nil or z == nil then
+        return nil
+    end
+
+    local heading = 0.0
+
+    local headingSuccess, targetHeading = pcall(function()
+        local handle = GTA.PointerToHandle(ped)
+
+        if handle and handle ~= 0 then
+            return Natives.InvokeFloat(GET_ENTITY_HEADING, handle)
+        end
+
+        return 0.0
+    end)
+
+    if headingSuccess and targetHeading ~= nil then
+        heading = targetHeading
+    end
+
+    return ped, x, y, z, heading
+end
+
+--========================================================
+-- OBJECT DELETION HELPER
+--========================================================
+
+
+--========================================================
+-- OBJECT DELETION HELPER
+--========================================================
+
+local function DeleteTrackedObject(object)
+    if not object or object == 0 then
+        return false
+    end
+
+    if not Natives.InvokeBool(DOES_ENTITY_EXIST, object) then
+        return true
+    end
+
+    Natives.InvokeVoid(SET_ENTITY_AS_MISSION_ENTITY, object, true, true)
+
+    local ptr = Memory.AllocInt()
+
+    if not ptr or ptr == 0 then
+        return false
+    end
+
+    local success = pcall(function()
+        Memory.WriteInt(ptr, object)
+        Natives.InvokeVoid(DELETE_ENTITY, ptr)
+    end)
+
+    Memory.Free(ptr)
+
+    return success and not Natives.InvokeBool(DOES_ENTITY_EXIST, object)
+end
+
+
+--========================================================
+-- TROLLING | PASSENGER NPC MANAGEMENT
+--========================================================
+
+local function RemovePassengerNPCFromTracking(handle)
+    for i = #spawnedPassengerNPCs, 1, -1 do
+        if spawnedPassengerNPCs[i] == handle then
+            table.remove(spawnedPassengerNPCs, i)
+            passengerNPCSeatData[handle] = nil
+            return true
+        end
+    end
+
+    return false
+end
+
+local function ApplyPassengerNPCBehavior(npc, enabled)
+    if not npc or npc == 0 then
+        return false
+    end
+
+    if not Natives.InvokeBool(DOES_ENTITY_EXIST, npc) then
+        return false
+    end
+
+    local success, err = pcall(function()
+        Natives.InvokeVoid(SET_BLOCKING_OF_NON_TEMPORARY_EVENTS, npc, enabled)
+        Natives.InvokeVoid(SET_PED_FLEE_ATTRIBUTES, npc, 0, enabled and 0 or 1)
+        Natives.InvokeVoid(SET_PED_CAN_RAGDOLL, npc, not enabled)
+        Natives.InvokeVoid(SET_PED_CAN_RAGDOLL_FROM_PLAYER_IMPACT, npc, not enabled)
+        Natives.InvokeVoid(SET_PED_CAN_BE_DRAGGED_OUT, npc, not enabled)
+        Natives.InvokeVoid(SET_PED_STAY_IN_VEHICLE_WHEN_JACKED, npc, enabled)
+    end)
+
+    if not success then
+        Logger.LogError("[FAKEST FLEX] Passenger behavior error: " .. tostring(err))
+        return false
+    end
+
+    return true
+end
+
+local function SetPassengerNPCBehavior(enabled)
+    passengerNPCBehaviorEnabled = enabled
+
+    local updated = 0
+    local remaining = {}
+
+    for _, npc in ipairs(spawnedPassengerNPCs) do
+        local success, exists = pcall(function()
+            return Natives.InvokeBool(DOES_ENTITY_EXIST, npc)
+        end)
+
+        if success and exists then
+            if ApplyPassengerNPCBehavior(npc, enabled) then
+                updated = updated + 1
+            end
+
+            table.insert(remaining, npc)
+        else
+            passengerNPCSeatData[npc] = nil
+        end
+    end
+
+    spawnedPassengerNPCs = remaining
+
+    Logger.LogInfo(
+        "[FAKEST FLEX] Passenger NPC behavior " ..
+        (enabled and "enabled" or "disabled") ..
+        " | NPCs updated: " .. tostring(updated)
+    )
+end
+
+local function SetPassengerNPCGodMode(enabled)
+    passengerNPCGodModeEnabled = enabled
+
+    local updated = 0
+    local remaining = {}
+
+    for _, npc in ipairs(spawnedPassengerNPCs) do
+        local success, exists = pcall(function()
+            return Natives.InvokeBool(DOES_ENTITY_EXIST, npc)
+        end)
+
+        if success and exists then
+            local applySuccess = pcall(function()
+                Natives.InvokeVoid(SET_ENTITY_INVINCIBLE, npc, enabled)
+            end)
+
+            if applySuccess then
+                updated = updated + 1
+            end
+
+            table.insert(remaining, npc)
+        else
+            passengerNPCSeatData[npc] = nil
+        end
+    end
+
+    spawnedPassengerNPCs = remaining
+
+    Logger.LogInfo(
+        "[FAKEST FLEX] Passenger NPC God Mode " ..
+        (enabled and "enabled" or "disabled") ..
+        " | NPCs updated: " .. tostring(updated)
+    )
+end
+
+local function ClearPassengerNPCs()
+    local deleted = 0
+    local failed = 0
+    local remaining = {}
+
+    for _, npc in ipairs(spawnedPassengerNPCs) do
+        if DeleteTrackedObject(npc) then
+            deleted = deleted + 1
+            passengerNPCSeatData[npc] = nil
+        else
+            failed = failed + 1
+            table.insert(remaining, npc)
+        end
+    end
+
+    spawnedPassengerNPCs = remaining
+
+    Logger.LogInfo(
+        "[FAKEST FLEX] Passenger NPCs deleted: " ..
+        tostring(deleted)
+    )
+
+    if failed > 0 then
+        Logger.LogError(
+            "[FAKEST FLEX] Passenger NPCs that could not be deleted: " ..
+            tostring(failed)
+        )
+    end
+end
+
+local function SpawnPassengerNPCForPlayer(playerId)
+    if playerId == nil then
+        Logger.LogError("No target player selected")
+        return
+    end
+
+    local success, err = pcall(function()
+        local targetPed = Players.GetCPed(playerId)
+
+        if not targetPed then
+            Logger.LogError("Unable to find selected player's ped")
+            return
+        end
+
+        local targetHandle = GTA.PointerToHandle(targetPed)
+
+        if not targetHandle or targetHandle == 0 then
+            Logger.LogError("Unable to get selected player's ped handle")
+            return
+        end
+
+        local vehicle = Natives.InvokeInt(
+            GET_VEHICLE_PED_IS_IN,
+            targetHandle,
+            false
+        )
+
+        if not vehicle or vehicle == 0 then
+            Logger.LogError("Selected player is not inside a vehicle")
+            return
+        end
+
+        if not Natives.InvokeBool(DOES_ENTITY_EXIST, vehicle) then
+            Logger.LogError("Selected player's vehicle does not exist")
+            return
+        end
+
+        local availableSeat = nil
+
+        for seat = 0, 7 do
+            if Natives.InvokeBool(
+                IS_VEHICLE_SEAT_FREE,
+                vehicle,
+                seat,
+                false
+            ) then
+                availableSeat = seat
+                break
+            end
+        end
+
+        if availableSeat == nil then
+            Logger.LogError("No available passenger seats in that vehicle")
+            return
+        end
+
+        local x, y, z = Natives.InvokeV3(GET_ENTITY_COORDS, vehicle, false)
+        local heading = Natives.InvokeFloat(GET_ENTITY_HEADING, vehicle) or 0.0
+
+        if x == nil or y == nil or z == nil then
+            Logger.LogError("Unable to get vehicle coordinates")
+            return
+        end
+
+        Natives.InvokeVoid(REQUEST_MODEL, PASSENGER_PED_MODEL)
+
+        local loaded = false
+
+        for attempt = 1, 100 do
+            if Natives.InvokeBool(HAS_MODEL_LOADED, PASSENGER_PED_MODEL) then
+                loaded = true
+                break
+            end
+
+            Script.Yield(50)
+        end
+
+        if not loaded then
+            Logger.LogError("Passenger NPC model failed to load")
+            return
+        end
+
+        local npc = GTA.CreatePed(
+            PASSENGER_PED_MODEL,
+            4,
+            x,
+            y,
+            z,
+            heading,
+            true,
+            false
+        )
+
+        if not npc or npc == 0 then
+            Natives.InvokeVoid(SET_MODEL_AS_NO_LONGER_NEEDED, PASSENGER_PED_MODEL)
+            Logger.LogError("Failed to create passenger NPC")
+            return
+        end
+
+        Natives.InvokeVoid(
+            TASK_WARP_PED_INTO_VEHICLE,
+            npc,
+            vehicle,
+            availableSeat
+        )
+
+        Natives.InvokeVoid(SET_MODEL_AS_NO_LONGER_NEEDED, PASSENGER_PED_MODEL)
+
+        table.insert(spawnedPassengerNPCs, npc)
+
+        passengerNPCSeatData[npc] = {
+            vehicle = vehicle,
+            seat = availableSeat
+        }
+
+        if passengerNPCGodModeEnabled then
+            Natives.InvokeVoid(SET_ENTITY_INVINCIBLE, npc, true)
+        end
+
+        if passengerNPCBehaviorEnabled then
+            ApplyPassengerNPCBehavior(npc, true)
+        end
+
+        local playerName = Players.GetName(playerId)
+
+        Logger.LogInfo(
+            "[FAKEST FLEX] Passenger NPC spawned for " ..
+            tostring(playerName) ..
+            " in seat " ..
+            tostring(availableSeat)
+        )
+    end)
+
+    if not success then
+        Logger.LogError(
+            "[FAKEST FLEX] Passenger NPC error: " .. tostring(err)
+        )
+    end
+end
+
+--========================================================
+-- PASSENGER NPC SEAT ENFORCEMENT LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    if passengerNPCBehaviorEnabled then
+        local remaining = {}
+
+        for _, npc in ipairs(spawnedPassengerNPCs) do
+            local success, exists = pcall(function()
+                return Natives.InvokeBool(DOES_ENTITY_EXIST, npc)
+            end)
+
+            if success and exists then
+                table.insert(remaining, npc)
+
+                local seatData = passengerNPCSeatData[npc]
+
+                if seatData then
+                    local vehicle = seatData.vehicle
+                    local seat = seatData.seat
+
+                    local vehicleSuccess, vehicleExists = pcall(function()
+                        return Natives.InvokeBool(DOES_ENTITY_EXIST, vehicle)
+                    end)
+
+                    if vehicleSuccess and vehicleExists then
+                        local checkSuccess, isInside = pcall(function()
+                            return Natives.InvokeBool(
+                                IS_PED_IN_VEHICLE,
+                                npc,
+                                vehicle,
+                                false
+                            )
+                        end)
+
+                        if checkSuccess and not isInside then
+                            local seatFree = false
+
+                            local seatSuccess, result = pcall(function()
+                                return Natives.InvokeBool(
+                                    IS_VEHICLE_SEAT_FREE,
+                                    vehicle,
+                                    seat,
+                                    false
+                                )
+                            end)
+
+                            seatFree = seatSuccess and result == true
+
+                            if seatFree then
+                                pcall(function()
+                                    Natives.InvokeVoid(
+                                        TASK_WARP_PED_INTO_VEHICLE,
+                                        npc,
+                                        vehicle,
+                                        seat
+                                    )
+
+                                    ApplyPassengerNPCBehavior(npc, true)
+                                end)
+                            end
+                        end
+                    else
+                        passengerNPCSeatData[npc] = nil
+                    end
+                end
+            else
+                passengerNPCSeatData[npc] = nil
+            end
+        end
+
+        spawnedPassengerNPCs = remaining
+    end
+
+    Script.Yield(PASSENGER_NPC_UPDATE_DELAY)
+end)
+
+--========================================================
+-- CLEAR SPAWNED OBJECTS
+--========================================================
+
+local function ClearSpawnedObjects()
+    local deleted = 0
+    local failed = 0
+    local remaining = {}
+
+    for _, target in pairs(followTargets) do
+        target.active = false
+    end
+
+    followTargets = {}
+    vehicleFlagTargets = {}
+
+    for _, object in ipairs(spawnedObjects) do
+        if object and object ~= 0 then
+            if DeleteTrackedObject(object) then
+                deleted = deleted + 1
+            else
+                failed = failed + 1
+                table.insert(remaining, object)
+            end
+        end
+    end
+
+    spawnedObjects = remaining
+    spawnedFlagObjects = {}
+
+    Logger.LogInfo("Objects deleted: " .. deleted)
+    Logger.LogInfo("Objects remaining: " .. failed)
+end
+
+--========================================================
+-- SPAWN OBJECT
+--========================================================
+
+local function SpawnObject(hash, x, y, z, heading)
+    local object = GTA.CreateObject(hash, x, y, z, false, true)
+
+    if object and object ~= 0 then
+        if heading then
+            Natives.InvokeVoid(SET_ENTITY_HEADING, object, heading)
+        end
+
+        TrackObject(object)
+        return object
+    end
+
+    return nil
+end
+
+--========================================================
+-- FLAG OBJECT TRACKING / CLEAR FLAGS
+--========================================================
+
+local function SpawnFlagObject(hash, x, y, z, heading)
+    local object = SpawnObject(hash, x, y, z, heading)
+
+    if object then
+        table.insert(spawnedFlagObjects, object)
+    end
+
+    return object
+end
+
+local function RemoveFlagFromObjectTracking(object)
+    for index = #spawnedObjects, 1, -1 do
+        if spawnedObjects[index] == object then
+            table.remove(spawnedObjects, index)
+        end
+    end
+
+    for index = #spawnedFlagObjects, 1, -1 do
+        if spawnedFlagObjects[index] == object then
+            table.remove(spawnedFlagObjects, index)
+        end
+    end
+end
+
+local function ClearFlags()
+    local deleted = 0
+    local failed = 0
+    local remaining = {}
+
+    for _, target in pairs(followTargets) do
+        target.active = false
+    end
+
+    followTargets = {}
+    vehicleFlagTargets = {}
+
+    for index = #spawnedFlagObjects, 1, -1 do
+        local object = spawnedFlagObjects[index]
+
+        if object and object ~= 0 then
+            if DeleteTrackedObject(object) then
+                deleted = deleted + 1
+                RemoveFlagFromObjectTracking(object)
+            else
+                failed = failed + 1
+                table.insert(remaining, object)
+            end
+        end
+    end
+
+    spawnedFlagObjects = remaining
+
+    Logger.LogInfo("Flags cleared: " .. tostring(deleted) .. " | failed: " .. tostring(failed))
+end
+
+--========================================================
+-- VEHICLE TAIL-LIGHT FLAG HELPERS
+--========================================================
+
+local function RemovePlayerVehicleFlags(playerId)
+    local flags = vehicleFlagTargets[playerId]
+
+    if not flags then
+        return
+    end
+
+    for _, object in ipairs(flags) do
+        local deleted = DeleteTrackedObject(object)
+
+        if deleted then
+            RemoveFlagFromObjectTracking(object)
+        end
+    end
+
+    vehicleFlagTargets[playerId] = nil
+end
+
+local function AttachFlagsToPlayerVehicle(playerId, flagHash)
+    if playerId == nil then
+        Logger.LogError("No target player selected")
+        return false
+    end
+
+    local ped = Players.GetCPed(playerId)
+
+    if not ped then
+        Logger.LogError("Unable to find selected player's ped")
+        return false
+    end
+
+    local pedHandle = GTA.PointerToHandle(ped)
+
+    if not pedHandle or pedHandle == 0 then
+        Logger.LogError("Unable to get selected player's ped handle")
+        return false
+    end
+
+    local vehicle = Natives.InvokeInt(GET_VEHICLE_PED_IS_IN, pedHandle, false)
+
+    if not vehicle or vehicle == 0 then
+        Logger.LogError("Selected player is not inside a vehicle")
+        return false
+    end
+
+    if not Natives.InvokeBool(DOES_ENTITY_EXIST, vehicle) then
+        Logger.LogError("Selected player's vehicle does not exist")
+        return false
+    end
+
+    RemovePlayerVehicleFlags(playerId)
+
+    local x, y, z = Natives.InvokeV3(GET_ENTITY_COORDS, vehicle, false)
+
+    if x == nil or y == nil or z == nil then
+        Logger.LogError("Unable to get vehicle coordinates")
+        return false
+    end
+
+    local offsets = {
+        { x = -0.75, y = -2.0, z = 0.65 },
+        { x = 0.75, y = -2.0, z = 0.65 }
+    }
+
+    local attachedFlags = {}
+
+    for _, offset in ipairs(offsets) do
+        local object = SpawnFlagObject(flagHash, x, y, z, 0.0)
+
+        if not object then
+            Logger.LogError("Unable to create vehicle flag")
+
+            for _, spawned in ipairs(attachedFlags) do
+                DeleteTrackedObject(spawned)
+                RemoveFlagFromObjectTracking(spawned)
+            end
+
+            return false
+        end
+
+        local success, err = pcall(function()
+            Natives.InvokeVoid(
+                ATTACH_ENTITY_TO_ENTITY,
+                object,
+                vehicle,
+                0,
+                offset.x,
+                offset.y,
+                offset.z,
+                0.0,
+                0.0,
+                180.0,
+                false,
+                false,
+                true,
+                false,
+                2,
+                true
+            )
+        end)
+
+        if not success then
+            Logger.LogError("Unable to attach vehicle flag: " .. tostring(err))
+
+            DeleteTrackedObject(object)
+            RemoveFlagFromObjectTracking(object)
+
+            for _, spawned in ipairs(attachedFlags) do
+                DeleteTrackedObject(spawned)
+                RemoveFlagFromObjectTracking(spawned)
+            end
+
+            return false
+        end
+
+        table.insert(attachedFlags, object)
+    end
+
+    vehicleFlagTargets[playerId] = attachedFlags
+
+    Logger.LogInfo(
+        "Attached 2 selected flags to " ..
+        tostring(Players.GetName(playerId)) ..
+        "'s vehicle tail lights"
+    )
+
+    return true
+end
+
+--========================================================
+-- FLAG FOLLOW FORMATION
+--========================================================
+
+local function GetFlagFormationPositions(x, y, z, heading)
+    local radians = math.rad(heading)
+
+    local forwardX = -math.sin(radians)
+    local forwardY = math.cos(radians)
+    local rightX = math.cos(radians)
+    local rightY = math.sin(radians)
+
+    return {
+        { x = x + forwardX * FLAG_DISTANCE, y = y + forwardY * FLAG_DISTANCE, z = z + 0.5, h = heading },
+        { x = x - forwardX * FLAG_DISTANCE, y = y - forwardY * FLAG_DISTANCE, z = z + 0.5, h = heading + 180.0 },
+        { x = x - rightX * FLAG_DISTANCE, y = y - rightY * FLAG_DISTANCE, z = z + 0.5, h = heading - 90.0 },
+        { x = x + rightX * FLAG_DISTANCE, y = y + rightY * FLAG_DISTANCE, z = z + 0.5, h = heading + 90.0 }
+    }
+end
+
+--========================================================
+-- CLEAR ONE PLAYER'S FOLLOWING FLAGS
+--========================================================
+
+local function ClearPlayerFlagFollow(playerId)
+    local target = followTargets[playerId]
+
+    if not target then
+        return
+    end
+
+    target.active = false
+
+    for _, object in ipairs(target.handles) do
+        DeleteTrackedObject(object)
+
+        RemoveFlagFromObjectTracking(object)
+    end
+
+    followTargets[playerId] = nil
+end
+
+--========================================================
+-- STOP PLAYER FLAG FOLLOWING
+--========================================================
+
+local function StopPlayerFlagFollow(playerId)
+    if not followTargets[playerId] then
+        Logger.LogInfo("No active flag follow session for this player")
+        return
+    end
+
+    ClearPlayerFlagFollow(playerId)
+
+    Logger.LogInfo("Stopped flag following for " .. tostring(Players.GetName(playerId)))
+end
+
+--========================================================
+-- SPAWN FOLLOWING FLAGS
+--========================================================
+
+local function SpawnFollowingFlags(playerId, flagHash)
+    local ped, x, y, z, heading = GetTargetPlayerPosition(playerId)
+
+    if not ped then
+        Logger.LogError("Unable to get target player's position")
+        return false
+    end
+
+    ClearPlayerFlagFollow(playerId)
+
+    local positions = GetFlagFormationPositions(x, y, z, heading)
+    local handles = {}
+
+    for _, position in ipairs(positions) do
+        local object = SpawnFlagObject(flagHash, position.x, position.y, position.z, position.h)
+
+        if object then
+            table.insert(handles, object)
+        else
+            for _, spawned in ipairs(handles) do
+                DeleteTrackedObject(spawned)
+
+                RemoveFlagFromObjectTracking(spawned)
+            end
+
+            Logger.LogError("Flag formation failed. Partial flags cleaned up.")
+            return false
+        end
+    end
+
+    followTargets[playerId] = {
+        handles = handles,
+        hash = flagHash,
+        active = true
+    }
+
+    Logger.LogInfo(
+        "Selected-flag following enabled for " ..
+        tostring(Players.GetName(playerId)) ..
+        " (4/4 flags; hash: " .. tostring(flagHash) .. ")"
+    )
+
+    return true
+end
+
+--========================================================
+-- UPDATE FOLLOWING FLAGS
+--========================================================
+
+local function UpdateFollowingFlags(playerId, target)
+    local ped, x, y, z, heading = GetTargetPlayerPosition(playerId)
+
+    if not ped then
+        return false
+    end
+
+    local positions = GetFlagFormationPositions(x, y, z, heading)
+
+    if #target.handles ~= 4 then
+        return false
+    end
+
+    for index, object in ipairs(target.handles) do
+        local position = positions[index]
+
+        if not position then
+            return false
+        end
+
+        if not Natives.InvokeBool(DOES_ENTITY_EXIST, object) then
+            return false
+        end
+
+        Natives.InvokeVoid(
+            SET_ENTITY_COORDS,
+            object,
+            position.x,
+            position.y,
+            position.z,
+            false,
+            false,
+            false,
+            false
+        )
+
+        Natives.InvokeVoid(SET_ENTITY_HEADING, object, position.h)
+    end
+
+    return true
+end
+
+--========================================================
+-- MEXICAN FLAG FORMATION HELPER
+--========================================================
+
+local function SpawnSelectedFlagsAtPosition(hash, x, y, z, heading)
+    local positions = GetFlagFormationPositions(x, y, z, heading)
+    local spawned = 0
+
+    for _, position in ipairs(positions) do
+        if SpawnFlagObject(hash, position.x, position.y, position.z, position.h) then
+            spawned = spawned + 1
+        end
+    end
+
+    return spawned
+end
+
+--========================================================
+-- LOCAL PLAYER MEXICAN FLAG FORMATION
+--========================================================
+
+local function SpawnSelectedFlags()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    local heading = GetPlayerHeading() or 0.0
+
+    local spawned = SpawnSelectedFlagsAtPosition(selectedSpawnFlagHash, x, y, z, heading)
+
+    Logger.LogInfo("Selected flags spawned around you: " .. spawned .. "/4")
+end
+
+--========================================================
+-- TARGET PLAYER MEXICAN FLAG FORMATION
+--========================================================
+
+local function SpawnSelectedFlagsForPlayer(playerId)
+    local ped, x, y, z, heading = GetTargetPlayerPosition(playerId)
+
+    if not ped then
+        Logger.LogError("Unable to get selected player's position")
+        return
+    end
+
+    local spawned = SpawnSelectedFlagsAtPosition(selectedSpawnFlagHash, x, y, z, heading)
+    local playerName = Players.GetName(playerId)
+
+    Logger.LogInfo(
+        "Selected flags spawned at " ..
+        tostring(playerName) ..
+        "'s position: " ..
+        spawned ..
+        "/4"
+    )
+end
+
+--========================================================
+-- FLAG CIRCLE
+--========================================================
+
+local function SpawnFlagCircle()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    local heading = GetPlayerHeading() or 0.0
+    local radius = 4.0
+    local count = 8
+    local spawned = 0
+
+    for i = 1, count do
+        local angle = math.rad((360 / count) * (i - 1))
+        local flagX = x + math.cos(angle) * radius
+        local flagY = y + math.sin(angle) * radius
+
+        if SpawnFlagObject(selectedSpawnFlagHash, flagX, flagY, z + 0.5, heading) then
+            spawned = spawned + 1
+        end
+    end
+
+    Logger.LogInfo("Selected-flag circle created: " .. spawned .. "/8")
+end
+
+--========================================================
+-- FLAG WALL
+--========================================================
+
+local function SpawnFlagWall()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    local heading = GetPlayerHeading() or 0.0
+    local radians = math.rad(heading)
+
+    local forwardX = -math.sin(radians)
+    local forwardY = math.cos(radians)
+    local rightX = math.cos(radians)
+    local rightY = math.sin(radians)
+
+    local count = 7
+    local spacing = 2.0
+    local distance = 4.0
+    local spawned = 0
+
+    for i = 1, count do
+        local offset = (i - 1) - ((count - 1) / 2)
+
+        local flagX = x + forwardX * distance + rightX * offset * spacing
+        local flagY = y + forwardY * distance + rightY * offset * spacing
+
+        if SpawnFlagObject(selectedSpawnFlagHash, flagX, flagY, z + 0.5, heading) then
+            spawned = spawned + 1
+        end
+    end
+
+    Logger.LogInfo("Selected-flag wall created: " .. spawned .. "/7")
+end
+
+--========================================================
+-- OBJECT SELECTION
+--========================================================
+
+local function SpawnSelectedObject()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    if not selectedObject then
+        Logger.LogError("No prop selected")
+        return
+    end
+
+    local heading = GetPlayerHeading() or 0.0
+    local radians = math.rad(heading)
+
+    local forwardX = -math.sin(radians)
+    local forwardY = math.cos(radians)
+
+    local object = SpawnObject(
+        selectedObject.hash,
+        x + forwardX * 2.5,
+        y + forwardY * 2.5,
+        z,
+        heading
+    )
+
+    if object then
+        Logger.LogInfo("Spawned object: " .. selectedObject.name)
+    else
+        Logger.LogError("Unable to spawn: " .. selectedObject.name)
+    end
+end
+
+local function PlaceObjectAtPlayer()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    if not selectedObject then
+        Logger.LogError("No prop selected")
+        return
+    end
+
+    local heading = GetPlayerHeading() or 0.0
+
+    if SpawnObject(selectedObject.hash, x, y, z - 1.0, heading) then
+        Logger.LogInfo("Placed object: " .. selectedObject.name)
+    else
+        Logger.LogError("Object placement failed")
+    end
+end
+
+--========================================================
+-- TROLLING | PLAYER STALKER CLONE MANAGEMENT
+--========================================================
+
+local function RemoveStalkerClone(playerId)
+    local stalker = activeStalkerClones[playerId]
+
+    if not stalker then
+        return
+    end
+
+    stalker.active = false
+
+    if stalker.clones then
+        for _, clone in ipairs(stalker.clones) do
+            if clone and clone ~= 0 then
+                DeleteTrackedObject(clone)
+            end
+        end
+    end
+
+    activeStalkerClones[playerId] = nil
+
+    Logger.LogInfo(
+        "[FAKEST FLEX] Stalker clones removed for " ..
+        tostring(stalker.playerName)
+    )
+end
+
+local function GetStalkerCloneSettings(playerId)
+    if not stalkerCloneSettings[playerId] then
+        stalkerCloneSettings[playerId] = {
+            animations = false,
+            godMode = false,
+            stopFollowing = false,
+            hostileWhenAttacked = false
+        }
+    end
+
+    return stalkerCloneSettings[playerId]
+end
+
+local function ApplyStalkerCloneAnimation(clone, animationIndex)
+    local animation = STALKER_CLONE_ANIMATIONS[animationIndex]
+
+    if not animation or not clone or clone == 0 or
+       not Natives.InvokeBool(DOES_ENTITY_EXIST, clone) then
+        return false
+    end
+
+    -- Scenario animations (party, drink, smoke, floor sitting) are full-body
+    -- activities. They temporarily take priority over following until changed.
+    if animation.scenario then
+        Natives.InvokeVoid(
+            stalkerCloneSettings.taskStartScenarioHash,
+            clone,
+            animation.scenario,
+            0,
+            true
+        )
+        return true
+    end
+
+    Natives.InvokeVoid(REQUEST_ANIM_DICT, animation.dict)
+
+    if not Natives.InvokeBool(HAS_ANIM_DICT_LOADED, animation.dict) then
+        return false
+    end
+
+    -- Looping secondary-task flag keeps ordinary dance clips compatible with follow AI.
+    Natives.InvokeVoid(
+        TASK_PLAY_ANIM,
+        clone,
+        animation.dict,
+        animation.name,
+        8.0,
+        -8.0,
+        -1,
+        49,
+        0.0,
+        false,
+        false,
+        false
+    )
+
+    return true
+end
+
+local function ApplyStalkerCloneGodMode(clone, enabled)
+    if not clone or clone == 0 or not Natives.InvokeBool(DOES_ENTITY_EXIST, clone) then
+        return false
+    end
+
+    Natives.InvokeVoid(SET_ENTITY_INVINCIBLE, clone, enabled)
+    return true
+end
+
+local function ApplyStalkerFollowTask(clone, targetHandle, cloneIndex)
+    if not clone or clone == 0 or not targetHandle or targetHandle == 0 then
+        return false
+    end
+
+    if not Natives.InvokeBool(DOES_ENTITY_EXIST, clone) or
+       not Natives.InvokeBool(DOES_ENTITY_EXIST, targetHandle) then
+        return false
+    end
+
+    -- The clone is a networked ped. Request authority before issuing its AI task.
+    Natives.InvokeBool(NETWORK_REQUEST_CONTROL_OF_ENTITY, clone)
+
+    if not Natives.InvokeBool(NETWORK_HAS_CONTROL_OF_ENTITY, clone) then
+        return false
+    end
+
+    Natives.InvokeVoid(SET_BLOCKING_OF_NON_TEMPORARY_EVENTS, clone, true)
+    Natives.InvokeVoid(
+        TASK_FOLLOW_TO_OFFSET_OF_ENTITY,
+        clone,
+        targetHandle,
+        0.0,
+        -(STALKER_CLONE_FOLLOW_DISTANCE + ((cloneIndex - 1) * 1.5)),
+        0.0,
+        STALKER_CLONE_FOLLOW_SPEED,
+        -1,
+        1.0,
+        true
+    )
+    Natives.InvokeVoid(SET_PED_KEEP_TASK, clone, true)
+    return true
+end
+
+local function SpawnStalkerCloneForPlayer(playerId, cloneIndex)
+    local stalker = activeStalkerClones[playerId]
+
+    if not stalker or not stalker.active then
+        return false
+    end
+
+    local targetPed = Players.GetCPed(playerId)
+
+    if not targetPed then
+        Logger.LogError("[FAKEST FLEX] Unable to find target player's ped for stalker clone")
+        return false
+    end
+
+    local targetHandle = GTA.PointerToHandle(targetPed)
+
+    if not targetHandle or targetHandle == 0 or not Natives.InvokeBool(DOES_ENTITY_EXIST, targetHandle) then
+        Logger.LogError("[FAKEST FLEX] Invalid target ped handle for stalker clone")
+        return false
+    end
+
+    -- Make the spawned networked ped script-host-owned so its follow task can be driven locally.
+    local clone = Natives.InvokeInt(CLONE_PED, targetHandle, true, true, true)
+
+    if not clone or clone == 0 or not Natives.InvokeBool(DOES_ENTITY_EXIST, clone) then
+        Logger.LogError(
+            "[FAKEST FLEX] Failed to create stalker clone #" .. tostring(cloneIndex) ..
+            " for " .. tostring(stalker.playerName)
+        )
+        return false
+    end
+
+    table.insert(stalker.clones, clone)
+    table.insert(stalker.targetHandles, targetHandle)
+    stalker.animationApplied = stalker.animationApplied or {}
+    stalker.hostileToTarget = stalker.hostileToTarget or {}
+    TrackObject(clone)
+
+    local settings = GetStalkerCloneSettings(playerId)
+    ApplyStalkerCloneGodMode(clone, settings.godMode)
+
+    -- Set this before assigning tasks; this native clears a ped's current tasks.
+    Natives.InvokeVoid(SET_ENTITY_AS_MISSION_ENTITY, clone, true, true)
+    Natives.InvokeVoid(SET_PED_FLEE_ATTRIBUTES, clone, 0, false)
+    if settings.stopFollowing then
+        if settings.animations then
+            ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX)
+            stalker.animationApplied = stalker.animationApplied or {}
+            stalker.animationApplied[cloneIndex] = STALKER_CLONE_ANIMATION_INDEX
+        else
+            Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+            stalker.idleApplied = stalker.idleApplied or {}
+            stalker.idleApplied[cloneIndex] = true
+        end
+    else
+        ApplyStalkerFollowTask(clone, targetHandle, cloneIndex)
+    end
+
+    Logger.LogInfo(
+        "[FAKEST FLEX] Stalker clone " .. tostring(cloneIndex) .. "/" ..
+        tostring(stalker.requestedCount) .. " spawned for " .. tostring(stalker.playerName)
+    )
+    return true
+end
+
+local function UpdateStalkerClone(playerId, stalker)
+    if not stalker or not stalker.active or not stalker.clones or #stalker.clones == 0 then
+        return false
+    end
+
+    local targetPed = Players.GetCPed(playerId)
+    if not targetPed then
+        return false
+    end
+
+    local targetHandle = GTA.PointerToHandle(targetPed)
+    if not targetHandle or targetHandle == 0 or not Natives.InvokeBool(DOES_ENTITY_EXIST, targetHandle) then
+        return false
+    end
+
+    for index, clone in ipairs(stalker.clones) do
+        if not clone or clone == 0 or not Natives.InvokeBool(DOES_ENTITY_EXIST, clone) then
+            return false
+        end
+
+        -- Reissue the follow task on each update. Network ownership or other AI events
+        -- can interrupt a task even when the target ped handle has not changed.
+        stalker.targetHandles[index] = targetHandle
+
+        local settings = GetStalkerCloneSettings(playerId)
+        local selectedAnimation = STALKER_CLONE_ANIMATIONS[STALKER_CLONE_ANIMATION_INDEX]
+        local fullBodyScenario = settings.animations and selectedAnimation and selectedAnimation.scenario ~= nil
+
+        -- Detect either confirmed damage OR attack intent. The intent checks are important:
+        -- invincible clones may not receive a damage record, even though the player is attacking.
+        stalker.hostileToTarget = stalker.hostileToTarget or {}
+        if settings.hostileWhenAttacked and not stalker.hostileToTarget[index] then
+            local wasHitBySelectedPlayer = Natives.InvokeBool(
+                stalkerCloneSettings.hasBeenDamagedByEntityHash,
+                clone,
+                targetHandle,
+                true
+            )
+
+            local playerIsFiringAtClone =
+                Natives.InvokeBool(stalkerCloneSettings.isPlayerFreeAimingAtEntityHash, playerId, clone) and
+                Natives.InvokeBool(stalkerCloneSettings.isPedShootingHash, targetHandle)
+
+            local playerIsMeleeAttackingClone =
+                Natives.InvokeBool(stalkerCloneSettings.isPlayerTargettingEntityHash, playerId, clone) and
+                (Natives.InvokeBool(stalkerCloneSettings.isPedInMeleeCombatHash, targetHandle) or
+                 Natives.InvokeBool(stalkerCloneSettings.isPedPerformingMeleeActionHash, targetHandle))
+
+            if wasHitBySelectedPlayer or playerIsFiringAtClone or playerIsMeleeAttackingClone then
+                stalker.hostileToTarget[index] = true
+                Natives.InvokeVoid(stalkerCloneSettings.clearLastDamageEntityHash, clone)
+                Logger.LogInfo(
+                    "[FAKEST FLEX] Stalker clone " .. tostring(index) ..
+                    " detected an attack and is retaliating against " .. tostring(stalker.playerName)
+                )
+            else
+                -- Clear stale damage records only after checking the current attack state.
+                Natives.InvokeVoid(stalkerCloneSettings.clearLastDamageEntityHash, clone)
+            end
+        end
+
+        if stalker.hostileToTarget[index] then
+            -- Combat must own the task slot. Request control every update because network
+            -- ownership can change after the clone is created or the player changes session state.
+            Natives.InvokeBool(NETWORK_REQUEST_CONTROL_OF_ENTITY, clone)
+            if Natives.InvokeBool(NETWORK_HAS_CONTROL_OF_ENTITY, clone) then
+                Natives.InvokeVoid(SET_BLOCKING_OF_NON_TEMPORARY_EVENTS, clone, false)
+                Natives.InvokeVoid(stalkerCloneSettings.setPedAsEnemyHash, clone, true)
+                Natives.InvokeVoid(stalkerCloneSettings.setPedCombatAbilityHash, clone, 2)
+                Natives.InvokeVoid(stalkerCloneSettings.setPedCombatRangeHash, clone, 2)
+
+                if not Natives.InvokeBool(stalkerCloneSettings.isPedInCombatHash, clone, targetHandle) then
+                    Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+                    Natives.InvokeVoid(
+                        stalkerCloneSettings.taskCombatPedHash,
+                        clone,
+                        targetHandle,
+                        0,
+                        16
+                    )
+                    Natives.InvokeVoid(SET_PED_KEEP_TASK, clone, true)
+                end
+            end
+        elseif not settings.stopFollowing and not fullBodyScenario then
+            ApplyStalkerFollowTask(clone, targetHandle, index)
+        elseif settings.stopFollowing and not settings.animations and
+               (not stalker.idleApplied or not stalker.idleApplied[index]) then
+            Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+            Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+            stalker.idleApplied = stalker.idleApplied or {}
+            stalker.idleApplied[index] = true
+        end
+
+        ApplyStalkerCloneGodMode(clone, settings.godMode)
+
+        stalker.animationApplied = stalker.animationApplied or {}
+        if not stalker.hostileToTarget[index] then
+            if settings.animations then
+                if stalker.animationApplied[index] ~= STALKER_CLONE_ANIMATION_INDEX then
+                    if ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX) then
+                        stalker.animationApplied[index] = STALKER_CLONE_ANIMATION_INDEX
+                    end
+                end
+            elseif stalker.animationApplied[index] then
+                -- Stop dancing, then either stand still or resume following.
+                Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+                if settings.stopFollowing then
+                    Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+                    stalker.idleApplied = stalker.idleApplied or {}
+                    stalker.idleApplied[index] = true
+                else
+                    ApplyStalkerFollowTask(clone, targetHandle, index)
+                end
+                stalker.animationApplied[index] = nil
+            end
+        end
+    end
+
+    return true
+end
+
+--========================================================
+-- PLAYER FEATURES
+--========================================================
+
+local function ShowPlayerCoordinates()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    Logger.LogInfo("========== PLAYER COORDINATES ==========")
+    Logger.LogInfo("X: " .. tostring(x))
+    Logger.LogInfo("Y: " .. tostring(y))
+    Logger.LogInfo("Z: " .. tostring(z))
+    Logger.LogInfo("=========================================")
+end
+
+local function ShowHeading()
+    local heading = GetPlayerHeading()
+
+    if not heading then
+        Logger.LogError("Unable to get player heading")
+        return
+    end
+
+    Logger.LogInfo("Player heading: " .. tostring(heading))
+end
+
+local function ShowPlayerInformation()
+    local ped = GTA.GetLocalPed()
+
+    if not ped then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    local playerId = GTA.GetLocalPlayerId()
+    local handle = GTA.PointerToHandle(ped)
+
+    local playerName = Natives.InvokeString(GET_PLAYER_NAME, playerId)
+    local model = Natives.InvokeInt(GET_ENTITY_MODEL, handle)
+    local x, y, z = Natives.InvokeV3(GET_ENTITY_COORDS, handle, false)
+
+    Logger.LogInfo("========== PLAYER INFORMATION ==========")
+    Logger.LogInfo("Name: " .. tostring(playerName))
+    Logger.LogInfo("Ped model hash: " .. tostring(model))
+    Logger.LogInfo("Model name: " .. tostring(GTA.GetModelNameFromHash(model)))
+    Logger.LogInfo("X: " .. tostring(x))
+    Logger.LogInfo("Y: " .. tostring(y))
+    Logger.LogInfo("Z: " .. tostring(z))
+    Logger.LogInfo("=========================================")
+end
+
+local function CopyCoordinates()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    local coordinates = string.format("%.3f, %.3f, %.3f", x, y, z)
+    Logger.LogInfo("Copy-ready coordinates: " .. coordinates)
+end
+
+local function TeleportToWaypoint()
+    local blip = Natives.InvokeInt(GET_FIRST_BLIP_INFO_ID, 8)
+
+    if not blip or blip == 0 then
+        Logger.LogError("No waypoint found")
+        return
+    end
+
+    if not Natives.InvokeBool(DOES_BLIP_EXIST, blip) then
+        Logger.LogError("Waypoint does not exist")
+        return
+    end
+
+    local x, y, z = Natives.InvokeV3(GET_BLIP_INFO_ID_COORD, blip)
+    local handle = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    Natives.InvokeVoid(SET_ENTITY_COORDS, handle, x, y, z + 1.0, false, false, false, true)
+
+    Logger.LogInfo("Waypoint teleport requested")
+end
+
+--========================================================
+-- WEAPON TINT CYCLING
+--========================================================
+
+local function ApplyNextWeaponTint()
+    local ped = GTA.GetLocalPed()
+
+    if not ped then
+        return
+    end
+
+    local pedHandle = GTA.PointerToHandle(ped)
+
+    if not pedHandle or pedHandle == 0 then
+        return
+    end
+
+    local weaponPtr = Memory.AllocInt()
+
+    if not weaponPtr or weaponPtr == 0 then
+        Logger.LogError("Weapon tint: memory allocation failed")
+        return
+    end
+
+    local success, hasWeapon = pcall(function()
+        Memory.WriteInt(weaponPtr, 0)
+
+        return Natives.InvokeBool(GET_CURRENT_PED_WEAPON, pedHandle, weaponPtr, true)
+    end)
+
+    if not success or not hasWeapon then
+        Memory.Free(weaponPtr)
+        return
+    end
+
+    local weaponHash = 0
+
+    local readSuccess = pcall(function()
+        weaponHash = Memory.ReadInt(weaponPtr)
+    end)
+
+    Memory.Free(weaponPtr)
+
+    if not readSuccess or not weaponHash or weaponHash == 0 then
+        return
+    end
+
+    local currentTint = Natives.InvokeInt(GET_PED_WEAPON_TINT_INDEX, pedHandle, weaponHash)
+
+    if currentTint == nil then
+        currentTint = 0
+    end
+
+    local nextTint = (currentTint + 1) % 8
+
+    Natives.InvokeVoid(SET_PED_WEAPON_TINT_INDEX, pedHandle, weaponHash, nextTint)
+end
+
+--========================================================
+-- VEHICLE HELPERS
+--========================================================
+
+local function GetCurrentVehicle()
+    local vehicle = GTA.GetLocalVehicle()
+
+    if not vehicle then
+        Logger.LogError("You are not in a vehicle")
+        return nil
+    end
+
+    return vehicle, GTA.PointerToHandle(vehicle)
+end
+
+local function RepairCurrentVehicle()
+    local vehicle, handle = GetCurrentVehicle()
+    if not vehicle then return end
+
+    Natives.InvokeVoid(SET_VEHICLE_FIXED, handle)
+    Logger.LogInfo("Vehicle repair requested")
+end
+
+local function CleanCurrentVehicle()
+    local vehicle = GetCurrentVehicle()
+    if not vehicle then return end
+
+    vehicle.DirtLevel = 0.0
+    Logger.LogInfo("Vehicle cleaned")
+end
+
+local function FlipVehicleUpright()
+    local vehicle, handle = GetCurrentVehicle()
+    if not vehicle then return end
+
+    Natives.InvokeBool(SET_VEHICLE_ON_GROUND, handle, 5.0)
+    Logger.LogInfo("Vehicle upright requested")
+end
+
+local function ShowVehicleSpeed()
+    local vehicle, handle = GetCurrentVehicle()
+    if not vehicle then return end
+
+    local speed = Natives.InvokeFloat(GET_ENTITY_SPEED, handle)
+    local kmh = speed * 3.6
+    local mph = speed * 2.236936
+
+    Logger.LogInfo(
+        "Vehicle speed: " ..
+        string.format("%.1f km/h | %.1f mph", kmh, mph)
+    )
+end
+
+local function DeleteCurrentVehicle()
+    local vehicle, handle = GetCurrentVehicle()
+    if not vehicle then return end
+
+    Natives.InvokeVoid(SET_ENTITY_AS_MISSION_ENTITY, handle, true, true)
+
+    local ptr = Memory.AllocInt()
+
+    if not ptr or ptr == 0 then
+        Logger.LogError("Memory allocation failed")
+        return
+    end
+
+    local success, err = pcall(function()
+        Memory.WriteInt(ptr, handle)
+        Natives.InvokeVoid(DELETE_ENTITY, ptr)
+    end)
+
+    Memory.Free(ptr)
+
+    if success then
+        Logger.LogInfo("Vehicle deletion requested")
+    else
+        Logger.LogError("Vehicle deletion failed: " .. tostring(err))
+    end
+end
+
+local selectedVehicle = 1
+
+local function SpawnSelectedVehicle()
+    local item = VEHICLE_MODELS[selectedVehicle]
+
+    if not item then return end
+
+    Logger.LogError(
+        "Vehicle spawning needs a verified model streaming implementation: " ..
+        item.name
+    )
+end
+
+--========================================================
+-- VEHICLE NEON COLOR CYCLING
+--========================================================
+
+local function ApplyNextVehicleNeonColor()
+    local vehicle = GTA.GetLocalVehicle()
+
+    if not vehicle then
+        return
+    end
+
+    local handle = GTA.PointerToHandle(vehicle)
+
+    if not handle or handle == 0 then
+        return
+    end
+
+    local color = VEHICLE_NEON_COLORS[vehicleNeonColorIndex]
+
+    if not color then
+        vehicleNeonColorIndex = 1
+        color = VEHICLE_NEON_COLORS[vehicleNeonColorIndex]
+    end
+
+    Natives.InvokeVoid(SET_VEHICLE_NEON_COLOUR, handle, color.r, color.g, color.b)
+
+    for neonIndex = 0, 3 do
+        Natives.InvokeVoid(SET_VEHICLE_NEON_ENABLED, handle, neonIndex, true)
+    end
+
+    vehicleNeonColorIndex = vehicleNeonColorIndex + 1
+
+    if vehicleNeonColorIndex > #VEHICLE_NEON_COLORS then
+        vehicleNeonColorIndex = 1
+    end
+end
+
+--========================================================
+-- VEHICLE HEADLIGHT COLOR CYCLING
+--========================================================
+
+local function ApplyNextVehicleHeadlightColor()
+    local vehicle = GTA.GetLocalVehicle()
+
+    if not vehicle then
+        return
+    end
+
+    local handle = GTA.PointerToHandle(vehicle)
+
+    if not handle or handle == 0 then
+        return
+    end
+
+    local colorIndex = VEHICLE_HEADLIGHT_COLORS[vehicleHeadlightColorIndex]
+
+    if colorIndex == nil then
+        vehicleHeadlightColorIndex = 1
+        colorIndex = VEHICLE_HEADLIGHT_COLORS[vehicleHeadlightColorIndex]
+    end
+
+    Natives.InvokeVoid(SET_VEHICLE_MOD_KIT, handle, 0)
+    Natives.InvokeVoid(TOGGLE_VEHICLE_MOD, handle, 22, true)
+    Natives.InvokeVoid(SET_VEHICLE_XENON_LIGHTS_COLOUR_INDEX, handle, colorIndex)
+
+    vehicleHeadlightColorIndex = vehicleHeadlightColorIndex + 1
+
+    if vehicleHeadlightColorIndex > #VEHICLE_HEADLIGHT_COLORS then
+        vehicleHeadlightColorIndex = 1
+    end
+end
+
+--========================================================
+-- VISUAL & FUN FEATURES
+--========================================================
+
+local function StartFireworkShow()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    local fireworks = {
+        {x=x+3, y=y+3, z=z+8},
+        {x=x-3, y=y+3, z=z+10},
+        {x=x+3, y=y-3, z=z+9},
+        {x=x-3, y=y-3, z=z+12},
+        {x=x, y=y+5, z=z+11}
+    }
+
+    for _, position in ipairs(fireworks) do
+        Natives.InvokeVoid(
+            ADD_EXPLOSION,
+            position.x,
+            position.y,
+            position.z,
+            38,
+            0.0,
+            true,
+            false,
+            0.0,
+            true
+        )
+    end
+end
+
+local function TriggerVisualExplosion(playerId)
+    if playerId == nil then
+        return
+    end
+
+    local ped = Players.GetCPed(playerId)
+
+    if not ped then
+        return
+    end
+
+    local success, err = pcall(function()
+        local position = ped.Position
+
+        if not position then
+            error("Target player position is unavailable")
+        end
+
+        local explosion = EXPLOSION_TYPES[selectedExplosionType]
+
+        if not explosion then
+            error("Selected visual effect is invalid")
+        end
+
+        Natives.InvokeVoid(
+            ADD_EXPLOSION,
+            position.x,
+            position.y,
+            position.z,
+            explosion.hash,
+            10000.0,   -- Zero damage scale
+            true,  -- Play explosion audio
+            false, -- Keep the visual effect visible
+            0.0,   -- No camera shake
+            false   -- Explicitly disable damage (ADD_EXPLOSION noDamage)
+        )
+    end)
+
+    if not success then
+        Logger.LogError("[FAKEST FLEX] Visual effect failed: " .. tostring(err))
+        return false
+    end
+
+    return true
+end
+
+local function ConfettiEffect()
+    local handle, x, y, z = GetPlayerPosition()
+
+    if not handle then
+        Logger.LogError("Unable to find local player")
+        return
+    end
+
+    Logger.LogInfo(
+        "Confetti effect requested at " ..
+        string.format("%.2f, %.2f, %.2f", x, y, z)
+    )
+
+    Logger.LogError("Confetti particle playback is not implemented yet")
+end
+
+local function RandomOutfitVariation()
+    Logger.LogError("Random outfit variation needs verified drawable/texture lookup functions")
+end
+
+local function PlayerSpotlight()
+    Logger.LogError("Spotlight effect needs verified native support")
+end
+
+--========================================================
+-- FAKEST FLEX | GTA V WELCOME NOTIFICATION
+--========================================================
+
+local function ShowWelcomeNotification()
+    local success, err = pcall(function()
+        Natives.InvokeVoid(
+            BEGIN_TEXT_COMMAND_THEFEED_POST,
+            "STRING"
+        )
+
+        Natives.InvokeVoid(
+            ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME,
+            "~b~FAKEST FLEX~s~ has loaded successfully!"
+        )
+
+        Natives.InvokeInt(
+            END_TEXT_COMMAND_THEFEED_POST_TICKER,
+            false,
+            true
+        )
+    end)
+
+    if not success then
+        Logger.LogError(
+            "[FAKEST FLEX] Welcome notification failed: " .. tostring(err)
+        )
+        return false
+    end
+
+    Logger.LogInfo("[FAKEST FLEX] Welcome notification displayed")
+    return true
+end
+
+local function WelcomeMessage()
+    ShowWelcomeNotification()
+end
+
+--========================================================
+-- FAKEST FLEX | CONFIGURABLE WELCOME SOUND
+--========================================================
+-- Change these two values to try another GTA V frontend sound.
+-- Current default: mission-complete style welcome chime.
+FF_welcomeSoundName = "Mission_Pass_Notify"
+FF_welcomeSoundSet = "DLC_HEISTS_GENERAL_FRONTEND_SOUNDS"
+
+local function PlayWelcomeSound()
+    local success, err = pcall(function()
+        Natives.InvokeVoid(
+            PLAY_SOUND_FRONTEND,
+            -1,
+            FF_welcomeSoundName,
+            FF_welcomeSoundSet,
+            false
+        )
+    end)
+
+    if not success then
+        Logger.LogError(
+            "[FAKEST FLEX] Phone sound failed: " .. tostring(err)
+        )
+        return false
+    end
+
+    return true
+end
+
+--========================================================
+-- FEATURE REGISTRATION HELPERS
+--========================================================
+
+local function RegisterButton(hashName, name, description, callback)
+    FeatureMgr.AddFeature(
+        Utils.Joaat(hashName),
+        name,
+        eFeatureType.Button,
+        description,
+        function(feature)
+            callback()
+        end,
+        true
+    )
+end
+
+local function RegisterToggle(hashName, name, description, callback)
+    return FeatureMgr.AddFeature(
+        Utils.Joaat(hashName),
+        name,
+        eFeatureType.Toggle,
+        description,
+        callback,
+        true
+    )
+end
+
+local function RegisterList(hashName, name, description, values, callback)
+    local feature = FeatureMgr.AddFeature(
+        Utils.Joaat(hashName),
+        name,
+        eFeatureType.Combo,
+        description,
+        function(f)
+            callback(f:GetListIndex() + 1)
+        end,
+        true
+    )
+
+    feature:SetList(values)
+    return feature
+end
+
+--========================================================
+-- SUBMENU CONTROLLER
+--========================================================
+
+local activeSubMenu = "World & Objects"
+
+local function SetActiveSubMenu(name)
+    activeSubMenu = name
+    Logger.LogInfo("[FAKEST FLEX] Opened submenu: " .. name)
+end
+
+--========================================================
+-- NAVIGATION
+--========================================================
+
+RegisterButton("FFMenuWorldObjects", "World & Objects", "Open the World and Objects submenu", function()
+    SetActiveSubMenu("World & Objects")
+end)
+
+RegisterButton("FFMenuPlayer", "Player", "Open the Player submenu", function()
+    SetActiveSubMenu("Player")
+end)
+
+RegisterButton("FFMenuVehicle", "Vehicle", "Open the Vehicle submenu", function()
+    SetActiveSubMenu("Vehicle")
+end)
+
+RegisterButton("FFMenuVisualFun", "Visual & Fun", "Open the Visual and Fun submenu", function()
+    SetActiveSubMenu("Visual & Fun")
+end)
+
+--========================================================
+-- WORLD & OBJECT FEATURES
+--========================================================
+
+RegisterButton("SpawnMexicanFlagFormation", "Spawn Flags", "Spawn four copies of the selected flag around your character", SpawnSelectedFlags)
+RegisterButton("ClearMexicanFlags", "Clear Flags", "Delete flags spawned or attached by the flag features", ClearFlags)
+RegisterButton("FFContentFlagCircle", "Spawn Flag Circle", "Spawn eight copies of the selected flag in a circle", SpawnFlagCircle)
+RegisterButton("FFContentFlagWall", "Spawn Flag Wall", "Spawn seven copies of the selected flag in a row", SpawnFlagWall)
+
+RegisterList(
+    "FFPropCategory",
+    "Prop Category",
+    "Choose which prop category to browse",
+    PROP_CATEGORIES,
+    function(index)
+        selectedCategory = PROP_CATEGORIES[index]
+        RefreshObjectList()
+        Logger.LogInfo("[FAKEST FLEX] Selected category: " .. selectedCategory)
+    end
+)
+
+objectFeature = RegisterList(
+    "FFObjectSelection",
+    "Select Object",
+    "Choose a prop from the selected category",
+    GetObjectNames(selectedCategory),
+    function(index)
+        local objects = GetObjectsInCategory(selectedCategory)
+        selectedObject = objects[index]
+
+        if selectedObject then
+            Logger.LogInfo("[FAKEST FLEX] Selected prop: " .. selectedObject.name)
+        end
+    end
+)
+
+RefreshObjectList()
+
+RegisterButton("FFSpawnSelectedObject", "Spawn Selected Object", "Spawn your selected prop in front of you", SpawnSelectedObject)
+RegisterButton("FFPlaceSelectedObject", "Place Object At Position", "Place your selected prop at your current position", PlaceObjectAtPlayer)
+RegisterButton("FFContentClearObjects", "Clear All Spawned Objects", "Delete every object tracked by this script", ClearSpawnedObjects)
+
+--========================================================
+-- PLAYER FEATURES
+--========================================================
+
+RegisterButton("FFContentCoordinates", "Player Coordinates", "Print your current X, Y, Z coordinates", ShowPlayerCoordinates)
+RegisterButton("FFPlayerHeading", "Heading Display", "Print the direction your character is facing", ShowHeading)
+RegisterButton("FFPlayerInformation", "Player Information", "Display your player name, model and position", ShowPlayerInformation)
+RegisterButton("FFCopyCoordinates", "Copy Coordinates", "Print a copy-ready coordinate string", CopyCoordinates)
+RegisterButton("FFContentWaypoint", "Teleport to Waypoint", "Teleport to your map waypoint", TeleportToWaypoint)
+
+--========================================================
+-- FLAG SELECTION DROPDOWNS
+--========================================================
+
+RegisterList(
+    "FFSpawnFlagSelection",
+    "Spawn Flag",
+    "Choose which flag the Spawn Flags button uses",
+    FLAG_DROPDOWN_NAMES,
+    function(index)
+        selectedSpawnFlagHash = SELECTABLE_FLAG_HASHES[index]
+        Logger.LogInfo("Spawn flag selected: " .. FLAG_DROPDOWN_NAMES[index] .. " | hash: " .. tostring(selectedSpawnFlagHash))
+    end
+)
+
+RegisterList(
+    "FFFollowFlagSelection",
+    "Follow Flag",
+    "Choose which flag the Follow with Selected Flags toggle uses",
+    FLAG_DROPDOWN_NAMES,
+    function(index)
+        selectedFollowFlagHash = SELECTABLE_FLAG_HASHES[index]
+        Logger.LogInfo("Follow flag selected: " .. FLAG_DROPDOWN_NAMES[index] .. " | hash: " .. tostring(selectedFollowFlagHash))
+    end
+)
+
+RegisterList(
+    "FFVehicleTailLightFlagSelection",
+    "Tail Light Flag",
+    "Choose which flag is attached to the selected player's vehicle tail lights",
+    FLAG_DROPDOWN_NAMES,
+    function(index)
+        selectedVehicleFlagHash = SELECTABLE_FLAG_HASHES[index]
+        Logger.LogInfo("Tail light flag selected: " .. FLAG_DROPDOWN_NAMES[index] .. " | hash: " .. tostring(selectedVehicleFlagHash))
+    end
+)
+
+--========================================================
+-- PLAYER-SPECIFIC SELECTED FLAGS FEATURE
+--========================================================
+
+local PLAYER_FLAG_FEATURE_HASH = Utils.Joaat("FFSpawnMexicanFlagsAtSelectedPlayer")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_FLAG_FEATURE_HASH,
+    "Spawn Flags",
+    eFeatureType.Button,
+    "Spawn four copies of the selected flag at this player's position",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("Unable to identify selected player")
+            return
+        end
+
+        SpawnSelectedFlagsForPlayer(playerId)
+    end,
+    true
+)
+
+--========================================================
+-- PLAYER-SPECIFIC SELECTED FLAG FOLLOW TOGGLE
+--========================================================
+
+local PLAYER_FLAG_FOLLOW_HASH = Utils.Joaat("FFFollowMexicanFlags")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_FLAG_FOLLOW_HASH,
+    "Follow with Selected Flags",
+    eFeatureType.Toggle,
+    "Spawn four copies of the selected flag and make them follow this player",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("Unable to identify selected player")
+            return
+        end
+
+        if feature:IsToggled() then
+            SpawnFollowingFlags(playerId, selectedFollowFlagHash)
+        else
+            StopPlayerFlagFollow(playerId)
+        end
+    end,
+    true
+)
+
+--========================================================
+-- PLAYER-SPECIFIC STOP FOLLOWING BUTTON
+--========================================================
+
+local PLAYER_FLAG_STOP_HASH = Utils.Joaat("FFStopMexicanFlagFollow")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_FLAG_STOP_HASH,
+    "Stop Following",
+    eFeatureType.Button,
+    "Stop the flags from following this player and delete them",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("Unable to identify selected player")
+            return
+        end
+
+        StopPlayerFlagFollow(playerId)
+    end,
+    true
+)
+
+--========================================================
+-- PLAYER-SPECIFIC VEHICLE TAIL-LIGHT SELECTED FLAGS
+--========================================================
+
+local PLAYER_VEHICLE_FLAGS_HASH = Utils.Joaat("FFAttachVehicleTailLightFlags")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_VEHICLE_FLAGS_HASH,
+    "Attach Flags to Vehicle Tail Lights",
+    eFeatureType.Button,
+    "Attach two copies of the selected flag to this player's vehicle tail lights",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("Unable to identify selected player")
+            return
+        end
+
+        AttachFlagsToPlayerVehicle(playerId, selectedVehicleFlagHash)
+    end,
+    true
+)
+
+--========================================================
+-- TROLLING | PLAYER PASSENGER NPC
+--========================================================
+
+local PLAYER_TROLLING_PASSENGER_HASH = Utils.Joaat("FFSpawnPassengerNPC")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_TROLLING_PASSENGER_HASH,
+    "Spawn Passenger Slut",
+    eFeatureType.Button,
+    "Spawn a networked civilian passenger slut in this player's vehicle",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("Unable to identify selected player")
+            return
+        end
+
+        SpawnPassengerNPCForPlayer(playerId)
+    end,
+    true
+)
+
+--========================================================
+-- TROLLING | PLAYER STALKER CLONE
+--========================================================
+
+stalkerCloneSettings.playerFeatureHash = Utils.Joaat("FFPlayerStalkerClone")
+stalkerCloneSettings.countFeatureHash = Utils.Joaat("FFStalkerCloneCount")
+
+stalkerCloneSettings.countFeature = FeatureMgr.AddFeature(
+    stalkerCloneSettings.countFeatureHash,
+    "Stalker Clone Count",
+    eFeatureType.SliderInt,
+    "Choose how many copies of the selected player's ped to spawn (1-10)",
+    function(feature)
+        STALKER_CLONE_COUNT = feature:GetIntValue()
+    end,
+    true
+)
+
+stalkerCloneSettings.countFeature:SetIntValue(STALKER_CLONE_COUNT)
+stalkerCloneSettings.countFeature:SetLimitValues(STALKER_CLONE_MIN_COUNT, STALKER_CLONE_MAX_COUNT)
+
+stalkerCloneSettings.animationFeatureHash = Utils.Joaat("FFStalkerCloneAnimation")
+stalkerCloneSettings.animationToggleFeatureHash = Utils.Joaat("FFStalkerCloneAnimations")
+stalkerCloneSettings.godModeFeatureHash = Utils.Joaat("FFStalkerCloneGodMode")
+stalkerCloneSettings.stopFollowingFeatureHash = Utils.Joaat("FFStalkerCloneStopFollowing")
+stalkerCloneSettings.hostileFeatureHash = Utils.Joaat("FFStalkerCloneHostileWhenAttacked")
+
+stalkerCloneSettings.animationLabels = {
+    "Nightclub Dance A", "Nightclub Dance B", "Nightclub Dance C", "Nightclub Dance D",
+    "Shuffle Dance", "Slow Dance", "Silly Dance", "Clown Dance A", "Clown Dance B",
+    "Monkey Dance A", "Monkey Dance B", "Monkey Dance C", "Party / Clubbing",
+    "Drinking", "Smoking", "Sit on Floor", "Sit on Floor (Cross Legs)",
+    "Coffee Break",
+    "Using Binoculars",
+    "Freeway Bum",
+    "Slumped Over",
+    "Standing Around",
+    "Washing Up",
+    "Valet Attendant",
+    "Cheering",
+    "Clipboard Worker",
+    "Construction Drilling",
+    "Cop Idle",
+    "Drug Dealer",
+    "Leaf Blowing",
+    "Gardening",
+    "Golf Swing",
+    "Guard Patrol",
+    "Guard Standing",
+    "Hammering",
+    "Street Hangout",
+    "Hiking",
+    "Human Statue",
+    "Janitor Cleaning",
+    "Jogging in Place",
+    "Leaning",
+    "Maid Cleaning",
+    "Muscle Flexing",
+    "Lifting Weights",
+    "Street Musician",
+    "Paparazzi",
+    "Picnic",
+    "Push-Ups",
+    "Sitting on Ledge",
+    "Sitting on Steps",
+    "Sitting Against Wall",
+    "Sit-Ups",
+    "Fishing",
+    "Totally Wasted",
+    "Sunbathing",
+    "Superhero Pose",
+    "Tourist with Map",
+    "Tourist Taking Photos",
+    "Vehicle Mechanic",
+    "Welding",
+    "Window Shopping",
+    "Yoga",
+    "Chicken Taunt", "Full Freakout", "Mind Blown", "Picking Nose", "No Way!",
+    "Oh Snap", "Slow Clap", "Stinker", "Suck It Taunt", "Jazz Hands",
+    "Air Guitar", "Air Drums", "Cry Baby", "Finger Wag", "Raining Cash",
+    "Shush", "Shadow Boxing", "Fake Salute", "Finger Kiss", "Rock On"
+}
+
+stalkerCloneSettings.animationFeature = FeatureMgr.AddFeature(
+    stalkerCloneSettings.animationFeatureHash,
+    "Stalker Clone Animation",
+    eFeatureType.Combo,
+    "Choose the dance animation used by stalker clones",
+    function(feature)
+        STALKER_CLONE_ANIMATION_INDEX = feature:GetListIndex() + 1
+
+        for playerId, stalker in pairs(activeStalkerClones) do
+            if stalker and stalker.active and stalker.clones then
+                for cloneIndex, clone in ipairs(stalker.clones) do
+                    local settings = GetStalkerCloneSettings(playerId)
+                    stalker.hostileToTarget = stalker.hostileToTarget or {}
+                    if not stalker.hostileToTarget[cloneIndex] then
+                        Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+                        local targetHandle = stalker.targetHandles[cloneIndex]
+                        if settings.animations then
+                            ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX)
+                        elseif settings.stopFollowing then
+                            Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+                        elseif targetHandle and targetHandle ~= 0 then
+                            ApplyStalkerFollowTask(clone, targetHandle, cloneIndex)
+                        end
+                    end
+                end
+                stalker.animationApplied = stalker.animationApplied or {}
+            end
+        end
+    end,
+    true
+)
+stalkerCloneSettings.animationFeature:SetList(stalkerCloneSettings.animationLabels)
+stalkerCloneSettings.animationFeature:SetListIndex(STALKER_CLONE_ANIMATION_INDEX - 1)
+
+FeatureMgr.AddPlayerFeature(
+    stalkerCloneSettings.animationToggleFeatureHash,
+    "Stalker Clone Animations",
+    eFeatureType.Toggle,
+    "Enable or disable the selected looping dance on this player's clones",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+        if playerId == nil then return end
+
+        local settings = GetStalkerCloneSettings(playerId)
+        settings.animations = feature:IsToggled()
+
+        local stalker = activeStalkerClones[playerId]
+        if stalker and stalker.clones then
+            for cloneIndex, clone in ipairs(stalker.clones) do
+                stalker.hostileToTarget = stalker.hostileToTarget or {}
+                if not stalker.hostileToTarget[cloneIndex] and not settings.animations then
+                    Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+                    local targetHandle = stalker.targetHandles[cloneIndex]
+                    if settings.stopFollowing then
+                        Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+                        stalker.idleApplied = stalker.idleApplied or {}
+                        stalker.idleApplied[cloneIndex] = true
+                    elseif targetHandle and targetHandle ~= 0 then
+                        ApplyStalkerFollowTask(clone, targetHandle, cloneIndex)
+                    end
+                end
+            end
+            stalker.animationApplied = stalker.animationApplied or {}
+        end
+    end,
+    true
+)
+
+FeatureMgr.AddPlayerFeature(
+    stalkerCloneSettings.godModeFeatureHash,
+    "Stalker Clone God Mode",
+    eFeatureType.Toggle,
+    "Make this player's spawned clones invincible",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+        if playerId == nil then return end
+
+        local settings = GetStalkerCloneSettings(playerId)
+        settings.godMode = feature:IsToggled()
+
+        local stalker = activeStalkerClones[playerId]
+        if stalker and stalker.clones then
+            for _, clone in ipairs(stalker.clones) do
+                ApplyStalkerCloneGodMode(clone, settings.godMode)
+            end
+        end
+    end,
+    true
+)
+
+FeatureMgr.AddPlayerFeature(
+    stalkerCloneSettings.stopFollowingFeatureHash,
+    "Stalker Clone Stop Following",
+    eFeatureType.Toggle,
+    "Pause this player's clones in place; disable to make them follow again",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+        if playerId == nil then return end
+
+        local settings = GetStalkerCloneSettings(playerId)
+        settings.stopFollowing = feature:IsToggled()
+
+        local stalker = activeStalkerClones[playerId]
+        if stalker and stalker.clones then
+            stalker.idleApplied = stalker.idleApplied or {}
+            stalker.animationApplied = stalker.animationApplied or {}
+
+            for cloneIndex, clone in ipairs(stalker.clones) do
+                stalker.hostileToTarget = stalker.hostileToTarget or {}
+                if not stalker.hostileToTarget[cloneIndex] then
+                    Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+                    local targetHandle = stalker.targetHandles[cloneIndex]
+
+                    if settings.stopFollowing then
+                        if settings.animations then
+                            ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX)
+                            stalker.animationApplied[cloneIndex] = STALKER_CLONE_ANIMATION_INDEX
+                        else
+                            Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+                            stalker.idleApplied[cloneIndex] = true
+                        end
+                    elseif targetHandle and targetHandle ~= 0 then
+                        ApplyStalkerFollowTask(clone, targetHandle, cloneIndex)
+                        if settings.animations then
+                            ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX)
+                            stalker.animationApplied[cloneIndex] = STALKER_CLONE_ANIMATION_INDEX
+                        end
+                    end
+                end
+            end
+        end
+    end,
+    true
+)
+
+FeatureMgr.AddPlayerFeature(
+    stalkerCloneSettings.hostileFeatureHash,
+    "Stalker Clone Hostile When Attacked",
+    eFeatureType.Toggle,
+    "Make clones retaliate against this player if they are shot or melee'd",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+        if playerId == nil then return end
+
+        local settings = GetStalkerCloneSettings(playerId)
+        settings.hostileWhenAttacked = feature:IsToggled()
+
+        local stalker = activeStalkerClones[playerId]
+        if stalker and stalker.clones then
+            stalker.hostileToTarget = stalker.hostileToTarget or {}
+            for cloneIndex, clone in ipairs(stalker.clones) do
+                if not settings.hostileWhenAttacked and stalker.hostileToTarget[cloneIndex] then
+                    stalker.hostileToTarget[cloneIndex] = nil
+                    Natives.InvokeVoid(stalkerCloneSettings.setPedAsEnemyHash, clone, false)
+                    Natives.InvokeVoid(CLEAR_PED_TASKS, clone)
+
+                    local targetHandle = stalker.targetHandles[cloneIndex]
+                    if settings.stopFollowing then
+                        if settings.animations then
+                            ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX)
+                            stalker.animationApplied[cloneIndex] = STALKER_CLONE_ANIMATION_INDEX
+                        else
+                            Natives.InvokeVoid(stalkerCloneSettings.taskStandStillHash, clone, -1)
+                        end
+                    elseif settings.animations then
+                        ApplyStalkerCloneAnimation(clone, STALKER_CLONE_ANIMATION_INDEX)
+                        stalker.animationApplied[cloneIndex] = STALKER_CLONE_ANIMATION_INDEX
+                    elseif targetHandle and targetHandle ~= 0 then
+                        ApplyStalkerFollowTask(clone, targetHandle, cloneIndex)
+                    end
+                end
+            end
+        end
+    end,
+    true
+)
+
+FeatureMgr.AddPlayerFeature(
+    stalkerCloneSettings.playerFeatureHash,
+    "Stalker Clone",
+    eFeatureType.Toggle,
+    "Spawn the selected number of networked copies of this player's appearance that follow them",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("[FAKEST FLEX] Unable to identify selected player for stalker clones")
+            return
+        end
+
+        if feature:IsToggled() then
+            if activeStalkerClones[playerId] then
+                RemoveStalkerClone(playerId)
+            end
+
+            local requestedCount = STALKER_CLONE_COUNT
+            activeStalkerClones[playerId] = {
+                active = true,
+                clones = {},
+                targetHandles = {},
+                hostileToTarget = {},
+                requestedCount = requestedCount,
+                playerName = Players.GetName(playerId)
+            }
+
+            Script.QueueJob(function()
+                local success, err = pcall(function()
+                    for cloneIndex = 1, requestedCount do
+                        local current = activeStalkerClones[playerId]
+                        if not current or not current.active then
+                            break
+                        end
+                        SpawnStalkerCloneForPlayer(playerId, cloneIndex)
+                    end
+
+                    local current = activeStalkerClones[playerId]
+                    if current and #current.clones == 0 then
+                        activeStalkerClones[playerId] = nil
+                    end
+                end)
+
+                if not success then
+                    Logger.LogError("[FAKEST FLEX] Stalker clone spawn error: " .. tostring(err))
+                    RemoveStalkerClone(playerId)
+                end
+            end)
+        else
+            RemoveStalkerClone(playerId)
+        end
+    end,
+    true
+)
+
+--========================================================
+-- TROLLING | PASSENGER NPC GOD MODE
+--========================================================
+
+local passengerNPCGodModeFeature = RegisterToggle(
+    "FFPassengerNPCGodMode",
+    "Passenger Slut God Mode",
+    "Make all spawned passenger NPCs invincible",
+    function(feature)
+        SetPassengerNPCGodMode(feature:IsToggled())
+    end
+)
+
+--========================================================
+-- TROLLING | PASSENGER NPC NO REACTION
+--========================================================
+
+local passengerNPCBehaviorFeature = RegisterToggle(
+    "FFPassengerNPCBehavior",
+    "Passenger Slut No Reaction",
+    "Reduce fleeing and ragdoll reactions and help keep NPCs seated",
+    function(feature)
+        SetPassengerNPCBehavior(feature:IsToggled())
+    end
+)
+
+--========================================================
+-- TROLLING | CLEAR PASSENGER NPCS
+--========================================================
+
+RegisterButton(
+    "FFClearPassengerNPCs",
+    "Clear Passenger NPCs",
+    "Delete passenger NPCs spawned by this script",
+    ClearPassengerNPCs
+)
+
+--========================================================
+-- TROLLING | EXPLOSION TYPE DROPDOWN
+--========================================================
+
+local explosionTypeFeature = RegisterList(
+    "FFExplosionType",
+    "Explosion Type",
+    "Choose the visual explosion effect",
+    (function()
+        local names = {}
+        for _, explosion in ipairs(EXPLOSION_TYPES) do
+            names[#names + 1] = explosion.name
+        end
+        return names
+    end)(),
+    function(index)
+        selectedExplosionType = index
+        Logger.LogInfo(
+            "[FAKEST FLEX] Explosion selected: " ..
+            EXPLOSION_TYPES[index].name
+        )
+    end
+)
+
+
+--========================================================
+-- TROLLING | SINGLE VISUAL EXPLOSION
+--========================================================
+
+local PLAYER_VISUAL_EXPLOSION_HASH =
+    Utils.Joaat("FFPlayerVisualExplosion")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_VISUAL_EXPLOSION_HASH,
+    "Explode Player",
+    eFeatureType.Button,
+    "Trigger one harmless visual explosion at this player's position",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            Logger.LogError("Unable to identify selected player")
+            return
+        end
+
+        TriggerVisualExplosion(playerId)
+    end,
+    true
+)
+
+--========================================================
+-- TROLLING | REPEATING VISUAL EXPLOSIONS
+--========================================================
+
+local PLAYER_VISUAL_EXPLOSION_LOOP_HASH =
+    Utils.Joaat("FFPlayerVisualExplosionLoop")
+
+FeatureMgr.AddPlayerFeature(
+    PLAYER_VISUAL_EXPLOSION_LOOP_HASH,
+    "Loop Explosions",
+    eFeatureType.Toggle,
+    "Continuously trigger harmless visual effects at this player's position",
+    function(feature)
+        local playerId = feature:GetPlayerIndex()
+
+        if playerId == nil then
+            return
+        end
+
+        if feature:IsToggled() then
+            activeExplosionPlayers[playerId] = true
+        else
+            activeExplosionPlayers[playerId] = nil
+        end
+    end,
+    true
+)
+
+--========================================================
+-- TROLLING | VISUAL EXPLOSION LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    for playerId, active in pairs(activeExplosionPlayers) do
+        if active then
+            local success, player = pcall(function()
+                return Players.GetById(playerId)
+            end)
+
+            if success and player then
+                TriggerVisualExplosion(playerId)
+            else
+                activeExplosionPlayers[playerId] = nil
+            end
+        end
+    end
+
+    Script.Yield(EXPLOSION_LOOP_DELAY)
+end)
+
+--========================================================
+-- WEAPON TINT TOGGLE
+--========================================================
+
+local weaponTintFeature = RegisterToggle(
+    "FFCycleWeaponTint",
+    "Cycle Weapon Tint",
+    "Continuously cycle the current weapon through all 8 tints",
+    function(feature)
+        if feature:IsToggled() then
+            Logger.LogInfo("[FAKEST FLEX] Weapon tint cycling enabled")
+        else
+            Logger.LogInfo("[FAKEST FLEX] Weapon tint cycling disabled")
+        end
+    end
+)
+
+--========================================================
+-- WEAPON TINT SPEED SLIDER
+--========================================================
+
+local weaponTintSpeedFeature = FeatureMgr.AddFeature(
+    Utils.Joaat("FFWeaponTintSpeed"),
+    "Cycle Speed",
+    eFeatureType.SliderInt,
+    "Control the delay between weapon tint changes (milliseconds)",
+    function(feature)
+        WEAPON_TINT_DELAY = feature:GetIntValue()
+    end,
+    true
+)
+
+weaponTintSpeedFeature:SetIntValue(1000)
+weaponTintSpeedFeature:SetLimitValues(WEAPON_TINT_MIN_DELAY, WEAPON_TINT_MAX_DELAY)
+
+--========================================================
+-- WEAPON TINT BACKGROUND LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    if weaponTintFeature and weaponTintFeature:IsToggled() then
+        local success, err = pcall(ApplyNextWeaponTint)
+
+        if not success then
+            Logger.LogError("[FAKEST FLEX] Weapon tint error: " .. tostring(err))
+        end
+
+        Script.Yield(WEAPON_TINT_DELAY)
+    else
+        Script.Yield(100)
+    end
+end)
+
+--========================================================
+-- TROLLING | STALKER CLONE FOLLOW LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    local playersToStop = {}
+
+    for playerId, stalker in pairs(activeStalkerClones) do
+        local success, result = pcall(function()
+            local player = Players.GetById(playerId)
+
+            if not player then
+                return false
+            end
+
+            return UpdateStalkerClone(playerId, stalker)
+        end)
+
+        if not success or result ~= true then
+            table.insert(playersToStop, playerId)
+        end
+    end
+
+    for _, playerId in ipairs(playersToStop) do
+        local stalker = activeStalkerClones[playerId]
+
+        if stalker then
+            Logger.LogInfo(
+                "[FAKEST FLEX] Stalker clone stopped for " ..
+                tostring(stalker.playerName) ..
+                " (player left or clone became invalid)"
+            )
+            RemoveStalkerClone(playerId)
+        end
+    end
+
+    Script.Yield(STALKER_CLONE_UPDATE_DELAY)
+end)
+
+--========================================================
+-- MEXICAN FLAG FOLLOW BACKGROUND LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    local playersToStop = {}
+
+    for playerId, target in pairs(followTargets) do
+        if target.active then
+            local success, result = pcall(function()
+                local player = Players.GetById(playerId)
+
+                if not player then
+                    return false
+                end
+
+                return UpdateFollowingFlags(playerId, target)
+            end)
+
+            if not success or result ~= true then
+                table.insert(playersToStop, playerId)
+            end
+        end
+    end
+
+    for _, playerId in ipairs(playersToStop) do
+        if followTargets[playerId] then
+            ClearPlayerFlagFollow(playerId)
+
+            Logger.LogInfo(
+                "Flag following stopped for player " ..
+                tostring(playerId) ..
+                " (player left or flags became invalid)"
+            )
+        end
+    end
+
+    Script.Yield(FOLLOW_UPDATE_DELAY)
+end)
+
+--========================================================
+-- VEHICLE FEATURES
+--========================================================
+
+RegisterButton("FFRepairVehicle", "Repair Current Vehicle", "Repair your current vehicle", RepairCurrentVehicle)
+RegisterButton("FFCleanVehicle", "Clean Current Vehicle", "Remove dirt from your current vehicle", CleanCurrentVehicle)
+RegisterButton("FFFlipVehicle", "Flip Vehicle Upright", "Attempt to place your vehicle upright", FlipVehicleUpright)
+-- Live speedometer settings (MPH is the default).
+FF_vehicleSpeedometerEnabled = false
+FF_vehicleSpeedUnit = "MPH"
+FF_vehicleSpeedDrawQueued = false
+FF_vehicleSpeedRenderHandler = 0
+
+RegisterToggle(
+    "FFVehicleSpeed",
+    "Live Vehicle Speedometer",
+    "Display live vehicle speed beside the minimap",
+    function(feature)
+        FF_vehicleSpeedometerEnabled = feature:GetBoolValue()
+    end
+)
+
+FF_vehicleSpeedUnitFeature = RegisterList(
+    "FFVehicleSpeedUnit",
+    "Speedometer Units",
+    "Choose MPH or KMH for the live speedometer",
+    { "MPH", "KMH" },
+    function(index)
+        if index == 1 then
+            FF_vehicleSpeedUnit = "MPH"
+        else
+            FF_vehicleSpeedUnit = "KMH"
+        end
+    end
+)
+
+-- Render from ON_PRESENT, but queue GTA natives onto Cherax's native
+-- thread because native calls are not permitted inside render callbacks.
+FF_vehicleSpeedRenderHandler = EventMgr.RegisterHandler(
+    eLuaEvent.ON_PRESENT,
+    function()
+        if not FF_vehicleSpeedometerEnabled or FF_vehicleSpeedDrawQueued then
+            return
+        end
+
+        FF_vehicleSpeedDrawQueued = true
+
+        Script.QueueJob(function()
+            local drawOk, drawErr = pcall(function()
+                if not FF_vehicleSpeedometerEnabled then
+                    return
+                end
+
+                local ped = Natives.InvokeInt(0xD80958FC74E988A6) -- PLAYER_PED_ID
+                if ped == 0 or not Natives.InvokeBool(0x997ABD671D25CA0B, ped, false) then -- IS_PED_IN_ANY_VEHICLE
+                    return
+                end
+
+                local vehicle = Natives.InvokeInt(0x9A9112A0FE9A4713, ped, false) -- GET_VEHICLE_PED_IS_IN
+                if vehicle == 0 then
+                    return
+                end
+
+                local speedMs = Natives.InvokeFloat(GET_ENTITY_SPEED, vehicle)
+                local speedValue = speedMs
+
+                if FF_vehicleSpeedUnit == "KMH" then
+                    speedValue = speedMs * 3.6
+                else
+                    speedValue = speedMs * 2.236936
+                end
+
+                local speedText = string.format(
+                    "%d %s",
+                    math.floor(speedValue + 0.5),
+                    FF_vehicleSpeedUnit
+                )
+
+                -- Small label and large teal speed readout, positioned
+                -- just to the right of the minimap.
+                Natives.InvokeVoid(0x66E0276CC5F6B9DA, 4) -- SET_TEXT_FONT
+                Natives.InvokeVoid(0x07C837F9A01C34C9, 0.0, 0.27) -- SET_TEXT_SCALE
+                Natives.InvokeVoid(0xBE6B23FFA53FB442, 190, 205, 210, 230) -- SET_TEXT_COLOUR
+                Natives.InvokeVoid(0x2513DFB0FB8400FE) -- SET_TEXT_OUTLINE
+                Natives.InvokeVoid(0x25FBB336DF1804CB, "STRING") -- BEGIN_TEXT_COMMAND_DISPLAY_TEXT
+                Natives.InvokeVoid(0x6C188BE134E074AA, "VEHICLE SPEED") -- ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME
+                Natives.InvokeVoid(0xCD015E5BB0D96A57, 0.165, 0.805, 0) -- END_TEXT_COMMAND_DISPLAY_TEXT
+
+                Natives.InvokeVoid(0x66E0276CC5F6B9DA, 4) -- SET_TEXT_FONT
+                Natives.InvokeVoid(0x07C837F9A01C34C9, 0.0, 0.43) -- SET_TEXT_SCALE
+                Natives.InvokeVoid(0xBE6B23FFA53FB442, 55, 210, 220, 255) -- SET_TEXT_COLOUR
+                Natives.InvokeVoid(0x2513DFB0FB8400FE) -- SET_TEXT_OUTLINE
+                Natives.InvokeVoid(0x25FBB336DF1804CB, "STRING") -- BEGIN_TEXT_COMMAND_DISPLAY_TEXT
+                Natives.InvokeVoid(0x6C188BE134E074AA, speedText) -- ADD_TEXT_COMPONENT_SUBSTRING_PLAYER_NAME
+                Natives.InvokeVoid(0xCD015E5BB0D96A57, 0.165, 0.827, 0) -- END_TEXT_COMMAND_DISPLAY_TEXT
+            end)
+
+            if not drawOk then
+                Logger.LogError(
+                    "[FAKEST FLEX] Vehicle speedometer draw failed: " ..
+                    tostring(drawErr)
+                )
+            end
+
+            FF_vehicleSpeedDrawQueued = false
+        end)
+    end
+)
+
+RegisterList(
+    "FFVehicleSelection",
+    "Select Vehicle",
+    "Choose a vehicle model",
+    { "Adder", "Sultan", "Elegy RH8", "Zentorno", "Kuruma" },
+    function(index)
+        selectedVehicle = index
+    end
+)
+
+RegisterButton("FFSpawnSelectedVehicle", "Spawn Selected Vehicle", "Spawn the selected vehicle model", SpawnSelectedVehicle)
+RegisterButton("FFDeleteVehicle", "Delete Current Vehicle", "Delete the vehicle you are currently using", DeleteCurrentVehicle)
+
+--========================================================
+-- ANIMATED / SCROLLING VEHICLE LICENSE PLATE
+--========================================================
+
+stalkerCloneSettings.vehiclePlate.textFeature = FeatureMgr.AddFeature(
+    stalkerCloneSettings.vehiclePlate.textFeatureHash,
+    "License Plate Text",
+    eFeatureType.InputText,
+    "Type the text to display on your vehicle plate (long text scrolls when animation is enabled)",
+    function(feature)
+        stalkerCloneSettings.vehiclePlate.desiredText = feature:GetStringValue() or ""
+    end,
+    true
+)
+stalkerCloneSettings.vehiclePlate.textFeature:SetStringValue(stalkerCloneSettings.vehiclePlate.desiredText)
+
+RegisterButton(
+    "FFApplyVehiclePlateText",
+    "Apply License Plate Text",
+    "Apply the first 8 characters of your text as a normal, non-animated plate",
+    function()
+        local vehiclePointer = GTA.GetLocalVehicle()
+        if not vehiclePointer then
+            Logger.LogError("You must be inside a vehicle to apply a license plate")
+            return
+        end
+
+        local vehicleHandle = GTA.PointerToHandle(vehiclePointer)
+        local plateText = stalkerCloneSettings.vehiclePlate.desiredText or ""
+        plateText = string.upper(plateText)
+        if plateText == "" then
+            Logger.LogError("Enter license plate text first")
+            return
+        end
+
+        Natives.InvokeVoid(
+            stalkerCloneSettings.vehiclePlate.setPlateTextHash,
+            vehicleHandle,
+            string.sub(plateText, 1, 8)
+        )
+        Logger.LogInfo("[FAKEST FLEX] Vehicle license plate text applied")
+    end
+)
+
+stalkerCloneSettings.vehiclePlate.animationFeature = RegisterToggle(
+    "FFAnimatedVehiclePlate",
+    "Animated License Plate",
+    "Scroll your custom license plate text across the vehicle's 8-character plate display",
+    function(feature)
+        stalkerCloneSettings.vehiclePlate.scrollIndex = 1
+        stalkerCloneSettings.vehiclePlate.lastVehicle = 0
+
+        if feature:IsToggled() then
+            Logger.LogInfo("[FAKEST FLEX] Animated license plate enabled")
+        else
+            local vehiclePointer = GTA.GetLocalVehicle()
+            local plateText = string.upper(stalkerCloneSettings.vehiclePlate.desiredText or "")
+            if vehiclePointer and plateText ~= "" then
+                Natives.InvokeVoid(
+                    stalkerCloneSettings.vehiclePlate.setPlateTextHash,
+                    GTA.PointerToHandle(vehiclePointer),
+                    string.sub(plateText, 1, 8)
+                )
+            end
+            Logger.LogInfo("[FAKEST FLEX] Animated license plate disabled")
+        end
+    end
+)
+
+stalkerCloneSettings.vehiclePlate.styleFeature = FeatureMgr.AddFeature(
+    stalkerCloneSettings.vehiclePlate.styleFeatureHash,
+    "Plate Text Animation Style",
+    eFeatureType.Combo,
+    "Choose how your custom license plate text animates",
+    function(feature)
+        stalkerCloneSettings.vehiclePlate.animationStyle = feature:GetListIndex() + 1
+        stalkerCloneSettings.vehiclePlate.scrollIndex = 1
+        stalkerCloneSettings.vehiclePlate.scrollDirection = 1
+        stalkerCloneSettings.vehiclePlate.revealCount = 0
+        stalkerCloneSettings.vehiclePlate.blinkVisible = true
+        stalkerCloneSettings.vehiclePlate.flickerStep = 0
+    end,
+    true
+)
+stalkerCloneSettings.vehiclePlate.styleFeature:SetList({
+    "Scrolling Marquee",
+    "Blink On / Off",
+    "Typewriter Reveal",
+    "Reverse Scrolling",
+    "Bouncing Text",
+    "Flicker",
+    "Static Text"
+})
+stalkerCloneSettings.vehiclePlate.styleFeature:SetListIndex(0)
+
+stalkerCloneSettings.vehiclePlate.speedFeature = FeatureMgr.AddFeature(
+    stalkerCloneSettings.vehiclePlate.speedFeatureHash,
+    "Plate Scroll Speed",
+    eFeatureType.SliderInt,
+    "Set the delay between scrolling plate characters (milliseconds)",
+    function(feature)
+        stalkerCloneSettings.vehiclePlate.scrollDelay = feature:GetIntValue()
+    end,
+    true
+)
+stalkerCloneSettings.vehiclePlate.speedFeature:SetIntValue(350)
+stalkerCloneSettings.vehiclePlate.speedFeature:SetLimitValues(100, 1500)
+
+-- Cycle through every built-in GTA V license-plate design/color.
+-- The native documentation lists six plate styles (indices 0 through 5).
+stalkerCloneSettings.vehiclePlate.plateStyleCycleFeature = RegisterToggle(
+    "FFBennysPlateStyleCycle",
+    "Benny's Plate Style Cycle",
+    "Automatically cycle through all six built-in license plate designs/colors",
+    function(feature)
+        stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex = 0
+        stalkerCloneSettings.vehiclePlate.plateStyleCycleLastVehicle = 0
+        if feature:IsToggled() then
+            Logger.LogInfo("[FAKEST FLEX] License plate style cycling enabled")
+        else
+            Logger.LogInfo("[FAKEST FLEX] License plate style cycling disabled")
+        end
+    end
+)
+
+stalkerCloneSettings.vehiclePlate.plateStyleCycleSpeedFeature = FeatureMgr.AddFeature(
+    stalkerCloneSettings.vehiclePlate.plateStyleCycleSpeedHash,
+    "Plate Color Cycle Speed",
+    eFeatureType.SliderInt,
+    "Set the delay between plate design/color changes (milliseconds)",
+    function(feature)
+        stalkerCloneSettings.vehiclePlate.plateStyleCycleDelay = feature:GetIntValue()
+    end,
+    true
+)
+stalkerCloneSettings.vehiclePlate.plateStyleCycleSpeedFeature:SetIntValue(1500)
+stalkerCloneSettings.vehiclePlate.plateStyleCycleSpeedFeature:SetLimitValues(250, 10000)
+
+Script.RegisterLooped(function()
+    if stalkerCloneSettings.vehiclePlate.plateStyleCycleFeature and
+       stalkerCloneSettings.vehiclePlate.plateStyleCycleFeature:IsToggled() then
+
+        local success, err = pcall(function()
+            local vehiclePointer = GTA.GetLocalVehicle()
+
+            if vehiclePointer then
+                local vehicleHandle = GTA.PointerToHandle(vehiclePointer)
+
+                if vehicleHandle and vehicleHandle ~= 0 and
+                   Natives.InvokeBool(DOES_ENTITY_EXIST, vehicleHandle) then
+
+                    if stalkerCloneSettings.vehiclePlate.plateStyleCycleLastVehicle ~= vehicleHandle then
+                        stalkerCloneSettings.vehiclePlate.plateStyleCycleLastVehicle = vehicleHandle
+                        stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex = 0
+                    end
+
+                    local plateCount = Natives.InvokeInt(
+                        stalkerCloneSettings.vehiclePlate.getPlateStyleCountHash
+                    )
+                    if not plateCount or plateCount < 1 then
+                        plateCount = 6
+                    end
+
+                    Natives.InvokeVoid(
+                        stalkerCloneSettings.vehiclePlate.setPlateStyleHash,
+                        vehicleHandle,
+                        stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex
+                    )
+
+                    stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex =
+                        stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex + 1
+
+                    if stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex >= plateCount then
+                        stalkerCloneSettings.vehiclePlate.plateStyleCycleIndex = 0
+                    end
+                end
+            end
+        end)
+
+        if not success then
+            Logger.LogError("[FAKEST FLEX] Plate style cycle error: " .. tostring(err))
+            Script.Yield(1000)
+        else
+            Script.Yield(stalkerCloneSettings.vehiclePlate.plateStyleCycleDelay)
+        end
+    else
+        Script.Yield(100)
+    end
+end)
+
+-- GTA V's native plate display accepts up to 8 characters. The selected style
+-- updates that 8-character display repeatedly while the animation toggle is enabled.
+Script.RegisterLooped(function()
+    if stalkerCloneSettings.vehiclePlate.animationFeature and
+       stalkerCloneSettings.vehiclePlate.animationFeature:IsToggled() then
+
+        local success, err = pcall(function()
+            local vehiclePointer = GTA.GetLocalVehicle()
+            local plateText = string.upper(stalkerCloneSettings.vehiclePlate.desiredText or "")
+
+            if vehiclePointer and plateText ~= "" then
+                local vehicleHandle = GTA.PointerToHandle(vehiclePointer)
+
+                if vehicleHandle and vehicleHandle ~= 0 and
+                   Natives.InvokeBool(DOES_ENTITY_EXIST, vehicleHandle) then
+
+                    if stalkerCloneSettings.vehiclePlate.lastVehicle ~= vehicleHandle then
+                        stalkerCloneSettings.vehiclePlate.lastVehicle = vehicleHandle
+                        stalkerCloneSettings.vehiclePlate.scrollIndex = 1
+                        stalkerCloneSettings.vehiclePlate.scrollDirection = 1
+                        stalkerCloneSettings.vehiclePlate.revealCount = 0
+                        stalkerCloneSettings.vehiclePlate.blinkVisible = true
+                        stalkerCloneSettings.vehiclePlate.flickerStep = 0
+                    end
+
+                    local style = stalkerCloneSettings.vehiclePlate.animationStyle
+                    local visibleText = ""
+                    local paddedText = string.sub(plateText, 1, 8)
+                    local sequence = plateText .. "        "
+
+                    if style == 1 then
+                        -- Scrolling marquee, including short phrases.
+                        local startIndex = stalkerCloneSettings.vehiclePlate.scrollIndex
+                        local scrollingSequence = sequence .. plateText
+                        visibleText = string.sub(scrollingSequence, startIndex, startIndex + 7)
+                        if #visibleText < 8 then
+                            visibleText = visibleText .. string.rep(" ", 8 - #visibleText)
+                        end
+                        stalkerCloneSettings.vehiclePlate.scrollIndex = startIndex + 1
+                        if stalkerCloneSettings.vehiclePlate.scrollIndex > (#plateText + 8) then
+                            stalkerCloneSettings.vehiclePlate.scrollIndex = 1
+                        end
+
+                    elseif style == 2 then
+                        -- Blink the whole plate text on and off.
+                        if stalkerCloneSettings.vehiclePlate.blinkVisible then
+                            visibleText = paddedText
+                        else
+                            visibleText = "        "
+                        end
+                        stalkerCloneSettings.vehiclePlate.blinkVisible =
+                            not stalkerCloneSettings.vehiclePlate.blinkVisible
+
+                    elseif style == 3 then
+                        -- Typewriter: reveal one more character each update, then restart.
+                        local reveal = stalkerCloneSettings.vehiclePlate.revealCount + 1
+                        if reveal > #plateText then
+                            reveal = 0
+                        end
+                        stalkerCloneSettings.vehiclePlate.revealCount = reveal
+                        visibleText = string.sub(plateText, 1, math.min(reveal, 8))
+
+                    elseif style == 4 then
+                        -- Reverse the phrase and scroll it across the plate.
+                        local reversedText = string.reverse(plateText)
+                        local reverseSequence = reversedText .. "        " .. reversedText
+                        local startIndex = stalkerCloneSettings.vehiclePlate.scrollIndex
+                        visibleText = string.sub(reverseSequence, startIndex, startIndex + 7)
+                        if #visibleText < 8 then
+                            visibleText = visibleText .. string.rep(" ", 8 - #visibleText)
+                        end
+                        stalkerCloneSettings.vehiclePlate.scrollIndex = startIndex + 1
+                        if stalkerCloneSettings.vehiclePlate.scrollIndex > (#reversedText + 8) then
+                            stalkerCloneSettings.vehiclePlate.scrollIndex = 1
+                        end
+
+                    elseif style == 5 then
+                        -- Bounce the visible window left-to-right and right-to-left.
+                        local maxStart = math.max(1, #plateText + 1)
+                        local startIndex = stalkerCloneSettings.vehiclePlate.scrollIndex
+                        visibleText = string.sub(sequence .. plateText, startIndex, startIndex + 7)
+                        if #visibleText < 8 then
+                            visibleText = visibleText .. string.rep(" ", 8 - #visibleText)
+                        end
+                        startIndex = startIndex + stalkerCloneSettings.vehiclePlate.scrollDirection
+                        if startIndex >= maxStart then
+                            startIndex = maxStart
+                            stalkerCloneSettings.vehiclePlate.scrollDirection = -1
+                        elseif startIndex <= 1 then
+                            startIndex = 1
+                            stalkerCloneSettings.vehiclePlate.scrollDirection = 1
+                        end
+                        stalkerCloneSettings.vehiclePlate.scrollIndex = startIndex
+
+                    elseif style == 6 then
+                        -- Brief electronic-style flicker: two visible updates, one blank.
+                        local flickerStep = stalkerCloneSettings.vehiclePlate.flickerStep + 1
+                        if flickerStep > 3 then
+                            flickerStep = 1
+                        end
+                        stalkerCloneSettings.vehiclePlate.flickerStep = flickerStep
+                        if flickerStep == 3 then
+                            visibleText = "        "
+                        else
+                            visibleText = paddedText
+                        end
+
+                    else
+                        -- Static text (still controlled by the master animation toggle).
+                        visibleText = paddedText
+                    end
+
+                    Natives.InvokeVoid(
+                        stalkerCloneSettings.vehiclePlate.setPlateTextHash,
+                        vehicleHandle,
+                        visibleText
+                    )
+                end
+            end
+        end)
+
+        if not success then
+            Logger.LogError("[FAKEST FLEX] Animated license plate error: " .. tostring(err))
+            Script.Yield(500)
+        else
+            Script.Yield(stalkerCloneSettings.vehiclePlate.scrollDelay)
+        end
+    else
+        Script.Yield(100)
+    end
+end)
+
+--========================================================
+-- VEHICLE NEON COLOR TOGGLE
+--========================================================
+
+FF_vehicleNeonFeature = RegisterToggle(
+    "FFCycleVehicleNeon",
+    "Mexican Cycle Vehicle Neon Lights",
+    "Continuously cycle vehicle neon lights through green, white, and red",
+    function(feature)
+        if feature:IsToggled() then
+            if FF_vehicleNeonFlashFeature and FF_vehicleNeonFlashFeature:IsToggled() then
+                FF_vehicleNeonFlashFeature:Toggle(false)
+            end
+            vehicleNeonColorIndex = 1
+            Logger.LogInfo("[FAKEST FLEX] Vehicle neon cycling enabled")
+        else
+            Logger.LogInfo("[FAKEST FLEX] Vehicle neon cycling disabled")
+        end
+    end
+)
+
+--========================================================
+-- VEHICLE NEON SPEED SLIDER
+--========================================================
+
+FF_vehicleNeonSpeedFeature = FeatureMgr.AddFeature(
+    Utils.Joaat("FFVehicleNeonSpeed"),
+    "Neon Cycle Speed",
+    eFeatureType.SliderInt,
+    "Control the delay between neon color changes (milliseconds)",
+    function(feature)
+        VEHICLE_NEON_DELAY = feature:GetIntValue()
+    end,
+    true
+)
+
+FF_vehicleNeonSpeedFeature:SetIntValue(1000)
+FF_vehicleNeonSpeedFeature:SetLimitValues(VEHICLE_NEON_MIN_DELAY, VEHICLE_NEON_MAX_DELAY)
+
+
+--========================================================
+-- VEHICLE NEON FLASH ANIMATION STYLES
+--========================================================
+
+FF_vehicleNeonFlashStyleFeature = FeatureMgr.AddFeature(
+    Utils.Joaat("FFVehicleNeonFlashStyle"),
+    "Neon Flash Animation Style",
+    eFeatureType.Combo,
+    "Choose a flashing neon-light animation for your vehicle",
+    function(feature)
+        FF_VEHICLE_NEON_FLASH.style = feature:GetListIndex() + 1
+        FF_VEHICLE_NEON_FLASH.phase = 0
+        FF_VEHICLE_NEON_FLASH.colorIndex = 1
+    end,
+    true
+)
+FF_vehicleNeonFlashStyleFeature:SetList({
+    "Police Red / Blue",
+    "Ambulance Red / White",
+    "Fire Truck Red / Orange",
+    "Miami Cyan / Pink",
+    "Jiggy Gang Teal / Gold",
+    "Rainbow Chase",
+    "White Strobe",
+    "Red Alert Pulse",
+    "Disco Party",
+    "Double Blue Flash",
+    "Clockwise Neon Circle",
+    "Counter-Clockwise Neon Circle",
+    "Front-to-Back Sweep",
+    "Left / Right Alternating",
+    "Front / Rear Alternating",
+    "Opposite Sides Cross-Flash",
+    "Jiggy Teal / Gold Circle",
+    "Rainbow Side Circle",
+    "Four-Side Emergency Sweep",
+    "Double-Side Party Pulse"
+})
+FF_vehicleNeonFlashStyleFeature:SetListIndex(0)
+
+FF_vehicleNeonFlashFeature = RegisterToggle(
+    "FFVehicleNeonFlash",
+    "Neon Flash Animation",
+    "Enable the selected animated neon-light pattern on your current vehicle",
+    function(feature)
+        FF_VEHICLE_NEON_FLASH.enabled = feature:IsToggled()
+        FF_VEHICLE_NEON_FLASH.phase = 0
+        FF_VEHICLE_NEON_FLASH.colorIndex = 1
+
+        if FF_VEHICLE_NEON_FLASH.enabled then
+            -- Prevent the older Mexican color cycle from fighting this animation.
+            if FF_vehicleNeonFeature and FF_vehicleNeonFeature:IsToggled() then
+                FF_vehicleNeonFeature:Toggle(false)
+            end
+            Logger.LogInfo("[FAKEST FLEX] Neon flash animation enabled")
+        else
+            Logger.LogInfo("[FAKEST FLEX] Neon flash animation disabled")
+        end
+    end
+)
+
+FF_vehicleNeonFlashSpeedFeature = FeatureMgr.AddFeature(
+    Utils.Joaat("FFVehicleNeonFlashSpeed"),
+    "Neon Flash Speed",
+    eFeatureType.SliderInt,
+    "Set the time between neon flash steps (milliseconds)",
+    function(feature)
+        FF_VEHICLE_NEON_FLASH.speed = feature:GetIntValue()
+    end,
+    true
+)
+FF_vehicleNeonFlashSpeedFeature:SetIntValue(250)
+FF_vehicleNeonFlashSpeedFeature:SetLimitValues(75, 2000)
+
+--========================================================
+-- VEHICLE HEADLIGHT COLOR TOGGLE
+--========================================================
+
+FF_vehicleHeadlightFeature = RegisterToggle(
+    "FFCycleVehicleHeadlights",
+    "Mexican Cycle Headlight Colors",
+    "Continuously cycle xenon headlights through green, white, and red",
+    function(feature)
+        if feature:IsToggled() then
+            vehicleHeadlightColorIndex = 1
+            Logger.LogInfo("[FAKEST FLEX] Headlight color cycling enabled")
+        else
+            Logger.LogInfo("[FAKEST FLEX] Headlight color cycling disabled")
+        end
+    end
+)
+
+--========================================================
+-- VEHICLE HEADLIGHT SPEED SLIDER
+--========================================================
+
+FF_vehicleHeadlightSpeedFeature = FeatureMgr.AddFeature(
+    Utils.Joaat("FFVehicleHeadlightSpeed"),
+    "Headlight Cycle Speed",
+    eFeatureType.SliderInt,
+    "Control the delay between headlight color changes (milliseconds)",
+    function(feature)
+        VEHICLE_HEADLIGHT_DELAY = feature:GetIntValue()
+    end,
+    true
+)
+
+FF_vehicleHeadlightSpeedFeature:SetIntValue(1000)
+FF_vehicleHeadlightSpeedFeature:SetLimitValues(VEHICLE_HEADLIGHT_MIN_DELAY, VEHICLE_HEADLIGHT_MAX_DELAY)
+
+--========================================================
+-- VEHICLE NEON COLOR BACKGROUND LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    if FF_vehicleNeonFeature and FF_vehicleNeonFeature:IsToggled() then
+        local success, err = pcall(ApplyNextVehicleNeonColor)
+
+        if not success then
+            Logger.LogError("[FAKEST FLEX] Vehicle neon error: " .. tostring(err))
+            Script.Yield(500)
+        else
+            Script.Yield(VEHICLE_NEON_DELAY)
+        end
+    else
+        Script.Yield(100)
+    end
+end)
+
+--========================================================
+-- VEHICLE NEON FLASH ANIMATION LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    if FF_vehicleNeonFlashFeature and FF_vehicleNeonFlashFeature:IsToggled() then
+        local success, err = pcall(function()
+            local vehiclePointer = GTA.GetLocalVehicle()
+
+            if not vehiclePointer then
+                return
+            end
+
+            local vehicleHandle = GTA.PointerToHandle(vehiclePointer)
+            if not vehicleHandle or vehicleHandle == 0 or
+               not Natives.InvokeBool(DOES_ENTITY_EXIST, vehicleHandle) then
+                return
+            end
+
+            if FF_VEHICLE_NEON_FLASH.lastVehicle ~= vehicleHandle then
+                FF_VEHICLE_NEON_FLASH.lastVehicle = vehicleHandle
+                FF_VEHICLE_NEON_FLASH.phase = 0
+                FF_VEHICLE_NEON_FLASH.colorIndex = 1
+            end
+
+            local phase = FF_VEHICLE_NEON_FLASH.phase
+            local style = FF_VEHICLE_NEON_FLASH.style
+            local red, green, blue = 255, 0, 0
+            local enabled = true
+            local palette = {
+                {255, 0, 0},       -- red
+                {0, 80, 255},       -- blue
+                {255, 255, 255},    -- white
+                {255, 90, 0},       -- orange
+                {0, 220, 255},      -- cyan
+                {255, 0, 180},      -- pink
+                {0, 220, 170},      -- teal
+                {255, 190, 0},      -- gold
+                {0, 255, 40},       -- green
+                {150, 0, 255},      -- purple
+                {255, 255, 0}       -- yellow
+            }
+
+            if style == 1 then
+                -- Police: alternate red and blue.
+                local c = palette[(phase % 2 == 0) and 1 or 2]
+                red, green, blue = c[1], c[2], c[3]
+            elseif style == 2 then
+                -- Ambulance: alternate red and white.
+                local c = palette[(phase % 2 == 0) and 1 or 3]
+                red, green, blue = c[1], c[2], c[3]
+            elseif style == 3 then
+                -- Fire truck: alternate red and orange.
+                local c = palette[(phase % 2 == 0) and 1 or 4]
+                red, green, blue = c[1], c[2], c[3]
+            elseif style == 4 then
+                -- Miami: cyan and hot pink.
+                local c = palette[(phase % 2 == 0) and 5 or 6]
+                red, green, blue = c[1], c[2], c[3]
+            elseif style == 5 then
+                -- Jiggy Gang signature: diamond teal and gold.
+                local c = palette[(phase % 2 == 0) and 7 or 8]
+                red, green, blue = c[1], c[2], c[3]
+            elseif style == 6 then
+                -- Rainbow chase.
+                local c = palette[(phase % #palette) + 1]
+                red, green, blue = c[1], c[2], c[3]
+            elseif style == 7 then
+                -- White strobe: two flashes followed by a short blackout.
+                red, green, blue = 255, 255, 255
+                enabled = (phase % 4 == 0 or phase % 4 == 1)
+            elseif style == 8 then
+                -- Red alert pulse.
+                red, green, blue = 255, 0, 0
+                enabled = (phase % 3 ~= 2)
+            elseif style == 9 then
+                -- Disco party: cycle a bright multicolor palette with brief dark beats.
+                local c = palette[(phase % #palette) + 1]
+                red, green, blue = c[1], c[2], c[3]
+                enabled = (phase % 5 ~= 4)
+            elseif style == 10 then
+                -- Double blue flash with a white pause.
+                local sequence = {
+                    {0, 80, 255, true},
+                    {0, 80, 255, false},
+                    {0, 80, 255, true},
+                    {0, 80, 255, false},
+                    {255, 255, 255, false},
+                    {255, 255, 255, false}
+                }
+                local c = sequence[(phase % #sequence) + 1]
+                red, green, blue, enabled = c[1], c[2], c[3], c[4]
+            elseif style >= 11 and FF_VEHICLE_NEON_SIDE_PATTERNS[style] then
+                -- Directional animations switch individual neon sides instead of all four together.
+                local pattern = FF_VEHICLE_NEON_SIDE_PATTERNS[style]
+                local step = pattern[(phase % #pattern) + 1]
+                local c = palette[step.color]
+                red, green, blue = c[1], c[2], c[3]
+
+                Natives.InvokeVoid(SET_VEHICLE_NEON_COLOUR, vehicleHandle, red, green, blue)
+                for neonIndex = 0, 3 do
+                    Natives.InvokeVoid(SET_VEHICLE_NEON_ENABLED, vehicleHandle, neonIndex, false)
+                end
+                for _, sideIndex in ipairs(step.sides) do
+                    Natives.InvokeVoid(SET_VEHICLE_NEON_ENABLED, vehicleHandle, sideIndex, true)
+                end
+            end
+
+            if style < 11 then
+                Natives.InvokeVoid(SET_VEHICLE_NEON_COLOUR, vehicleHandle, red, green, blue)
+                for neonIndex = 0, 3 do
+                    Natives.InvokeVoid(SET_VEHICLE_NEON_ENABLED, vehicleHandle, neonIndex, enabled)
+                end
+            end
+
+            FF_VEHICLE_NEON_FLASH.phase = phase + 1
+        end)
+
+        if not success then
+            Logger.LogError("[FAKEST FLEX] Neon flash animation error: " .. tostring(err))
+            Script.Yield(500)
+        else
+            Script.Yield(FF_VEHICLE_NEON_FLASH.speed)
+        end
+    else
+        Script.Yield(100)
+    end
+end)
+
+--========================================================
+-- VEHICLE HEADLIGHT COLOR BACKGROUND LOOP
+--========================================================
+
+Script.RegisterLooped(function()
+    if FF_vehicleHeadlightFeature and FF_vehicleHeadlightFeature:IsToggled() then
+        local success, err = pcall(ApplyNextVehicleHeadlightColor)
+
+        if not success then
+            Logger.LogError("[FAKEST FLEX] Vehicle headlight error: " .. tostring(err))
+            Script.Yield(500)
+        else
+            Script.Yield(VEHICLE_HEADLIGHT_DELAY)
+        end
+    else
+        Script.Yield(100)
+    end
+end)
+
+--========================================================
+-- VISUAL & FUN FEATURES
+--========================================================
+
+RegisterButton("FFWelcomeMessage", "Welcome Message", "Display the FAKEST FLEX welcome message", WelcomeMessage)
+RegisterButton("FFContentFireworks", "Firework Show", "Launch fireworks around your character", StartFireworkShow)
+RegisterButton("FFConfettiEffect", "Confetti Effect", "Trigger a celebration effect", ConfettiEffect)
+RegisterButton("FFRandomOutfit", "Random Outfit Variation", "Cycle through available outfit variations", RandomOutfitVariation)
+RegisterButton("FFPlayerSpotlight", "Player Spotlight", "Create a spotlight effect around your character", PlayerSpotlight)
+
+--========================================================
+-- PLAYER TAB
+--========================================================
+
+ClickGUI.AddPlayerTab("Fakest Flex", function()
+
+    -- FLAG FORMATION
+    if ClickGUI.BeginCustomChildWindow("Flag Formation") then
+        local selectedPlayer = Utils.GetSelectedPlayer()
+
+        ClickGUI.RenderFeature(Utils.Joaat("FFSpawnFlagSelection"))
+        if selectedPlayer ~= nil then
+            ClickGUI.RenderFeature(PLAYER_FLAG_FEATURE_HASH, selectedPlayer)
+        end
+
+        ClickGUI.RenderFeature(Utils.Joaat("FFFollowFlagSelection"))
+        if selectedPlayer ~= nil then
+            ClickGUI.RenderFeature(PLAYER_FLAG_FOLLOW_HASH, selectedPlayer)
+            ClickGUI.RenderFeature(PLAYER_FLAG_STOP_HASH, selectedPlayer)
+        end
+
+        ClickGUI.RenderFeature(Utils.Joaat("FFVehicleTailLightFlagSelection"))
+        if selectedPlayer ~= nil then
+            ClickGUI.RenderFeature(PLAYER_VEHICLE_FLAGS_HASH, selectedPlayer)
+        end
+
+        ClickGUI.RenderFeature(Utils.Joaat("ClearMexicanFlags"))
+
+        ClickGUI.EndCustomChildWindow()
+    end
+
+    -- TROLLING
+    if ClickGUI.BeginCustomChildWindow("Trolling") then
+        local selectedPlayer = Utils.GetSelectedPlayer()
+
+        if selectedPlayer ~= nil then
+            ClickGUI.RenderFeature(stalkerCloneSettings.countFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.animationFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.playerFeatureHash, selectedPlayer)
+            ClickGUI.RenderFeature(stalkerCloneSettings.animationToggleFeatureHash, selectedPlayer)
+            ClickGUI.RenderFeature(stalkerCloneSettings.godModeFeatureHash, selectedPlayer)
+            ClickGUI.RenderFeature(stalkerCloneSettings.stopFollowingFeatureHash, selectedPlayer)
+            ClickGUI.RenderFeature(stalkerCloneSettings.hostileFeatureHash, selectedPlayer)
+            ClickGUI.RenderFeature(PLAYER_VISUAL_EXPLOSION_HASH, selectedPlayer)
+            ClickGUI.RenderFeature(PLAYER_VISUAL_EXPLOSION_LOOP_HASH, selectedPlayer)
+        end
+
+        -- Explosion selection, followed immediately by the passenger spawn action.
+        ClickGUI.RenderFeature(Utils.Joaat("FFExplosionType"))
+
+        if selectedPlayer ~= nil then
+            ClickGUI.RenderFeature(PLAYER_TROLLING_PASSENGER_HASH, selectedPlayer)
+        end
+
+        -- Passenger NPC management controls.
+        ClickGUI.RenderFeature(Utils.Joaat("FFPassengerNPCGodMode"))
+        ClickGUI.RenderFeature(Utils.Joaat("FFPassengerNPCBehavior"))
+        ClickGUI.RenderFeature(Utils.Joaat("FFClearPassengerNPCs"))
+
+        ClickGUI.EndCustomChildWindow()
+    end
+
+end) -- IMPORTANT: Closes the PLAYER TAB callback
+
+--========================================================
+-- MAIN FAKEST FLEX TAB
+--========================================================
+
+ClickGUI.AddTab("Fakest Flex", function()
+
+    if ClickGUI.BeginCustomChildWindow("FAKEST FLEX | NAVIGATION") then
+        ClickGUI.RenderFeature(Utils.Joaat("FFMenuWorldObjects"))
+        ClickGUI.RenderFeature(Utils.Joaat("FFMenuPlayer"))
+        ClickGUI.RenderFeature(Utils.Joaat("FFMenuVehicle"))
+        ClickGUI.RenderFeature(Utils.Joaat("FFMenuVisualFun"))
+        ClickGUI.EndCustomChildWindow()
+    end
+
+    if activeSubMenu == "World & Objects" then
+        if ClickGUI.BeginCustomChildWindow("WORLD & OBJECTS") then
+            ClickGUI.RenderFeature(Utils.Joaat("FFContentFlagCircle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFContentFlagWall"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFPropCategory"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFObjectSelection"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFSpawnSelectedObject"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFPlaceSelectedObject"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFContentClearObjects"))
+            ClickGUI.EndCustomChildWindow()
+        end
+
+    elseif activeSubMenu == "Player" then
+        if ClickGUI.BeginCustomChildWindow("PLAYER FEATURES") then
+            ClickGUI.RenderFeature(Utils.Joaat("FFContentCoordinates"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFPlayerHeading"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFPlayerInformation"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFCopyCoordinates"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFContentWaypoint"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFCycleWeaponTint"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFWeaponTintSpeed"))
+            ClickGUI.EndCustomChildWindow()
+        end
+
+    elseif activeSubMenu == "Vehicle" then
+        if ClickGUI.BeginCustomChildWindow("VEHICLE FEATURES") then
+            ClickGUI.RenderFeature(Utils.Joaat("FFRepairVehicle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFCleanVehicle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFFlipVehicle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleSpeed"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleSpeedUnit"))
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.textFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.applyFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.animationFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.styleFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.speedFeatureHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.plateStyleCycleToggleHash)
+            ClickGUI.RenderFeature(stalkerCloneSettings.vehiclePlate.plateStyleCycleSpeedHash)
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleSelection"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFSpawnSelectedVehicle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFDeleteVehicle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFCycleVehicleNeon"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonSpeed"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonFlashStyle"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonFlash"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleNeonFlashSpeed"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFCycleVehicleHeadlights"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFVehicleHeadlightSpeed"))
+            ClickGUI.EndCustomChildWindow()
+        end
+
+    elseif activeSubMenu == "Visual & Fun" then
+        if ClickGUI.BeginCustomChildWindow("VISUAL & FUN") then
+            ClickGUI.RenderFeature(Utils.Joaat("FFWelcomeMessage"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFContentFireworks"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFConfettiEffect"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFRandomOutfit"))
+            ClickGUI.RenderFeature(Utils.Joaat("FFPlayerSpotlight"))
+            ClickGUI.EndCustomChildWindow()
+        end
+    end
+end)
+
+--========================================================
+-- SCRIPT LOADED
+--========================================================
+
+Logger.LogInfo([=[
+▄▄                                 ▄▄        ▄▄                              ▄▄                    ▄▄            
+  ▄▄▄▄▄███   ▄▄▄▄▄▄    ▄▄▄▄   ▄▄▄    ▄▄▄▄▄███   ▄▄▄▄███   ▄▄▄▄▄▄▄▄▄▄▄▄▄        ▄▄▄▄▄███   ▄▄         ▄▄▄▄▄███  ▄▄▄   ▄▄▄ 
+▄█▓▓▀▀▀███ ▄█▓▓▀▀▓█▄▄  ██▓█   ████ ▄█▓▓▀▀▀███ ▄███▀▀███   ░▒▀██▓▓▀▀▀███      ▄█▓▓▀▀▀███ ▄█▓█       ▄█▓▓▀▀▀███ ██▓█   ████
+█▓▒█ ▄▄ ▀▀ █▓▒█   ▓▒▄▄ █▓▒█  ▄▓▒██ █▓▒█ ▄▄ ▀▀ ▀██▄▄▄▄▓▄▄     █▓▒█    ▀▀      █▓▒█ ▄▄ ▀▀ █▓▒█       █▓▒█ ▄▄ ▀▀ ▀▓▒▄▄ ▄▓▒▀▀
+▓▒░▒▓██    ▓▒░░▒▓▓██▓█ ▓▒░░▒▓▓█▀▀  ▓▒░▒▓██      ▀▀▀▀▀▓▓▓█    ▓▒░█            ▓▒░▒▓██    ▓▒░█       ▓▒░▒▓██     ▄░░▒▓▓█▌▌ 
+▒░██ ▀▀    ▒░██   ▓▒▓█ ▒░██  ▓▓▄▄  ▒░██ ▀▀            ░▒█    ▒░██            ▒░██ ▀▀    ▒░██       ▒░██ ▀▀    ▒░█▀▀ ▀▓▒▌▌
+░███       ░███  ▐▒▒█  ░███  ░▒▒▌▌ ░██▀▄  ▄░█ ░▄    ▄░░▄▀    ░███            ░███       ░██▀▄      ░██▀▄  ▄░█ ░███   ▒▒▌▌
+▀███        ▀██  █░▒█  ▓▓██  ░░▒█   ▀████████ ██████░▄▀      ▀███            ▀███        ▀██████▄▀  ▀████████  ▀██   ░▒██
+  ▀                                       ▀██ █▄▀              ▀               ▀                          ▀██            
+]=])
+Logger.LogInfo("========================================")
+Logger.LogInfo("FAKEST FLEX")
+Logger.LogInfo("JIGGY GANG FOREVER")
+Logger.LogInfo("========================================")
+
+GUI.AddToast(
+    "FAKEST FLEX",
+    "Script loaded successfully! 💎",
+    5000,
+    eToastPos.TOP_RIGHT
+)
+
+
+--========================================================
+-- FAKEST FLEX | HIDDEN DEVELOPER PRESENCE EASTER EGG
+--========================================================
+-- Detects the developer's Rockstar account in the current session.
+-- Each running copy of Fakest Flex checks for this account and
+-- displays one toast when the developer first appears.
+-- The toast/sound will not repeat until the developer leaves
+-- and joins another session (or re-enters the current session).
+
+FF_developerRockstarId = 268060108
+FF_developerPresenceDetected = false
+FF_developerPresencePlayer = nil
+
+Script.RegisterLooped(function()
+    FF_developerPresencePlayer = Players.GetByRockstarId(
+        FF_developerRockstarId
+    )
+
+    if FF_developerPresencePlayer ~= nil then
+        if not FF_developerPresenceDetected then
+            GUI.AddToast(
+                "FAKEST FLEX LUA",
+                "Fakest Flex Lua Dev is in the Session 💎",
+                6000,
+                eToastPos.TOP_RIGHT
+            )
+
+            PlayWelcomeSound()
+
+            FF_developerPresenceDetected = true
+
+            Logger.LogInfo(
+                "[FAKEST FLEX] Developer detected in the current session"
+            )
+        end
+    else
+        -- Re-arm the notification after the developer leaves.
+        FF_developerPresenceDetected = false
+        FF_developerPresencePlayer = nil
+    end
+
+    -- Check twice per second for quick join detection without
+    -- constantly polling the player list every frame.
+    Script.Yield(500)
+end)
+
+--========================================================
+-- AUTOMATIC GTA V WELCOME NOTIFICATION
+--========================================================
+
+FF_welcomeNotificationShown = false
+
+Script.RegisterLooped(function()
+    if not FF_welcomeNotificationShown then
+        Script.Yield(1500)
+
+        ShowWelcomeNotification()
+
+        FF_welcomeNotificationShown = true
+    end
+
+    Script.Yield(1000)
+end)
+
+
+--========================================================
+-- FAKEST FLEX | AUTOMATIC SCALEFORM WELCOME SCREEN
+--========================================================
+-- The Scaleform is prepared in a native loop, but DRAW is
+-- performed from Cherax's ON_PRESENT event (once per frame).
+-- This avoids intermittent drawing caused by a yielded loop.
+
+FF_scaleformWelcomeHandle = 0
+FF_scaleformWelcomeStarted = false
+FF_scaleformWelcomeStartTime = 0
+FF_scaleformWelcomeRequested = false
+FF_scaleformWelcomeReleasePtr = 0
+FF_scaleformWelcomeRenderHandler = 0
+FF_scaleformWelcomeDrawQueued = false
+FF_scaleformWelcomeReadyToDraw = false
+
+Script.RegisterLooped(function()
+    if not FF_scaleformWelcomeRequested then
+        FF_scaleformWelcomeHandle = Natives.InvokeInt(
+            0xC514489CFB8AF806, -- REQUEST_SCALEFORM_MOVIE_INSTANCE
+            "mp_big_message_freemode"
+        )
+        FF_scaleformWelcomeRequested = true
+    end
+
+    if FF_scaleformWelcomeHandle ~= 0 then
+        if Natives.InvokeBool(
+            0x85F01B8D5B90570E, -- HAS_SCALEFORM_MOVIE_LOADED
+            FF_scaleformWelcomeHandle
+        ) then
+            if not FF_scaleformWelcomeStarted then
+                if Natives.InvokeBool(
+                    0xF6E48914C7A8694E, -- BEGIN_SCALEFORM_MOVIE_METHOD
+                    FF_scaleformWelcomeHandle,
+                    "SHOW_SHARD_CENTERED_MP_MESSAGE"
+                ) then
+                    Natives.InvokeVoid(
+                        0x77FE3402004CD1B0, -- SCALEFORM_MOVIE_METHOD_ADD_PARAM_LITERAL_STRING
+                        "~b~FAKEST FLEX"
+                    )
+                    Natives.InvokeVoid(
+                        0x77FE3402004CD1B0, -- SCALEFORM_MOVIE_METHOD_ADD_PARAM_LITERAL_STRING
+                        "~w~JIGGY GANG FOREVER"
+                    )
+                    Natives.InvokeVoid(
+                        0xC3D0841A0CC546A6, -- SCALEFORM_MOVIE_METHOD_ADD_PARAM_INT
+                        5000
+                    )
+                    Natives.InvokeVoid(
+                        0xC6796A8FFA375E53 -- END_SCALEFORM_MOVIE_METHOD
+                    )
+
+                    FF_scaleformWelcomeStartTime = Natives.InvokeInt(
+                        0x9CD27B0045628463 -- GET_GAME_TIMER
+                    )
+                    FF_scaleformWelcomeStarted = true
+                    FF_scaleformWelcomeReadyToDraw = false
+
+                    -- Play one frontend sound when the visual welcome begins.
+                    PlayWelcomeSound()
+
+                    -- Draw the movie in the actual frame-present callback,
+                    -- rather than from this yielding background loop.
+                    FF_scaleformWelcomeRenderHandler = EventMgr.RegisterHandler(
+                        eLuaEvent.ON_PRESENT,
+                        function()
+                            -- ON_PRESENT is a render-thread callback. Do not
+                            -- invoke GTA natives directly from this callback.
+                            -- Queue the draw operation onto Cherax's native thread.
+                            if FF_scaleformWelcomeStarted and
+                                FF_scaleformWelcomeReadyToDraw and
+                                FF_scaleformWelcomeHandle ~= 0 and
+                                not FF_scaleformWelcomeDrawQueued then
+
+                                FF_scaleformWelcomeDrawQueued = true
+
+                                Script.QueueJob(function()
+                                    if FF_scaleformWelcomeStarted and
+                                        FF_scaleformWelcomeHandle ~= 0 then
+                                        local drawOk, drawErr = pcall(function()
+                                            Natives.InvokeVoid(
+                                                0x61BB1D9B3A95D802, -- SET_SCRIPT_GFX_DRAW_ORDER
+                                                7
+                                            )
+                                            Natives.InvokeVoid(
+                                                0x0DF606929C105BE1, -- DRAW_SCALEFORM_MOVIE_FULLSCREEN
+                                                FF_scaleformWelcomeHandle,
+                                                255,
+                                                255,
+                                                255,
+                                                255,
+                                                0
+                                            )
+                                        end)
+
+                                        if not drawOk then
+                                            Logger.LogError(
+                                                "[FAKEST FLEX] Scaleform draw failed: " ..
+                                                tostring(drawErr)
+                                            )
+                                        end
+                                    end
+
+                                    FF_scaleformWelcomeDrawQueued = false
+                                end)
+                            end
+                        end
+                    )
+
+                    Logger.LogInfo("[FAKEST FLEX] Scaleform welcome screen started")
+                end
+            end
+
+            -- Give the Scaleform a short warm-up period after its message
+            -- method is submitted before beginning frame drawing.
+            if FF_scaleformWelcomeStarted and
+                not FF_scaleformWelcomeReadyToDraw and
+                Natives.InvokeInt(0x9CD27B0045628463) -
+                FF_scaleformWelcomeStartTime >= 250 then
+                FF_scaleformWelcomeReadyToDraw = true
+            end
+
+            if FF_scaleformWelcomeStarted and
+                Natives.InvokeInt(0x9CD27B0045628463) -
+                FF_scaleformWelcomeStartTime >= 6500 then
+
+                -- Stop frame rendering before releasing the movie.
+                if FF_scaleformWelcomeRenderHandler and
+                    FF_scaleformWelcomeRenderHandler ~= 0 then
+                    EventMgr.RemoveHandler(FF_scaleformWelcomeRenderHandler)
+                    FF_scaleformWelcomeRenderHandler = 0
+                end
+
+                -- SET_SCALEFORM_MOVIE_AS_NO_LONGER_NEEDED takes int*.
+                FF_scaleformWelcomeReleasePtr = Memory.AllocInt()
+
+                if FF_scaleformWelcomeReleasePtr and
+                    FF_scaleformWelcomeReleasePtr ~= 0 then
+                    Memory.WriteInt(
+                        FF_scaleformWelcomeReleasePtr,
+                        FF_scaleformWelcomeHandle
+                    )
+
+                    local releaseOk, releaseErr = pcall(function()
+                        Natives.InvokeVoid(
+                            0x1D132D614DD86811, -- SET_SCALEFORM_MOVIE_AS_NO_LONGER_NEEDED
+                            FF_scaleformWelcomeReleasePtr
+                        )
+                    end)
+
+                    Memory.Free(FF_scaleformWelcomeReleasePtr)
+                    FF_scaleformWelcomeReleasePtr = 0
+
+                    if not releaseOk then
+                        Logger.LogError(
+                            "[FAKEST FLEX] Scaleform release failed: " ..
+                            tostring(releaseErr)
+                        )
+                    end
+                else
+                    Logger.LogError(
+                        "[FAKEST FLEX] Could not allocate Scaleform release pointer"
+                    )
+                end
+
+                FF_scaleformWelcomeHandle = 0
+                FF_scaleformWelcomeStarted = false
+                FF_scaleformWelcomeReadyToDraw = false
+            end
+        end
+    end
+
+    Script.Yield(0)
+end)
+
+--========================================================
+-- FAKEST FLEX AUTO-UPDATER
+-- Checks the public release repository and downloads newer
+-- obfuscated builds to a separate folder. It does not hot-reload
+-- or overwrite the currently running script.
+--========================================================
+
+FFUpdater = FFUpdater or {}
+FFUpdater.currentVersion = "1.0.0"
+FFUpdater.versionUrl = "https://raw.githubusercontent.com/FakeFlexing/Fakest-Flex-Releases/main/version.txt"
+FFUpdater.releaseUrl = "https://raw.githubusercontent.com/FakeFlexing/Fakest-Flex-Releases/main/Fakest_Flex.lua"
+FFUpdater.started = false
+
+function FFUpdater.Notify(message, duration)
+    Logger.LogInfo("[FAKEST FLEX UPDATER] " .. tostring(message))
+    pcall(GUI.AddToast, "Fakest Flex Updater", tostring(message), duration or 7000)
+end
+
+function FFUpdater.Fetch(url)
+    local request = Curl.Easy()
+    if not request then
+        return nil, "Could not create a Curl request"
+    end
+
+    request:Setopt(eCurlOption.CURLOPT_URL, url)
+    request:Perform()
+
+    -- QueueJob runs in a native thread, where Script.Yield is supported.
+    while not request:GetFinished() do
+        Script.Yield(100)
+    end
+
+    -- No custom write function is configured, so GetResponse returns
+    -- the response body as documented by the Cherax API.
+    local curlCode, responseBody = request:GetResponse()
+    if curlCode ~= eCurlCode.CURLE_OK then
+        return nil, "Curl failed with code " .. tostring(curlCode)
+    end
+
+    if type(responseBody) ~= "string" or responseBody == "" then
+        return nil, "The server returned an empty response"
+    end
+
+    return responseBody
+end
+
+function FFUpdater.IsNewer(remoteVersion, currentVersion)
+    local remoteMajor, remoteMinor, remotePatch = string.match(
+        remoteVersion,
+        "^(%d+)%.(%d+)%.(%d+)$"
+    )
+    local currentMajor, currentMinor, currentPatch = string.match(
+        currentVersion,
+        "^(%d+)%.(%d+)%.(%d+)$"
+    )
+
+    if not remoteMajor or not currentMajor then
+        return false
+    end
+
+    remoteMajor = tonumber(remoteMajor)
+    remoteMinor = tonumber(remoteMinor)
+    remotePatch = tonumber(remotePatch)
+    currentMajor = tonumber(currentMajor)
+    currentMinor = tonumber(currentMinor)
+    currentPatch = tonumber(currentPatch)
+
+    if remoteMajor ~= currentMajor then
+        return remoteMajor > currentMajor
+    end
+    if remoteMinor ~= currentMinor then
+        return remoteMinor > currentMinor
+    end
+    return remotePatch > currentPatch
+end
+
+function FFUpdater.CheckAndDownload()
+    if FFUpdater.started then
+        return
+    end
+    FFUpdater.started = true
+
+    Script.QueueJob(function()
+        FFUpdater.Notify("Checking for updates...")
+
+        local versionBody, versionError = FFUpdater.Fetch(FFUpdater.versionUrl)
+        if not versionBody then
+            FFUpdater.Notify("Update check failed: " .. tostring(versionError))
+            return
+        end
+
+        local remoteVersion = string.match(versionBody, "(%d+%.%d+%.%d+)")
+        if not remoteVersion then
+            FFUpdater.Notify("The online version file is invalid")
+            return
+        end
+
+        if not FFUpdater.IsNewer(remoteVersion, FFUpdater.currentVersion) then
+            FFUpdater.Notify("You're up to date (v" .. FFUpdater.currentVersion .. ")")
+            return
+        end
+
+        -- Clearly show the installed script version and the available release.
+        FFUpdater.Notify(
+            "Update available: v" .. FFUpdater.currentVersion .. " -> v" .. remoteVersion,
+            9000
+        )
+
+        local rootPath = FileMgr.GetMenuRootPath()
+        if type(rootPath) ~= "string" or rootPath == "" then
+            FFUpdater.Notify("Could not locate the Cherax menu folder")
+            return
+        end
+
+        local updateDirectory = rootPath:gsub("[\\/]+$", "") .. "\\FakestFlexUpdates"
+
+        -- CreateDir is documented to ensure the directory exists. Some builds
+        -- may report false when the directory is already present, so don't
+        -- abort here; attempt the file write and report that result separately.
+        local directoryCreated = FileMgr.CreateDir(updateDirectory)
+        Logger.LogInfo("[FAKEST FLEX UPDATER] Update folder: " .. updateDirectory)
+        Logger.LogInfo("[FAKEST FLEX UPDATER] CreateDir result: " .. tostring(directoryCreated))
+
+        local safeVersion = string.gsub(remoteVersion, "%.", "_")
+        -- Cherax successfully writes this release content with a .txt extension,
+        -- but the same content fails when the destination ends in .lua.
+        -- The inspected Cherax FileMgr API documents DeleteFile, ReadFileContent,
+        -- and WriteFileContent, but does not document a rename/move operation.
+        -- Do not call an undocumented rename function; stage as .txt for now.
+        local updatePath = updateDirectory .. "\\Fakest_Flex_Update_" .. safeVersion .. ".txt"
+
+        if FileMgr.DoesFileExist(updatePath) then
+            local stagedContent = FileMgr.ReadFileContent(updatePath)
+            if type(stagedContent) == "string" and #stagedContent > 1000 then
+                FFUpdater.Notify(
+                    "v" .. remoteVersion .. " is already saved here: " .. updatePath .. " | Rename .txt to .lua to load it.",
+                    10000
+                )
+                return
+            end
+        end
+
+        FFUpdater.Notify("Downloading v" .. remoteVersion .. "...")
+        local releaseBody, releaseError = FFUpdater.Fetch(FFUpdater.releaseUrl)
+        if not releaseBody then
+            FFUpdater.Notify("Download failed: " .. tostring(releaseError))
+            return
+        end
+
+        -- Reject common raw-GitHub error bodies and implausibly small files.
+        if #releaseBody < 1000 or string.find(releaseBody, "404: Not Found", 1, true) then
+            FFUpdater.Notify("The release file appears missing or incomplete")
+            return
+        end
+
+        Logger.LogInfo("[FAKEST FLEX UPDATER] Downloaded bytes: " .. tostring(#releaseBody))
+        Logger.LogInfo("[FAKEST FLEX UPDATER] Saving release as TXT: " .. updatePath)
+
+        local saveOk = FileMgr.WriteFileContent(updatePath, releaseBody, false)
+        Logger.LogInfo("[FAKEST FLEX UPDATER] TXT write result: " .. tostring(saveOk))
+
+        local savedExists = FileMgr.DoesFileExist(updatePath)
+        Logger.LogInfo("[FAKEST FLEX UPDATER] TXT exists after save: " .. tostring(savedExists))
+
+        if not saveOk or not savedExists then
+            FFUpdater.Notify("Could not save the downloaded update. Check updater logs.")
+            return
+        end
+
+        local savedBody = FileMgr.ReadFileContent(updatePath)
+        local savedBytes = type(savedBody) == "string" and #savedBody or -1
+        local contentMatches = savedBody == releaseBody
+        Logger.LogInfo("[FAKEST FLEX UPDATER] Downloaded bytes: " .. tostring(#releaseBody))
+        Logger.LogInfo("[FAKEST FLEX UPDATER] Saved bytes: " .. tostring(savedBytes))
+        Logger.LogInfo("[FAKEST FLEX UPDATER] Full content matches: " .. tostring(contentMatches))
+
+        if not contentMatches then
+            FFUpdater.Notify("The update file was saved but verification failed")
+            return
+        end
+
+        FFUpdater.Notify(
+            "Update v" .. remoteVersion .. " saved to: " .. updatePath .. " | Rename .txt to .lua before loading.",
+            12000
+        )
+
+    end)
+end
+
+-- Start one update check when Fakest Flex loads.
+FFUpdater.CheckAndDownload()
+
