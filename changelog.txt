@@ -1,4 +1,6 @@
-Fakest Flex v1.0.0
-- Initial public release
-- Obfuscated build
-- Cherax compatibility tested
+Fakest Flex v1.0.2
+
+- Added new vehicle features
+- Improved updater
+- Fixed several bugs
+- Improved menu performance
