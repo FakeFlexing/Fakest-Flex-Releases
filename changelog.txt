@@ -1,6 +1,87 @@
-Fakest Flex v1.0.2
+Fakest Flex v1.1.0
 
-- Added new vehicle features
-- Improved updater
-- Fixed several bugs
-- Improved menu performance
+Added — Menu & Interface
+
+-Added a custom Fakest Flex ClickGUI menu.
+-Added organized submenus:
+  -World & Objects
+  -Player
+  -Vehicle
+  -Visual & Fun
+-Added custom feature registration helpers for buttons, toggles, and dropdown lists.
+-Organized features into dedicated sections within the Lua Content tab.
+
+Added — World & Objects
+
+-Added a categorized object library.
+-Added object selection through dropdown menus.
+-Added selected-object spawning and placement.
+-Added object tracking and cleanup.
+-Added flag selection with multiple country flags.
+-Added flag formations around the local player.
+-Added flag circles and flag walls.
+-Added selected-player flag features and flag-following behavior.
+-Added vehicle tail-light flag attachments.
+
+Added — Player Features
+
+-Added player coordinate display.
+-Added player heading display.
+-Added player information display.
+-Added copy-ready coordinate output.
+-Added teleport-to-waypoint functionality.
+-Added Designer Duffel Bag Cycle toggle.
+  -Automatically cycles through available bag-slot variations.
+  -Checks for valid clothing variations.
+  -Saves and restores the original variation when disabled.
+  -Handles local ped changes.
+
+Added — Player Interaction & Trolling
+
+-Added player-specific selected flag features.
+-Added flag-following controls.
+-Added a stop-following button.
+-Added passenger NPC spawning and management.
+-Added passenger NPC God Mode.
+-Added passenger NPC no-reaction behavior.
+-Added passenger NPC cleanup.
+-Added stalker clone functionality and follow behavior.
+-Added configurable visual explosion types.
+-Added single and repeating visual explosion features.
+
+Added — Weapon Customization
+
+-Added automatic weapon tint cycling.
+-Added a weapon tint speed slider.
+-Added adjustable cycling intervals.
+
+Added — Vehicle Features
+
+-Added vehicle repair, cleaning, and flip controls.
+-Added a live vehicle speedometer with MPH/KMH selection.
+-Added animated and scrolling license plate customization.
+-Added license plate style cycling.
+-Added vehicle neon color cycling.
+-Added neon flash animation styles.
+-Added adjustable neon cycling and flash speeds.
+-Added vehicle headlight color cycling.
+-Added adjustable headlight cycling speed.
+
+Added — Visual & Fun
+
+-Added welcome message functionality.
+-Added configurable welcome sound.
+-Added GTA Online Mansion AI Angel greeting.
+-Added automatic GTA V welcome notification.
+-Added automatic Scaleform welcome screen on script load.
+-Added firework show.
+-Added confetti effect.
+-Added random outfit variation.
+-Added player spotlight effect.
+
+Improvements & Fixes
+
+-Added background loops for continuous features.
+-Added error handling around selected feature operations.
+-Added cleanup and restoration behavior for supported features.
+-Scoped the Duffel Bag Cycle feature locals to avoid Lua's 200-local main-chunk limit.
